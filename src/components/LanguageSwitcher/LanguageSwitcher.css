@@ -1,0 +1,13 @@
+.ls { position: relative; }
+.ls__btn { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 1rem; font-weight: 700; color: #111; padding: 0.4rem 0; }
+.ls__flag { border-radius: 2px; flex: none; }
+.ls__chev { transition: transform 0.35s var(--ease); }
+.ls__chev.is-open { transform: rotate(180deg); }
+.ls__menu { list-style: none; position: absolute; top: calc(100% + 0.6rem); left: 50%; width: 10.5rem; padding: 0.5rem; background: #fff; border-radius: 1.25rem; box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.16); opacity: 0; visibility: hidden; transform: translate(-50%, 0.75rem); transition: opacity 0.3s, transform 0.45s var(--ease), visibility 0.3s; z-index: 5; }
+.ls__menu.is-open { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.ls__menu li { opacity: 0; transform: translateY(0.4rem); transition: opacity 0.35s, transform 0.45s var(--ease); }
+.ls__menu.is-open li { opacity: 1; transform: none; }
+.ls__menu button { display: flex; align-items: center; gap: 0.7rem; width: 100%; font-size: 1rem; font-weight: 400; color: #555; padding: 0.55rem 0.6rem; border-radius: 0.75rem; transition: background 0.25s, color 0.25s; }
+.ls__menu button:hover { background: #f5f5f6; color: var(--red); }
+.ls__menu button.is-active { color: #111; font-weight: 600; }
+@media (max-width: 64rem) { .ls__menu { left: auto; right: -0.5rem; transform: translate(0, 0.75rem); } .ls__menu.is-open { transform: none; } }

@@ -1,0 +1,11 @@
+.mm { position: absolute; top: 3.8rem; left: 50%; width: 41.7rem; display: grid; grid-template-columns: 17.6rem 17.6rem; justify-content: space-between; column-gap: 2.5rem; padding: 2.1rem 2rem 3rem; background: #fff; border-radius: 1.25rem; box-shadow: 0 1.5rem 3.5rem rgba(0, 0, 0, 0.14); opacity: 0; visibility: hidden; transform: translate(-50%, 1rem); transition: opacity 0.35s, transform 0.5s var(--ease), visibility 0.35s; }
+.mm.is-open { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.mm__title { font-size: 1.4rem; font-weight: 600; margin-bottom: 0.85rem; letter-spacing: -0.01em; }
+.mm__text { font-size: 0.8rem; line-height: 1.7; color: #555; margin-bottom: 1.2rem; }
+.mm__img { width: 17.6rem; height: auto; display: block; }
+.mm__links { list-style: none; margin-top: 0.75rem; }
+.mm__links li { border-bottom: 1px solid var(--line); opacity: 0; transform: translateX(-0.75rem); transition: opacity 0.4s, transform 0.5s var(--ease); }
+.mm.is-open .mm__links li { opacity: 1; transform: none; }
+.mm__links li:last-child { border: 0; }
+.mm__links a { display: block; font-size: 1rem; padding: 1.1rem 0.6rem; transition: color 0.25s, padding-left 0.35s var(--ease); }
+.mm__links a:hover { color: var(--red); padding-left: 1.2rem; }

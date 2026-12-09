@@ -1,0 +1,31 @@
+.ft { border-top: 1px solid var(--line); margin-top: 2rem; }
+.ft__top { display: grid; grid-template-columns: 1.46fr 1fr 1.11fr 0.5fr; gap: 1.5rem; padding-top: 2rem; padding-bottom: 2rem; align-items: start; }
+.ft__logo img { width: 18.3rem; max-width: 100%; margin-left: 0.5rem; }
+.ft__col { display: flex; flex-direction: column; gap: 1.05rem; }
+.ft__col:nth-child(3) { gap: 0.8rem; }
+.ft__head, .ft__link { font-size: 1.0625rem; font-weight: 500; width: fit-content; line-height: 1.2; transition: color 0.25s, transform 0.35s var(--ease); }
+.ft__head { font-weight: 600; }
+.ft__link:hover, .ft__head:hover { color: var(--red); transform: translateX(0.3rem); }
+.ft__row { display: flex; align-items: center; gap: 0.4rem; font-size: 1.0625rem; color: #333; width: fit-content; transition: color 0.25s; }
+.ft__row:hover { color: var(--red); }
+.ft__in { width: 1.5rem; height: 1.5rem; background: #0a66c2; color: #fff; font-weight: 700; font-size: 0.9rem; display: grid; place-items: center; border-radius: 0.3rem; transition: transform 0.3s var(--ease); }
+.ft__in:hover { transform: translateY(-3px); }
+.ft__bottom { border-top: 1px solid var(--line); }
+.ft__bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; height: 4.5rem; font-size: 1rem; color: #7a7a7a; }
+.ft__bar a:hover { color: var(--red); }
+.ft__bar b { color: var(--text); font-weight: 500; }
+
+.ft__credit { display: inline-flex; align-items: center; gap: 0.4rem; }
+@media (max-width: 64rem) {
+  .ft { margin-top: 1.5rem; }
+  .ft__top { grid-template-columns: 1fr; gap: 0; padding-top: 2.25rem; padding-bottom: 1.5rem; }
+  .ft__logo img { width: 100%; max-width: 23rem; margin: 0 0 2rem; }
+  .ft__col { gap: 1.1rem; padding-bottom: 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+  .ft__col:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .ft__col--about { gap: 0.85rem; }
+  .ft__head, .ft__link { font-weight: 600; font-size: 1.05rem; }
+  .ft__row { font-size: 1.1rem; }
+  .ft__in { width: 1.9rem; height: 1.9rem; }
+  .ft__bar { flex-direction: column; align-items: flex-start; text-align: left; gap: 1.2rem; height: auto; padding: 1.75rem 0 6rem; font-size: 1.0625rem; }
+  .ft__credit { white-space: nowrap; }
+}
