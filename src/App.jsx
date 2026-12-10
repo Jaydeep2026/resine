@@ -5,6 +5,8 @@ import ScrollTopButton from "./components/ScrollTopButton/ScrollTopButton";
 import AboutSection from "./components/AboutSection/AboutSection";
 import ExpertiseSection from "./components/ExpertiseSection/ExpertiseSection";
 import LeadersSection from "./components/LeadersSection/LeadersSection";
+import PioneeringSection from "./components/PioneeringSection/PioneeringSection";
+import IndustrySection from "./components/IndustrySection/IndustrySection";
 
 export default function App() {
   return (
@@ -14,6 +16,8 @@ export default function App() {
       <AboutSection />
       <ExpertiseSection />
       <LeadersSection />
+      <PioneeringSection />
+      <IndustrySection />
       <Footer />
       <ScrollTopButton />
     </>

@@ -42,7 +42,7 @@ export default function LeadersSection() {
     <section className={`ld ${inView ? "is-in" : ""}`} ref={ref}>
       <div className="container ld__grid">
         <span className="ld__shape">
-          <img src="/images/shape-2.png" alt="" aria-hidden="true" />
+          <img src="/images/shape/shape-3.webp" alt="" aria-hidden="true" />
         </span>
 
         <div className="ld__intro">

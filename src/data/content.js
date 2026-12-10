@@ -93,3 +93,43 @@ export const leaders = {
     { icon: "/images/icons/world-creativity-and-innovation-day.svg", title: "Breakthrough Research", text: "Continuous exploration delivering impactful products and future-ready solutions." },
   ],
 };
+
+export const pioneering = {
+  title: "Pioneering transformation",
+  text: "As market leaders, we are committed to sustainable growth that benefits both the environment and society.",
+  slides: [
+    {
+      id: 1,
+      title: "Community Development",
+      img: "/images/pioneering/slid1.webp",
+      caption: "From providing medical equipment and oxygen pipelines to hospitals, to building sanitation facilities and water storage infrastructure, our CSR programs strengthen healthcare access and improve quality of life in the communities around us.",
+    },
+    {
+      id: 2,
+      title: "Sustainability",
+      img: "/images/pioneering/slid2.webp",
+      caption: "As a ZLD (Zero Liquid Discharge) plant at Taloja, we’ve reduced our emissions by converting to natural gas-based heating. Our operations follow LCA protocols and quarterly environment monitoring.",
+    },
+    {
+      id: 3,
+      title: "Supporting Education",
+      img: "/images/pioneering/slid3.webp",
+      caption: "Through initiatives such as e-learning rooms, classroom infrastructure, clean drinking water facilities, and donations of bicycles and uniforms, we continue to empower students in rural Maharashtra and Gujarat with better access to education and essential resources.",
+    },
+  ],
+};
+
+export const industries = {
+  title: "Resins tailored for your industry",
+  text: "From coatings to adhesives, our resins power innovation across applications.",
+  items: [
+    { id: 1, title: "Automotive Coating", img: "/images/industry/1.png", href: "#" },
+    { id: 2, title: "Can Coating", img: "/images/industry/2.png", href: "#" },
+    { id: 3, title: "Printing Inks", img: "/images/industry/3.png", href: "#" },
+    { id: 4, title: "Floor Coating", img: "/images/industry/4.png", href: "#" },
+    { id: 5, title: "Construction Chemicals", img: "/images/industry/5.png", href: "#" },
+    { id: 6, title: "Wood Finishes", img: "/images/industry/6.png", href: "#" },
+    { id: 7, title: "Adhesive", img: "/images/industry/7.png", href: "#" },
+    { id: 8, title: "Industrial Coating", img: "/images/industry/8.png", href: "#" },
+  ],
+};
