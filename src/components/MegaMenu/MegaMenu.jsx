@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./MegaMenu.css";
 
 export default function MegaMenu({ open, data }) {
@@ -9,9 +10,9 @@ export default function MegaMenu({ open, data }) {
         <img className="mm__img" src={data.image} alt="" />
       </div>
       <ul className="mm__links">
-        {data.links.map((l, i) => (
-          <li key={l} style={{ transitionDelay: open ? `${i * 45 + 80}ms` : "0ms" }}>
-            <a href="#">{l}</a>
+        {data.links.map((link, index) => (
+          <li key={link.to} style={{ transitionDelay: open ? `${index * 45 + 80}ms` : "0ms" }}>
+            <Link to={link.to}>{link.label}</Link>
           </li>
         ))}
       </ul>

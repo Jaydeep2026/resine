@@ -1,0 +1,124 @@
+.tm { padding: 0 0 7rem; background: #fff; }
+.tm__head { text-align: center; }
+.tm__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+.tm__text {
+  max-width: 62rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+/* Toggle: Board Members | Management Team */
+.tm__toggle {
+  position: relative;
+  display: flex;
+  width: fit-content;
+  margin: 2.5rem auto 0;
+  padding: 0.45rem;
+  border: 1px solid rgba(224, 0, 27, 0.4);
+  border-radius: 3rem;
+}
+.tm__indicator {
+  position: absolute;
+  top: 0.45rem;
+  left: 0;
+  height: 2.75rem;
+  border-radius: 3rem;
+  background: var(--red);
+  box-shadow: 0 0.5rem 1.25rem rgba(224, 0, 27, 0.3);
+  transition: transform 0.5s var(--ease), width 0.5s var(--ease);
+}
+.tm__tab {
+  position: relative;
+  z-index: 1;
+  height: 2.75rem;
+  padding: 0 1.8rem;
+  border-radius: 3rem;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--red);
+  transition: color 0.4s, font-weight 0.4s;
+}
+.tm__tab.is-active { font-weight: 600; color: #fff; }
+
+/* Cards: 3 ek row me, bacha hua center me */
+.tm__grid {
+  --gap: 1.5rem;
+  --notch: 3.1rem;
+  --fillet: 1.1rem;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--gap);
+  margin-top: 3.2rem;
+}
+.tm__card {
+  flex: 0 0 calc((100% - var(--gap) * 2) / 3);
+  border-radius: 1.9rem;
+  overflow: hidden;
+  animation: tm-in 0.7s var(--ease) both;
+  animation-delay: calc(var(--i) * 90ms);
+}
+@keyframes tm-in {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to { opacity: 1; transform: none; }
+}
+
+.tm__photo {
+  aspect-ratio: 537 / 300;
+  background: linear-gradient(#bcbcbc, #f7f7f7);
+  overflow: hidden;
+}
+.tm__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+.tm__info {
+  position: relative;
+  min-height: 7.8rem;
+  padding: 1.5rem 1.5rem 2.8rem;
+  background: #ddeffc;
+}
+.tm__name { font-size: 1.4rem; font-weight: 600; letter-spacing: -0.02em; color: #1a1a1a; }
+.tm__role { margin-top: 0.15rem; max-width: 15.5rem; font-size: 1.05rem; line-height: 1.35; color: #7a7a7a; }
+
+/* bottom-right notch */
+.tm__notch {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: var(--notch);
+  height: var(--notch);
+  background: #fff;
+  border-top-left-radius: 1.4rem;
+}
+.tm__notch::before,
+.tm__notch::after {
+  content: "";
+  position: absolute;
+  width: var(--fillet);
+  height: var(--fillet);
+  background: radial-gradient(circle at 0 0, transparent calc(var(--fillet) - 1px), #fff var(--fillet));
+}
+.tm__notch::before { left: calc(var(--fillet) * -1); bottom: 0; }
+.tm__notch::after { right: 0; top: calc(var(--fillet) * -1); }
+
+@media (max-width: 64rem) {
+  .tm { padding-bottom: 5rem; }
+  .tm__title { font-size: 2.75rem; }
+  .tm__card { flex-basis: calc((100% - var(--gap)) / 2); }
+}
+@media (max-width: 40rem) {
+  .tm__title { font-size: 2.1rem; }
+  .tm__text { font-size: 1rem; }
+  .tm__card { flex-basis: 100%; }
+  .tm__tab { padding: 0 1.1rem; font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .tm__card { animation: none; } }

@@ -6,9 +6,21 @@ export const menu = {
     title: "About Resins & Plastics",
     text: "A leader in synthetic resins with 55+ years of expertise, delivering trusted solutions across industries. Innovation and reliability drive our nationwide presence.",
     image: "/images/menu-lab.png",
-    links: ["About Us", "Vision & Values", "Leadership", "Research & Development", "Initiatives", "GRI Report", "News & Updates"],
+    links: [
+      { label: "About Us", to: "/about-us" },
+      { label: "Vision & Values", to: "/vision-values" },
+      { label: "Leadership", to: "/leadership" },
+      { label: "Research & Development", to: "/research-development" },
+      { label: "Initiatives", to: "/initiatives" },
+      { label: "GRI Report", to: "/gri-report" },
+      { label: "News & Updates", to: "/news-updates" },
+    ],
   },
-  nav: ["Our Products", "Investor Relations", "Careers"],
+  nav: [
+    { label: "Our Products", to: "/products" },
+    { label: "Investor Relations", to: "/investor-relations" },
+    { label: "Careers", to: "/careers" },
+  ],
 };
 
 export const heroSlides = [
@@ -131,5 +143,63 @@ export const industries = {
     { id: 6, title: "Wood Finishes", img: "/images/industry/6.png", href: "#" },
     { id: 7, title: "Adhesive", img: "/images/industry/7.png", href: "#" },
     { id: 8, title: "Industrial Coating", img: "/images/industry/8.png", href: "#" },
+  ],
+};
+
+export const testimonials = {
+  title: "Trusted by industry leaders",
+  text: "Our clients’ success stories speak louder than words. Here’s how RPL solutions have powered their growth.",
+  items: [
+    {
+      id: 1,
+      name: "JSW Paints",
+      logo: "/images/clients/image-4766-1.svg",
+      quote: "Working with RPL has been wonderful. Their team demonstrates professionalism, delivers quality products, and provides reliable support at every level, which has fostered a strong partnership between our organizations for all our product requirements.",
+    },
+    {
+      id: 2,
+      name: "Grand Polycoats",
+      logo: "/images/clients/gp.png",
+      quote: "RPL’s resins have consistently delivered on both quality and scale. Their team’s technical expertise ensured our coatings met global standards with confidence, which fosters long term strategic partnership between the two organizations.”",
+    },
+    {
+      id: 3,
+      name: "Plaza Paints",
+      logo: "/images/clients/pp.png",
+      quote: "We have used your products for a long time with no complaints. The quality is always consistent. The sales team’s timely support and quick resolutions make working with you a great experience.",
+    },
+  ],
+};
+
+export const news = {
+  title: "Resins & Plastics in focus",
+  text: "Stay up to date with company news, announcements, and industry insights.",
+  items: [
+    { id: 1, tag: "Exhibitions", title: "European coating show 2025", date: "10 Dec", read: "1 min read", img: "/images/news/1.webp"},
+    { id: 2, tag: "Exhibitions", title: "Paint India Exhibition 19 – 21 Feb’ 26", date: "3 Dec", read: "1 min read", img: "/images/news/2.webp"},
+    { id: 3, tag: "New products", title: "Polyester Resin", date: "20 Nov", read: "1 min read", img: "/images/news/3.png"},
+    { id: 4, tag: "New products", title: "Cycloaliphatic Amine Hardener", date: "20 Nov", read: "1 min read", img: "/images/news/4.webp" },
+    { id: 5, tag: "New products", title: "Reactive Diluent", date: "18 Nov", read: "1 min read", img: "/images/news/5.png"},
+    { id: 6, tag: "Exhibitions", title: "Middle East Coating Show Dubai 16-19th April’26", date: "29 Dec", read: "1 min read", img: "/images/news/6.jpg" },
+  ],
+};
+
+export const contact = {
+  title: "Get in touch",
+  text: "Fill out the form and we’ll connect you with the right person on our team.",
+  phone: "+ 91 22 61987000",
+  email: "info@resplast.com",
+  address: [
+    "Plot No. A-8, Marol Industrial Estate,",
+    "MIDC, Cross Road B, Street No. 5,",
+    "Andheri (East), Mumbai – 400093, India.",
+    "CIN: U25209MH1961PLC012223",
+  ],
+  
+  interests: [
+    "Product Enquiry",
+    "Investor Information",
+    "Career Opportunities",
+    "Distributor Details",
   ],
 };

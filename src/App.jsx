@@ -1,25 +1,23 @@
-import Header from "./components/Header/Header";
-import HeroSlider from "./components/HeroSlider/HeroSlider";
-import Footer from "./components/Footer/Footer";
-import ScrollTopButton from "./components/ScrollTopButton/ScrollTopButton";
-import AboutSection from "./components/AboutSection/AboutSection";
-import ExpertiseSection from "./components/ExpertiseSection/ExpertiseSection";
-import LeadersSection from "./components/LeadersSection/LeadersSection";
-import PioneeringSection from "./components/PioneeringSection/PioneeringSection";
-import IndustrySection from "./components/IndustrySection/IndustrySection";
+import { Routes, Route } from "react-router-dom";
+import Layout from "./components/Layout/Layout";
+import Home from "./pages/Home/Home";
+import AboutUs from "./pages/AboutUs/AboutUs";
+import Placeholder from "./pages/Placeholder/Placeholder";
+import VisionValues from "./pages/VisionValues/VisionValues";
+import Leadership from "./pages/Leadership/Leadership";
+import Initiatives from "./pages/Initiatives/Initiatives";
 
 export default function App() {
   return (
-    <>
-      <Header />
-      <main><HeroSlider /></main>
-      <AboutSection />
-      <ExpertiseSection />
-      <LeadersSection />
-      <PioneeringSection />
-      <IndustrySection />
-      <Footer />
-      <ScrollTopButton />
-    </>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="about-us" element={<AboutUs />} />
+        <Route path="vision-values" element={<VisionValues />} />
+        <Route path="leadership" element={<Leadership />} />
+        <Route path="initiatives" element={<Initiatives />} />
+        <Route path="*" element={<Placeholder title="Page not found" />} />
+      </Route>
+    </Routes>
   );
 }

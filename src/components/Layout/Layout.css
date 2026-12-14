@@ -1,0 +1,17 @@
+/* data-reveal wale elements: scroll par neeche se upar fade-in */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 2rem, 0);
+  transition: opacity 0.8s var(--ease) var(--rd, 0s), transform 0.8s var(--ease) var(--rd, 0s);
+  will-change: opacity, transform;
+}
+[data-reveal="left"] { transform: translate3d(-2rem, 0, 0); }
+[data-reveal="right"] { transform: translate3d(2rem, 0, 0); }
+[data-reveal="fade"] { transform: none; }
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+}

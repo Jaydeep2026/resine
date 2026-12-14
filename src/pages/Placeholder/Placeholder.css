@@ -1,0 +1,14 @@
+.pl { padding: 8rem 0; text-align: center; }
+.pl__title { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 500; letter-spacing: -0.03em; }
+.pl__text { margin-top: 1rem; font-size: 1.1rem; }
+.pl__btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.9rem 2rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+.pl__btn:hover { background: var(--red-dark); }

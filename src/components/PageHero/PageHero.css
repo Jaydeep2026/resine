@@ -1,0 +1,66 @@
+.ph { padding: 0.9rem 0 0; --notch: 6rem; --fillet: 2.2rem; }
+
+/* Breadcrumb: Home • About us */
+.ph__crumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.ph__crumbs a { transition: color 0.3s; }
+.ph__crumbs a:hover { color: var(--red); }
+.ph__crumb { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--red); }
+.ph__dot { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--red); opacity: 0.45; }
+
+/* Center title + text */
+.ph__head { text-align: center; margin: 2.6rem auto 0; }
+.ph__title {
+  font-size: clamp(2.4rem, 4.2vw, 3.75rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.ph__text {
+  margin: 1.1rem auto 0;
+  max-width: 62rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* Full-width image with rounded corners + bottom-right notch */
+.ph__media {
+  position: relative;
+  margin-top: 2.6rem;
+  aspect-ratio: 3.1 / 1;
+}
+.ph__media img { width: 100%; height: 100%; object-fit: cover; border-radius: 2.5rem; background: #f3f3f3; }
+
+.ph__notch {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: var(--notch);
+  height: var(--notch);
+  background: #fff;
+  border-top-left-radius: 2.5rem;
+}
+/* ulte (inverted) corners: notch ko image se smoothly jodte hain */
+.ph__notch::before,
+.ph__notch::after {
+  content: "";
+  position: absolute;
+  width: var(--fillet);
+  height: var(--fillet);
+  background: radial-gradient(circle at 0 0, transparent calc(var(--fillet) - 1px), #fff var(--fillet));
+}
+.ph__notch::before { left: calc(var(--fillet) * -1); bottom: 0; }
+.ph__notch::after { right: 0; top: calc(var(--fillet) * -1); }
+
+@media (max-width: 64rem) {
+  .ph { --notch: 3.5rem; --fillet: 1.4rem; }
+  .ph__head { margin-top: 1.8rem; }
+  .ph__media { aspect-ratio: 16 / 10; margin-top: 1.8rem; }
+  .ph__media img { border-radius: 1.5rem; }
+  .ph__notch { border-top-left-radius: 1.2rem; }
+}

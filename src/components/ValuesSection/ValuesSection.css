@@ -1,0 +1,117 @@
+.vs { padding: 5.5rem 0 7rem; background: #fff; overflow: hidden; }
+.vs__inner { position: relative; }
+
+/* upar-left ka halka molecule shape */
+.vs__shape { position: absolute; top: -2.5rem; left: -1rem; width: 7.5rem; pointer-events: none; user-select: none; }
+.vs__shape img { display: block; width: 100%; height: auto; opacity: 0.9; }
+
+.vs__head { text-align: center; position: relative; }
+.vs__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+.vs__text {
+  max-width: 62rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #3d3d3d;
+}
+
+/* 3 cards upar, 2 neeche (center me) */
+.vs__grid {
+  --gap: 1.5rem;
+  --notch: 3.2rem;
+  --fillet: 1.2rem;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap);
+  margin-top: 3.2rem;
+}
+.vs__card {
+  position: relative;
+  flex: 0 0 calc((100% - var(--gap) * 2) / 3);
+  min-height: 17rem;
+  padding: 1.75rem 1.75rem 4rem;
+  background: #ddeffc;
+  border-radius: 1.7rem;
+}
+.vs__mol {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.8rem;
+  width: 8.5rem;
+  height: auto;
+  opacity: 0.55;
+  pointer-events: none;
+  user-select: none;
+}
+.vs__icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: #fff;
+}
+.vs__name {
+  position: relative;
+  margin-top: 1.3rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+}
+.vs__desc {
+  position: relative;
+  margin-top: 0.7rem;
+  max-width: 20.5rem;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: #333;
+}
+
+/* bottom-right notch (page ke white background se kata hua corner) */
+.vs__notch {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: var(--notch);
+  height: var(--notch);
+  background: #fff;
+  border-top-left-radius: 1.4rem;
+}
+.vs__notch::before,
+.vs__notch::after {
+  content: "";
+  position: absolute;
+  width: var(--fillet);
+  height: var(--fillet);
+  background: radial-gradient(circle at 0 0, transparent calc(var(--fillet) - 1px), #fff var(--fillet));
+}
+.vs__notch::before { left: calc(var(--fillet) * -1); bottom: 0; }
+.vs__notch::after { right: 0; top: calc(var(--fillet) * -1); }
+
+@media (max-width: 64rem) {
+  .vs { padding: 3.5rem 0 5rem; }
+  .vs__title { font-size: 2.75rem; }
+  .vs__card { flex-basis: calc((100% - var(--gap)) / 2); }
+}
+@media (max-width: 40rem) {
+  .vs__title { font-size: 2.1rem; }
+  .vs__text { font-size: 1rem; }
+  .vs__card { flex-basis: 100%; min-height: 0; }
+  .vs__shape { width: 5rem; }
+}
+.vs__icon img {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}

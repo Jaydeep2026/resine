@@ -90,10 +90,10 @@
 @keyframes ld-float {
   0%,
   100% {
-    transform: translate(0, 0) rotate(90deg);
+    transform: translate(0, 0) rotate(0deg);
   }
   50% {
-    transform: translate(0.6rem, -1.2rem) rotate(80deg);
+    transform: translate(0.6rem, -1.2rem) rotate(0deg);
   }
 }
 .ld__intro,

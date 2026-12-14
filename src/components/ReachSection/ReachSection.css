@@ -1,0 +1,294 @@
+.rc {
+  padding: 4rem 0 7rem;
+  background: #fff;
+}
+
+.rc__head {
+  text-align: center;
+}
+
+.rc__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+
+.rc__text {
+  max-width: 62rem;
+  margin: 0.5rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: #3d3d3d;
+}
+
+.rc__toggle {
+  position: relative;
+  display: flex;
+  width: fit-content;
+  margin: 2.5rem auto 0;
+  padding: 0.45rem;
+  border: 1px solid rgba(224, 0, 27, 0.4);
+  border-radius: 3rem;
+}
+
+.rc__indicator {
+  position: absolute;
+  top: 0.45rem;
+  left: 0;
+  height: 2.75rem;
+  border-radius: 3rem;
+  background: var(--red);
+  box-shadow: 0 0.5rem 1.25rem rgba(224, 0, 27, 0.3);
+  transition:
+    transform 0.5s var(--ease),
+    width 0.5s var(--ease);
+}
+
+.rc__tab {
+  position: relative;
+  z-index: 1;
+  height: 2.75rem;
+  padding: 0 1.8rem;
+  border-radius: 3rem;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--red);
+  transition:
+    color 0.4s,
+    font-weight 0.4s;
+}
+
+.rc__tab.is-active {
+  font-weight: 600;
+  color: #fff;
+}
+
+.rc__legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.rc__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 1.3rem;
+  border-radius: 3rem;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #444;
+  animation: rc-fade 0.5s var(--ease) both;
+}
+
+.rc__dot {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+}
+
+.rc__dot--distributor {
+  background: var(--red);
+}
+
+.rc__dot--sales {
+  background: #5bb9f5;
+}
+
+.rc__stage {
+  display: grid;
+  place-items: center;
+  min-height: 27rem;
+  margin-top: 2rem;
+}
+
+.rc__map {
+  position: relative;
+  width: 100%;
+  animation: rc-stage 0.7s var(--ease) both;
+}
+
+.rc__map--international {
+  max-width: 66rem;
+}
+
+.rc__map--india {
+  max-width: 23.75rem;
+}
+
+.rc__map > img {
+  width: 100%;
+  height: auto;
+  user-select: none;
+  pointer-events: none;
+}
+
+.rc__pin {
+  position: absolute;
+  z-index: 1;
+  width: 1.5rem;
+  height: 2rem;
+  opacity: 0;
+  transform: translate(-50%, -100%);
+  transform-origin: 50% 100%;
+  filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.25));
+  cursor: pointer;
+  outline: none;
+}
+
+.rc__pin svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rc__pin path {
+  fill: var(--red);
+}
+
+.rc__pin--sales path {
+  fill: #5bb9f5;
+}
+
+.rc__pin circle {
+  fill: #fff;
+  opacity: 0.9;
+}
+
+.rc.is-in .rc__pin {
+  animation: rc-drop 0.7s var(--ease) both;
+  animation-delay: calc(var(--order) * 90ms + 250ms);
+}
+
+.rc__pin:hover,
+.rc__pin:focus-visible {
+  z-index: 3;
+}
+
+.rc__tip {
+  position: absolute;
+  bottom: calc(100% + 0.4rem);
+  left: 50%;
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.5rem;
+  background: #222;
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+  color: #fff;
+  opacity: 0;
+  transform: translate(-50%, 0.3rem);
+  transition:
+    opacity 0.3s,
+    transform 0.3s var(--ease);
+  pointer-events: none;
+}
+
+.rc__pin:hover .rc__tip,
+.rc__pin:focus-visible .rc__tip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@keyframes rc-drop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, calc(-100% - 1.5rem)) scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -100%) scale(1);
+  }
+}
+
+@keyframes rc-stage {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+@keyframes rc-fade {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rc__indicator,
+  .rc__tab,
+  .rc__tip {
+    transition: none;
+  }
+
+  .rc__map,
+  .rc__chip {
+    animation: none;
+  }
+
+  .rc.is-in .rc__pin {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 64rem) {
+  .rc {
+    padding: 3rem 0 5rem;
+  }
+
+  .rc__title {
+    font-size: 2.75rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .rc {
+    padding: 2.5rem 0 4rem;
+  }
+
+  .rc__title {
+    font-size: 2.1rem;
+  }
+
+  .rc__text {
+    font-size: 1rem;
+  }
+
+  .rc__toggle {
+    margin-top: 1.75rem;
+  }
+
+  .rc__tab {
+    padding: 0 1.4rem;
+    font-size: 1rem;
+  }
+
+  .rc__stage {
+    min-height: 15rem;
+    margin-top: 1.5rem;
+  }
+
+  .rc__map--india {
+    max-width: 17rem;
+  }
+
+  .rc__chip {
+    padding: 0.45rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .rc__pin {
+    width: 1.1rem;
+    height: 1.5rem;
+  }
+}

@@ -59,7 +59,7 @@ export default function PioneeringSection() {
   return (
     <section className={`pt ${inView ? "is-in" : ""}`} ref={ref}>
       <span className="pt__shape">
-        <img src="/images/shape-1.png" alt="" aria-hidden="true" />
+        <img src="/images/shape/shape-4.webp" alt="" aria-hidden="true" />
       </span>
 
       <div className="container">

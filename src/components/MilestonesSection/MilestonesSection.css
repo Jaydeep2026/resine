@@ -1,0 +1,253 @@
+.ms {
+  position: relative;
+  overflow: hidden;
+  padding: 4rem 0 5rem;
+  background: #fff;
+}
+
+.ms__inner {
+  position: relative;
+}
+
+.ms__head {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 2.75rem;
+  text-align: center;
+}
+
+.ms__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+
+.ms__text {
+  max-width: 52rem;
+  margin: 0.5rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: #3d3d3d;
+}
+
+.ms__viewport {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.ms__track {
+  list-style: none;
+  display: flex;
+  transform: translateX(calc(var(--i) * -100% / var(--n)));
+  transition: transform 0.8s var(--ease);
+}
+
+.ms__item {
+  --pad: 1.55rem;
+  flex: 0 0 calc(100% / var(--n));
+  min-width: 0;
+  padding: 0 var(--pad);
+  text-align: center;
+}
+
+.ms__card {
+  --r: 1rem;
+  position: relative;
+  margin: 0;
+  aspect-ratio: 1.6 / 1;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  clip-path: inset(0 round 1.5rem);
+  background: #e6e9ec;
+}
+
+.ms__card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ms__notch {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  z-index: 2;
+  width: calc(2.2rem + 1px);
+  height: calc(2.3rem + 1px);
+  background: #fff;
+  border-top-left-radius: var(--r);
+  pointer-events: none;
+}
+
+.ms__notch::before,
+.ms__notch::after {
+  content: "";
+  position: absolute;
+  width: var(--r);
+  height: var(--r);
+  background: radial-gradient(circle at 0 0, transparent var(--r), #fff calc(var(--r) + 1px));
+}
+
+.ms__notch::before {
+  left: calc(var(--r) * -1);
+  bottom: 0;
+}
+
+.ms__notch::after {
+  right: 0;
+  top: calc(var(--r) * -1);
+}
+
+.ms__axis {
+  position: relative;
+  height: 1.3rem;
+  margin: 1.2rem calc(var(--pad) * -1) 0;
+  background: linear-gradient(90deg, #d8d8d8 1px, transparent 1px) 0 0 / calc(100% / 6) 0.65rem
+    repeat-x;
+}
+
+.ms__axis::before {
+  content: "";
+  position: absolute;
+  top: 0.2rem;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: #e3e3e3;
+}
+
+.ms__axis::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 100%;
+  background: var(--red);
+}
+
+.ms__year {
+  margin-top: 0.4rem;
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--red);
+}
+
+.ms__desc {
+  max-width: 16rem;
+  margin: 0.5rem auto 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+.ms__controls {
+  position: relative;
+  z-index: 1;
+  margin-top: 1.5rem;
+}
+
+.ms__shape {
+  position: absolute;
+  top: -1.5rem;
+  left: 0;
+  z-index: 0;
+  width: 8.5rem;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+  transform: translate3d(0, calc(var(--py, 0) * 3rem), 0);
+}
+
+.ms__shape img {
+  display: block;
+  width: 100%;
+  height: auto;
+  animation: ms-float 10s ease-in-out infinite;
+}
+
+@keyframes ms-float {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(0.5rem, -1rem) rotate(4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ms__track {
+    transition: none;
+  }
+
+  .ms__shape {
+    transform: none;
+  }
+
+  .ms__shape img {
+    animation: none;
+  }
+}
+
+@media (max-width: 64rem) {
+  .ms {
+    padding: 3rem 0 4rem;
+  }
+
+  .ms__title {
+    font-size: 2.75rem;
+  }
+
+  .ms__item {
+    --pad: 1rem;
+  }
+
+  .ms__shape {
+    width: 6.5rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .ms__title {
+    font-size: 2.1rem;
+  }
+
+  .ms__text {
+    font-size: 1rem;
+  }
+
+  .ms__item {
+    --pad: 0.5rem;
+  }
+
+  .ms__card {
+    --r: 0.75rem;
+    border-radius: 1.1rem;
+    clip-path: inset(0 round 1.1rem);
+  }
+
+  .ms__notch {
+    width: calc(1.7rem + 1px);
+    height: calc(1.8rem + 1px);
+  }
+
+  .ms__year {
+    font-size: 1.4rem;
+  }
+
+  .ms__desc {
+    font-size: 0.9rem;
+  }
+
+  .ms__shape {
+    width: 4.5rem;
+    opacity: 0.85;
+  }
+}

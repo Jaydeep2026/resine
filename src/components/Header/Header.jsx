@@ -1,58 +1,126 @@
-import { useState, useRef, useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import MegaMenu from "../MegaMenu/MegaMenu";
 import LanguageSwitcher from "../LanguageSwitcher/LanguageSwitcher";
+import { getLenis } from "../../lib/lenis";
 import { logo, menu } from "../../data/content";
 import "./Header.css";
 
 const Chevron = ({ open }) => (
-  <svg className={`hd-chev ${open ? "is-open" : ""}`} viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2"><path d="m6 9 6 6 6-6" /></svg>
+  <svg
+    className={`hd-chev ${open ? "is-open" : ""}`}
+    viewBox="0 0 24 24"
+    width="16"
+    height="16"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+  >
+    <path d="m6 9 6 6 6-6" />
+  </svg>
 );
 
 export default function Header() {
+  const { pathname } = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [companyOpen, setCompanyOpen] = useState(false);
-  const [mCompany, setMCompany] = useState(false);
+  const [mobileCompanyOpen, setMobileCompanyOpen] = useState(false);
   const closeTimer = useRef();
 
-  const enter = () => { clearTimeout(closeTimer.current); setCompanyOpen(true); };
-  const leave = () => { closeTimer.current = setTimeout(() => setCompanyOpen(false), 120); };
+  const companyActive = menu.company.links.some((link) => link.to === pathname);
 
-  useEffect(() => { document.body.style.overflow = mobileOpen ? "hidden" : ""; }, [mobileOpen]);
+  const openMenu = () => {
+    clearTimeout(closeTimer.current);
+    setCompanyOpen(true);
+  };
+
+  const closeMenu = () => {
+    closeTimer.current = setTimeout(() => setCompanyOpen(false), 120);
+  };
+
+  useEffect(() => {
+    setMobileOpen(false);
+    setCompanyOpen(false);
+    setMobileCompanyOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    const lenis = getLenis();
+    if (!lenis) return;
+    if (mobileOpen) lenis.stop();
+    else lenis.start();
+  }, [mobileOpen]);
 
   return (
     <header className="hd">
       <div className="container hd__bar">
-        <button className={`hd__burger ${mobileOpen ? "is-open" : ""}`} aria-label="Menu" onClick={() => setMobileOpen(!mobileOpen)}>
-          <span /><span /><span />
+        <button
+          className={`hd__burger ${mobileOpen ? "is-open" : ""}`}
+          aria-label="Menu"
+          onClick={() => setMobileOpen(!mobileOpen)}
+        >
+          <span />
+          <span />
+          <span />
         </button>
 
-        <a href="/" className="hd__logo"><img src={logo} alt="Resins & Plastics Ltd." /></a>
+        <Link to="/" className="hd__logo">
+          <img src={logo} alt="Resins & Plastics Ltd." />
+        </Link>
 
         <nav className="hd__nav">
-          <div onMouseEnter={enter} onMouseLeave={leave}>
-            <button className="hd__link">Our Company <Chevron open={companyOpen} /></button>
+          <div onMouseEnter={openMenu} onMouseLeave={closeMenu}>
+            <button className={`hd__link ${companyActive ? "hd__link--active" : ""}`}>
+              Our Company <Chevron open={companyOpen} />
+            </button>
             <MegaMenu open={companyOpen} data={menu.company} />
           </div>
-          {menu.nav.map((n) => <a key={n} href="#" className="hd__link">{n}</a>)}
+          {menu.nav.map((item) => (
+            <NavLink key={item.to} to={item.to} className="hd__link">
+              {item.label}
+            </NavLink>
+          ))}
         </nav>
 
-        <div className="hd__lang"><LanguageSwitcher /></div>
-        <a href="#" className="hd__cta">Contact Us</a>
+        <div className="hd__lang">
+          <LanguageSwitcher />
+        </div>
+        <Link to="/contact" className="hd__cta">
+          Contact Us
+        </Link>
       </div>
 
-      <div className={`hd__mobile ${mobileOpen ? "is-open" : ""}`}>
+      <div className={`hd__mobile ${mobileOpen ? "is-open" : ""}`} data-lenis-prevent>
         <div className="hd__m-items">
           <div className="hd__m-item">
-            <button className={`hd__m-link ${mCompany ? "is-active" : ""}`} onClick={() => setMCompany(!mCompany)}>
-              Our Company <Chevron open={mCompany} />
+            <button
+              className={`hd__m-link ${mobileCompanyOpen || companyActive ? "is-active" : ""}`}
+              onClick={() => setMobileCompanyOpen(!mobileCompanyOpen)}
+            >
+              Our Company <Chevron open={mobileCompanyOpen} />
             </button>
-            <div className={`hd__m-sub ${mCompany ? "is-open" : ""}`}>
-              <ul>{menu.company.links.map((l) => <li key={l}><a href="#">{l}</a></li>)}</ul>
+            <div className={`hd__m-sub ${mobileCompanyOpen ? "is-open" : ""}`}>
+              <ul>
+                {menu.company.links.map((link) => (
+                  <li key={link.to}>
+                    <Link to={link.to}>{link.label}</Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
-          {menu.nav.map((n) => <div className="hd__m-item" key={n}><a href="#" className="hd__m-link">{n}</a></div>)}
+          {menu.nav.map((item) => (
+            <div className="hd__m-item" key={item.to}>
+              <NavLink to={item.to} className="hd__m-link">
+                {item.label}
+              </NavLink>
+            </div>
+          ))}
         </div>
-        <a href="#" className="hd__cta hd__cta--m">Contact Us</a>
+        <Link to="/contact" className="hd__cta hd__cta--m">
+          Contact Us
+        </Link>
       </div>
     </header>
   );
