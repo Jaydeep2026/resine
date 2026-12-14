@@ -1,5 +1,5 @@
 export const logo = "/images/logo.png";
-const U = "https://resplast.com/wp-content/uploads/";
+
 
 export const menu = {
   company: {
@@ -24,11 +24,11 @@ export const menu = {
 };
 
 export const heroSlides = [
-  { id: 1, title: "Resins", sub: "that power industries", text: "With a legacy of precision and scale, we deliver resin technologies that set benchmarks across industries.", img: U + "2025/11/banner-1.webp" },
-  { id: 2, title: "Superior Resins", sub: "for better gloss", text: "Our resins are trusted for delivering premium gloss and protection, ensuring products look as good as they perform.", img: U + "2025/11/banner-2.webp" },
-  { id: 3, title: "Durable Resins", sub: "for tough equipment", text: "Engineered for strength and reliability, our resins deliver consistent performance even in the most demanding applications.", img: U + "2025/11/Frame-1707481609.webp" },
-  { id: 4, title: "Industrial Resins", sub: "that stand the test of time", text: "We create industrial resins that go beyond performance, offering unmatched durability and precision to help industries thrive over time.", img: U + "2026/01/banner-4-1.webp" },
-  { id: 5, title: "Sustainability", sub: "at the core of our work", text: "Our commitment to sustainability ensures resin technologies that perform reliably while reducing environmental impact.", img: U + "2025/11/banner-5.webp" },
+  { id: 1, title: "Resins", sub: "that power industries", text: "With a legacy of precision and scale, we deliver resin technologies that set benchmarks across industries.", img: "/images/banner-1.webp" },
+  { id: 2, title: "Superior Resins", sub: "for better gloss", text: "Our resins are trusted for delivering premium gloss and protection, ensuring products look as good as they perform.", img: "/images/banner-2.webp" },
+  { id: 3, title: "Durable Resins", sub: "for tough equipment", text: "Engineered for strength and reliability, our resins deliver consistent performance even in the most demanding applications.", img:  "/images/Frame-1707481609.webp" },
+  { id: 4, title: "Industrial Resins", sub: "that stand the test of time", text: "We create industrial resins that go beyond performance, offering unmatched durability and precision to help industries thrive over time.", img:  "/images/banner-4-1.webp" },
+  { id: 5, title: "Sustainability", sub: "at the core of our work", text: "Our commitment to sustainability ensures resin technologies that perform reliably while reducing environmental impact.", img: "/images/banner-5.webp" },
 ];
 
 export const spotlight = [
