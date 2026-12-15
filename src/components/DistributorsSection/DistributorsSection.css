@@ -1,0 +1,340 @@
+
+.dsn {
+  padding: 0 0 7rem;
+  background: #fff;
+}
+
+.dsn__head {
+  text-align: center;
+}
+
+.dsn__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+
+.dsn__text {
+  max-width: 62rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+/* Main Panel */
+
+.dsn__panel {
+  margin-top: 3.2rem;
+  border-radius: 2.5rem;
+  overflow: hidden;
+  background: #ddeffc;
+}
+
+.dsn__top {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 0.9fr);
+  gap: 3rem;
+  align-items: start;
+  padding: 2.6rem;
+  background: #cbe7fa;
+}
+
+.dsn__h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: #1a1a1a;
+}
+
+.dsn__p {
+  max-width: 38rem;
+  margin-top: 1.2rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+/* Information Card */
+
+.dsn__info {
+  background: #fff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.dsn__info-title {
+  padding: 1.3rem 1.8rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.dsn__info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 1.1rem 1.8rem;
+}
+
+/* Common Icon and Text Rows */
+
+.dsn__row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 0;
+}
+
+.dsn__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.7rem;
+  height: 2.7rem;
+  border: 1px solid #f5d5d9;
+  border-radius: 50%;
+  background: #fff;
+  color: #e0001b;
+  font-size: 1rem;
+}
+
+.dsn__icon svg {
+  color: #e0001b;
+  flex-shrink: 0;
+}
+
+.dsn__val {
+  min-width: 0;
+  font-size: 1rem;
+  color: #1a1a1a;
+  overflow-wrap: anywhere;
+}
+
+.dsn__val a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.dsn__val a:hover {
+  color: var(--red);
+}
+
+/* Sales Team Section */
+
+.dsn__bottom {
+  padding: 2.4rem 2.6rem 2.8rem;
+}
+
+.dsn__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* Search */
+
+.dsn__search {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: min(100%, 27rem);
+  height: 3.4rem;
+  padding: 0 1.3rem;
+  background: #fff;
+  border-radius: 1rem;
+  cursor: text;
+}
+
+.dsn__search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  font: inherit;
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+
+.dsn__search input::placeholder {
+  color: #a0a0a0;
+}
+
+.dsn__search:focus-within {
+  box-shadow: 0 0 0 2px rgba(224, 0, 27, 0.25);
+}
+
+.dsn__search svg {
+  flex: none;
+  color: #e0001b;
+  font-size: 1.2rem;
+}
+
+/* Sales Cards Grid */
+
+.dsn__grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  margin-top: 2rem;
+}
+
+.dsn__card {
+  background: #fff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.dsn__city {
+  padding: 1.3rem 1.8rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.dsn__rows {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+  padding: 1.3rem 1.8rem 1.5rem;
+}
+
+/* Empty Search Result */
+
+.dsn__empty {
+  margin-top: 2rem;
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.05rem;
+  color: #555;
+  background: #fff;
+  border-radius: 1.5rem;
+}
+
+/* Tablet */
+
+@media (max-width: 64rem) {
+  .dsn {
+    padding-bottom: 5rem;
+  }
+
+  .dsn__title {
+    font-size: 2.75rem;
+  }
+
+  .dsn__top {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+    padding: 2rem;
+  }
+
+  .dsn__bottom {
+    padding: 2rem;
+  }
+
+  .dsn__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 40rem) {
+  .dsn {
+    padding-bottom: 3.5rem;
+  }
+
+  .dsn__title {
+    font-size: 2.1rem;
+  }
+
+  .dsn__text {
+    font-size: 1rem;
+  }
+
+  .dsn__panel {
+    border-radius: 1.8rem;
+    margin-top: 2rem;
+  }
+
+  .dsn__top {
+    padding: 1.4rem;
+    gap: 1.5rem;
+  }
+
+  .dsn__h3 {
+    font-size: 1.45rem;
+  }
+
+  .dsn__p {
+    font-size: 1rem;
+    margin-top: 0.8rem;
+  }
+
+  .dsn__info {
+    border-radius: 1.2rem;
+  }
+
+  .dsn__info-title,
+  .dsn__city {
+    padding: 1.1rem 1.4rem;
+  }
+
+  .dsn__info-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+    padding: 1rem 1.4rem;
+  }
+
+  .dsn__row {
+    gap: 0.7rem;
+  }
+
+  .dsn__icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 0.9rem;
+  }
+
+  .dsn__val {
+    font-size: 0.95rem;
+  }
+
+  .dsn__bottom {
+    padding: 1.4rem 1.4rem 1.8rem;
+  }
+
+  .dsn__bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .dsn__search {
+    width: 100%;
+    height: 3.2rem;
+  }
+
+  .dsn__grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    margin-top: 1.5rem;
+  }
+
+  .dsn__rows {
+    gap: 0.9rem;
+    padding: 1.2rem 1.4rem 1.4rem;
+  }
+}

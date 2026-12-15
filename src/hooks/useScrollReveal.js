@@ -1,39 +1,72 @@
 import { useEffect } from "react";
 
-/* [data-reveal] wale elements screen me aate hi animate hote hain */
-export default function useScrollReveal(dep) {
+const SELECTOR = "[data-reveal]";
+const ROOT_MARGIN = "0px 0px -8% 0px";
+
+export default function useScrollReveal(dependency) {
   useEffect(() => {
-    const els = [...document.querySelectorAll("[data-reveal]")];
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    // group: andar ke children ek ke baad ek (stagger)
-    document.querySelectorAll("[data-reveal-group]").forEach((g) => {
-      const step = parseFloat(g.dataset.revealGroup) || 0.1;
-      [...g.querySelectorAll(":scope > [data-reveal]")].forEach((c, i) =>
-        c.style.setProperty("--rd", `${i * step}s`)
-      );
+    const intersection =
+      typeof IntersectionObserver === "undefined"
+        ? null
+        : new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add("is-revealed");
+                intersection.unobserve(entry.target);
+              });
+            },
+            { threshold: 0, rootMargin: ROOT_MARGIN }
+          );
+
+    const setDelay = (element) => {
+      const parent = element.parentElement;
+
+      if (parent && parent.dataset.revealGroup) {
+        const step = parseFloat(parent.dataset.revealGroup) || 0.1;
+        const siblings = Array.from(parent.children).filter((child) =>
+          child.hasAttribute("data-reveal")
+        );
+        element.style.setProperty("--rd", `${siblings.indexOf(element) * step}s`);
+      }
+
+      if (element.dataset.delay) element.style.setProperty("--rd", `${element.dataset.delay}s`);
+    };
+
+    const register = (element) => {
+      if (!element.dataset.revealReady) {
+        element.dataset.revealReady = "true";
+        setDelay(element);
+      }
+
+      if (element.classList.contains("is-revealed")) return;
+
+      if (reduceMotion || !intersection) element.classList.add("is-revealed");
+      else intersection.observe(element);
+    };
+
+    const scan = (root) => {
+      if (root.matches && root.matches(SELECTOR)) register(root);
+      root.querySelectorAll(SELECTOR).forEach(register);
+    };
+
+    scan(document.body);
+
+    const mutations = new MutationObserver((records) => {
+      records.forEach((record) => {
+        record.addedNodes.forEach((node) => {
+          if (node.nodeType === 1) scan(node);
+        });
+      });
     });
-    // single delay: data-delay="0.2"
-    els.forEach((el) => {
-      if (el.dataset.delay) el.style.setProperty("--rd", `${el.dataset.delay}s`);
-    });
 
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || !("IntersectionObserver" in window)) {
-      els.forEach((el) => el.classList.add("is-revealed"));
-      return;
-    }
+    mutations.observe(document.body, { childList: true, subtree: true });
 
-    const io = new IntersectionObserver(
-      (entries) =>
-        entries.forEach((en) => {
-          if (en.isIntersecting) {
-            en.target.classList.add("is-revealed");
-            io.unobserve(en.target);
-          }
-        }),
-      { threshold: 0.15, rootMargin: "0px 0px -8% 0px" }
-    );
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
-  }, [dep]);
+    return () => {
+      mutations.disconnect();
+      if (intersection) intersection.disconnect();
+    };
+  }, [dependency]);
 }

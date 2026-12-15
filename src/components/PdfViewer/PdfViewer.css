@@ -1,0 +1,70 @@
+.pv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.pv__page {
+  position: relative;
+  width: 100%;
+  max-width: 60rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: #f1f1f1;
+  box-shadow: 0 0.25rem 1.5rem rgba(0, 0, 0, 0.12);
+}
+
+.pv__page:not(.is-ready) {
+  background: linear-gradient(100deg, #f1f1f1 40%, #fafafa 50%, #f1f1f1 60%) 0 0 / 200% 100%;
+  animation: pv-shimmer 1.4s linear infinite;
+}
+
+.pv__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.pv__page.is-ready .pv__canvas {
+  opacity: 1;
+}
+
+.pv__status {
+  padding: 3rem 0;
+  text-align: center;
+  color: #6b6b6b;
+}
+
+.pv__status a {
+  color: var(--red);
+  font-weight: 500;
+}
+
+@keyframes pv-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pv__page:not(.is-ready) {
+    animation: none;
+  }
+
+  .pv__canvas {
+    transition: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .pv {
+    gap: 1rem;
+  }
+
+  .pv__page {
+    border-radius: 0.35rem;
+  }
+}

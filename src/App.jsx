@@ -6,6 +6,13 @@ import Placeholder from "./pages/Placeholder/Placeholder";
 import VisionValues from "./pages/VisionValues/VisionValues";
 import Leadership from "./pages/Leadership/Leadership";
 import Initiatives from "./pages/Initiatives/Initiatives";
+import ResearchDevelopment from "./pages/ResearchDevelopment/ResearchDevelopment";
+import { lazy, Suspense } from "react";
+import Careers from "./pages/Careers/Careers";
+import News from "./pages/News/News";
+import Contact from "./pages/Contact/Contact";
+
+const GriReport = lazy(() => import("./pages/GriReport/GriReport"));
 
 export default function App() {
   return (
@@ -16,6 +23,11 @@ export default function App() {
         <Route path="vision-values" element={<VisionValues />} />
         <Route path="leadership" element={<Leadership />} />
         <Route path="initiatives" element={<Initiatives />} />
+        <Route path="research-development" element={<ResearchDevelopment />} />
+        <Route path="gri-report" element={<Suspense fallback={null}> <GriReport /> </Suspense> }/>
+        <Route path="careers" element={<Careers />} />
+        <Route path="news-updates" element={<News />} />
+        <Route path="contact" element={<Contact />} />
         <Route path="*" element={<Placeholder title="Page not found" />} />
       </Route>
     </Routes>

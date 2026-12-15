@@ -1,0 +1,50 @@
+.gri {
+  padding: 0.5rem 0 6rem;
+  background: #fff;
+}
+
+.gri__action {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.gri__download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1.75rem;
+  border-radius: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--red);
+
+}
+
+.gri__download img {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.gri__viewer {
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 40rem) {
+  .gri {
+    padding-bottom: 4rem;
+  }
+
+  .gri__action {
+    margin-top: 1.5rem;
+  }
+
+  .gri__download {
+    padding: 0.7rem 1.4rem;
+    font-size: 1rem;
+  }
+
+  .gri__viewer {
+    margin-top: 1.75rem;
+  }
+}

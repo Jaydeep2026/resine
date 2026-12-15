@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { leaders } from "../../data/content";
 import "./LeadersSection.css";
 
-export default function LeadersSection() {
-  const { title, text, features } = leaders;
+export default function LeadersSection({ data = leaders }) {
+  const { title, text, features } = data;
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
 

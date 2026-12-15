@@ -1,0 +1,174 @@
+.cgl {
+  padding: 0.5rem 0 5rem;
+  background: #fff;
+}
+
+.cgl__head {
+  text-align: center;
+}
+.cgl__title {
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+.cgl__text {
+  max-width: 54rem;
+  margin: 0.7rem auto 0;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+.cgl__viewport {
+  --gap: 1.4rem;
+  --notch: 3.1rem;
+  --fillet: 1.1rem;
+  margin-top: 2.6rem;
+}
+
+/* desktop / tablet: 3x2 grid */
+.cgl__list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+}
+
+.cgl__card {
+  position: relative;
+  aspect-ratio: 538 / 370;
+  margin: 0;
+  border-radius: 1.7rem;
+  overflow: hidden;
+  background: #e8eef3;
+}
+.cgl__card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease);
+}
+.cgl__card:hover img {
+  transform: scale(1.05);
+}
+
+/* photo ke neeche halka dark gradient + caption */
+.cgl__card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 38%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0));
+  pointer-events: none;
+}
+.cgl__caption {
+  position: absolute;
+  left: 1.5rem;
+  right: calc(var(--notch) + 0.8rem);
+  bottom: 1.2rem;
+  z-index: 2;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: #fff;
+}
+
+/* bottom-right notch */
+.cgl__notch {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  z-index: 3;
+  width: var(--notch);
+  height: var(--notch);
+  background: #fff;
+  border-top-left-radius: 1.3rem;
+}
+.cgl__notch::before,
+.cgl__notch::after {
+  content: "";
+  position: absolute;
+  width: var(--fillet);
+  height: var(--fillet);
+  background: radial-gradient(
+    circle at 0 0,
+    transparent calc(var(--fillet) - 1px),
+    #fff var(--fillet)
+  );
+}
+.cgl__notch::before {
+  left: calc(var(--fillet) * -1);
+  bottom: 0;
+}
+.cgl__notch::after {
+  right: 0;
+  top: calc(var(--fillet) * -1);
+}
+
+/* mobile: swiper (--i current, --n visible) */
+.cgl__viewport.is-slider {
+  overflow: hidden;
+  touch-action: pan-y;
+}
+.cgl__viewport.is-slider .cgl__list {
+  display: flex;
+  gap: 0;
+  margin: 0 calc(var(--gap) / -2);
+  transform: translateX(calc(var(--i) * -100% / var(--n)));
+  transition: transform 0.7s var(--ease);
+}
+.cgl__viewport.is-slider .cgl__item {
+  flex: 0 0 calc(100% / var(--n));
+  min-width: 0;
+  padding: 0 calc(var(--gap) / 2);
+}
+
+.cgl__controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.6rem;
+}
+
+@media (max-width: 64rem) {
+  .cgl {
+    padding-bottom: 4rem;
+  }
+  .cgl__title {
+    font-size: 2.4rem;
+  }
+  .cgl__viewport {
+    --gap: 1rem;
+  }
+  .cgl__caption {
+    font-size: 0.85rem;
+    left: 1.1rem;
+    bottom: 0.9rem;
+  }
+}
+@media (max-width: 40rem) {
+  .cgl__title {
+    font-size: 1.9rem;
+  }
+  .cgl__text {
+    font-size: 0.95rem;
+  }
+  .cgl__viewport {
+    --gap: 1rem;
+    margin-top: 2rem;
+  }
+  .cgl__caption {
+    font-size: 0.95rem;
+    left: 1.2rem;
+    bottom: 1.1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cgl__card img,
+  .cgl__viewport.is-slider .cgl__list {
+    transition: none;
+  }
+}

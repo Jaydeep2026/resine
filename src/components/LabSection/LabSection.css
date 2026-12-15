@@ -1,0 +1,353 @@
+.lab {
+  position: relative;
+  padding: 5rem 0 7rem;
+  background: #fff;
+  overflow: hidden;
+  --lab-bg: #ddeffc;
+}
+
+/* edge molecules */
+.lab__shape {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+.lab__shape img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.lab__shape--l {
+  top: 50%;
+  left: -2rem;
+  width: 10.5rem;
+  transform: translateY(-50%);
+}
+.lab__shape--r {
+  top: 50%;
+  right: -2.5rem;
+  width: 12rem;
+  transform: translateY(-50%);
+}
+
+.lab__head {
+  text-align: center;
+  position: relative;
+}
+.lab__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+.lab__text {
+  max-width: 62rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+.lab__card {
+  display: flex;
+  margin-top: 3.2rem;
+  min-height: 29rem;
+  background: var(--lab-bg);
+  border-radius: 2.5rem;
+  overflow: hidden;
+}
+
+/* ---- image side ---- */
+.lab__media {
+  --notch: 6rem;
+  --fillet: 2.2rem;
+  position: relative;
+  flex: 0 0 41.3%;
+  overflow: hidden;
+  border-radius: 2.5rem 0 0 2.5rem;
+}
+.lab__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translateX(-100%);
+  transition: transform 1s var(--ease);
+  will-change: transform;
+}
+.lab__img.is-active {
+  transform: translateX(0);
+}
+.lab__img.is-above {
+  transform: translateX(100%);
+}
+.lab__img.is-below {
+  transform: translateX(-100%);
+}
+
+/* bottom-right notch (card ke colour ka) */
+.lab__notch {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  z-index: 2;
+  width: var(--notch);
+  height: var(--notch);
+  background: var(--lab-bg);
+  border-top-left-radius: 2.5rem;
+}
+.lab__notch::before,
+.lab__notch::after {
+  content: "";
+  position: absolute;
+  width: var(--fillet);
+  height: var(--fillet);
+  background: radial-gradient(
+    circle at 0 0,
+    transparent calc(var(--fillet) - 1px),
+    var(--lab-bg) var(--fillet)
+  );
+}
+.lab__notch::before {
+  left: calc(var(--fillet) * -1);
+  bottom: 0;
+}
+.lab__notch::after {
+  right: 0;
+  top: calc(var(--fillet) * -1);
+}
+
+/* ---- accordion side ---- */
+.lab__panel {
+  flex: 1;
+  padding: 1.6rem 2.2rem 1.4rem 2.6rem;
+  align-self: center;
+}
+.lab__item {
+  border-bottom: 1px solid rgba(26, 26, 26, 0.18);
+}
+.lab__item:last-child {
+  border-bottom: 0;
+}
+
+.lab__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  padding: 1.3rem 0;
+  background: none;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  color: #1a1a1a;
+}
+.lab__name {
+  font-size: 1.55rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  transition: color 0.3s;
+}
+.lab__trigger:hover .lab__name {
+  color: var(--red);
+}
+
+/* red circle with + / - */
+.lab__toggle {
+  position: relative;
+  flex: none;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--red);
+  transition: transform 0.4s var(--ease), background 0.3s;
+}
+.lab__trigger:hover .lab__toggle {
+  background: var(--red-dark);
+}
+.lab__toggle::before,
+.lab__toggle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.85rem;
+  height: 2px;
+  margin: -1px 0 0 -0.425rem;
+  background: #fff;
+  border-radius: 2px;
+  transition: transform 0.4s var(--ease);
+}
+.lab__toggle::after {
+  transform: rotate(90deg);
+}
+.lab__item.is-open .lab__toggle::after {
+  transform: rotate(0deg);
+}
+
+/* smooth open / close */
+.lab__body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.6s var(--ease);
+}
+.lab__item.is-open .lab__body {
+  grid-template-rows: 1fr;
+}
+.lab__desc {
+  overflow: hidden;
+  min-height: 0;
+  max-width: 38rem;
+  font-size: 1.08rem;
+  line-height: 1.5;
+  color: #333;
+  opacity: 0;
+  transform: translateY(0.6rem);
+  transition: opacity 0.5s var(--ease), transform 0.6s var(--ease);
+}
+.lab__item.is-open .lab__desc {
+  opacity: 1;
+  transform: none;
+  padding-bottom: 1.5rem;
+  transition-delay: 0.15s;
+}
+
+/* heading ke bina (Careers): upar ka extra gap hata do */
+.lab--flush {
+  padding-top: 0;
+  margin-top: -1.7rem;
+}
+
+/* Careers: thoda compact card aur chhota text */
+.lab--flush .lab__card {
+  min-height: 25rem;
+  border-radius: 2.1rem;
+}
+.lab--flush .lab__media {
+  border-radius: 2.1rem 0 0 2.1rem;
+  --notch: 5rem;
+  --fillet: 1.8rem;
+}
+.lab--flush .lab__notch {
+  border-top-left-radius: 2rem;
+}
+.lab--flush .lab__panel {
+  padding: 1.2rem 2rem 1rem 2.4rem;
+}
+.lab--flush .lab__trigger {
+  padding: 1.1rem 0;
+}
+.lab--flush .lab__name {
+  font-size: 1.35rem;
+}
+.lab--flush .lab__desc {
+  font-size: 1rem;
+}
+.lab--flush .lab__list {
+  gap: 0.55rem;
+}
+.lab--flush .lab__toggle {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* bullet list wala item (Careers) */
+.lab__desc--list {
+  max-width: none;
+}
+.lab__list {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  padding-top: 0.2rem;
+}
+.lab__list li {
+  position: relative;
+  padding-left: 1.3rem;
+}
+.lab__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 0.38rem;
+  height: 0.38rem;
+  background: #333;
+}
+
+@media (max-width: 64rem) {
+  .lab {
+    padding: 3rem 0 5rem;
+  }
+  .lab__title {
+    font-size: 2.75rem;
+  }
+  .lab__card {
+    flex-direction: column;
+    min-height: 0;
+  }
+  .lab__media {
+    flex: none;
+    height: 22rem;
+    border-radius: 2.5rem 2.5rem 0 0;
+    --notch: 4rem;
+    --fillet: 1.4rem;
+  }
+  .lab__panel {
+    padding: 1.5rem 1.6rem 1.2rem;
+    align-self: auto;
+  }
+  .lab__name {
+    font-size: 1.3rem;
+  }
+  .lab__desc {
+    font-size: 1rem;
+  }
+  /* Careers (flush) ke tablet/mobile overrides */
+  .lab--flush {
+    padding-top: 0;
+  }
+  .lab--flush .lab__card {
+    min-height: 0;
+  }
+  .lab--flush .lab__media {
+    border-radius: 2.1rem 2.1rem 0 0;
+    --notch: 4rem;
+    --fillet: 1.4rem;
+  }
+  .lab--flush .lab__panel {
+    padding: 1.2rem 1.4rem 1rem;
+  }
+  .lab--flush .lab__name {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 40rem) {
+  .lab__title {
+    font-size: 2.1rem;
+  }
+  .lab__text {
+    font-size: 1rem;
+  }
+  .lab__media {
+    height: 16rem;
+  }
+  .lab__shape--l,
+  .lab__shape--r {
+    width: 5.5rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab__img,
+  .lab__body,
+  .lab__desc,
+  .lab__toggle::before,
+  .lab__toggle::after {
+    transition: none;
+  }
+}

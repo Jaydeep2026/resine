@@ -17,3 +17,14 @@ button { font-family: inherit; border: 0; background: none; cursor: pointer; col
 img { display: block; max-width: 100%; }
 .container { width: calc(100% - 12rem); max-width: 100rem; margin: 0 auto; }
 @media (max-width: 64rem) { .container { width: calc(100% - 3rem); } }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
