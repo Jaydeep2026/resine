@@ -1,61 +1,305 @@
-/*
-  ============ DATA KAISE ADD KAREN (How to add) ============
 
-  1) NAYI REPORT (kisi bhi category me):
-       items me ek line jodo:
-       { id: "unique-id", title: "Jo naam card par dikhna chahiye", file: PDF + "file-name.pdf" }
-     - id har report ka alag hona chahiye (category ke andar)
-     - PDF file public/pdfs/ folder me rakho, yahan sirf uska naam likho
-     - Naya report sabse upar dikhana ho to line list ke shuru me daalo
+const PDF = "/images/ir/";
 
-  2) ANNUAL REPORT me Financial Year filter:
-       `annual` list me ek aur ["2026-2027"] jodo, bas.
-       (title, year aur file apne aap ban jate hain; file ka naam: annual-report-2026-2027.pdf)
+const createReports = (prefix, folder, files) =>
+  files.map((file, index) => ({
+    id: `${prefix}-${index + 1}`,
+    title: file.replace(/\.pdf$/i, "").replace(/[-_]/g, " "),
+    file: `${PDF}${folder}/${file}`,
+  }));
 
-  3) NAYI CATEGORY (left sidebar me):
-       categories me ek line jodo:
-       { id: "policies", label: "Policies", items: [ ...reports... ] }
-     Agar us category me bhi Financial Year filter chahiye to `yearFilter: true`
-     likho aur har report me `year: "2025-2026"` do.
+// ==========================================
+// 1. ANNUAL REPORTS
+// ==========================================
 
-  4) LOAD MORE: pageSize = pehli baar kitne, step = har click par kitne aur.
-
-  5) LAST SECTION (RTA): rows me line jodo { icon: "phone" | "mail" | "pin" | "building", text: "..." }
-     actions me naya button jodna ho to { title, text, label, href } ka ek block jodo.
-  ===========================================================
-*/
-
-const PDF = "/pdfs/";
-
-/* har report: { id, title, year (sirf Annual Reports me filter ke liye), file } */
 const annual = [
-  ["2025-2026"], ["2024-2025"], ["2015-2016"], ["2023-2024"], ["2017-2018"], ["2016-2017"],
-  ["2018-2019"], ["2019-2020"], ["2020-2021"], ["2021-2022"], ["2022-2023"],
-].map(([fy]) => ({
-  id: `ar-${fy}`,
-  title: `Annual Report ${fy}`,
-  year: fy,
-  file: `${PDF}annual-report-${fy}.pdf`,
-}));
+  {
+    id: "ar-2025-2026",
+    title: "Annual Report 2025-2026",
+    year: "2025-2026",
+    file: `${PDF}annual-report/RPL-ANNUAL-REPORT-2025-2026.pdf`,
+  },
+  {
+    id: "ar-2024-2025",
+    title: "Annual Report 2024-2025",
+    year: "2024-2025",
+    file: `${PDF}annual-report/ANNUAL-REPORT-2024-2025.pdf`,
+  },
+  {
+    id: "ar-2023-2024",
+    title: "Annual Report 2023-2024",
+    year: "2023-2024",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2023-24.pdf`,
+  },
+  {
+    id: "ar-2022-2023",
+    title: "Annual Report 2022-2023",
+    year: "2022-2023",
+    file: `${PDF}annual-report/AnnualReport2023-Final-1.pdf`,
+  },
+  {
+    id: "ar-2021-2022",
+    title: "Annual Report 2021-2022",
+    year: "2021-2022",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2021-22.pdf`,
+  },
+  {
+    id: "ar-2020-2021",
+    title: "Annual Report 2020-2021",
+    year: "2020-2021",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2020-21.pdf`,
+  },
+  {
+    id: "ar-2019-2020",
+    title: "Annual Report 2019-2020",
+    year: "2019-2020",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2019-20.pdf`,
+  },
+  {
+    id: "ar-2018-2019",
+    title: "Annual Report 2018-2019",
+    year: "2018-2019",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2018-19.pdf`,
+  },
+  {
+    id: "ar-2017-2018",
+    title: "Annual Report 2017-2018",
+    year: "2017-2018",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2017-18.pdf`,
+  },
+  {
+    id: "ar-2016-2017",
+    title: "Annual Report 2016-2017",
+    year: "2016-2017",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2016-17.pdf`,
+  },
+  {
+    id: "ar-2015-2016",
+    title: "Annual Report 2015-2016",
+    year: "2015-2016",
+    file: `${PDF}annual-report/resins-plastics-ltd-annual-report-2015-16.pdf`,
+  },
+];
+
+// ==========================================
+// 2. AGM TRANSCRIPTS & BOARD MEETING
+// ==========================================
 
 const agm = [
-  "Transcript of 65th AGM 25-26",
-  "Board Meeting & AGM Dates FY 2025-26",
-  "Transcript of 64th AGM 2024-2025",
-  "Board Meeting & AGM 2024-2025",
-  "Board Meeting & AGM Dates FY 2021-22",
-  "Board Meeting & AGM Dates FY 2020-21",
-  /* TODO: niche ke 9 titles placeholder hain, asli titles se badlo */
-  "Transcript of 63rd AGM 2023-2024",
-  "Board Meeting & AGM Dates FY 2023-24",
-  "Transcript of 62nd AGM 2022-2023",
-  "Board Meeting & AGM Dates FY 2022-23",
-  "Board Meeting & AGM Dates FY 2019-20",
-  "Board Meeting & AGM Dates FY 2018-19",
-  "Board Meeting & AGM Dates FY 2017-18",
-  "Board Meeting & AGM Dates FY 2016-17",
-  "Board Meeting & AGM Dates FY 2015-16",
-].map((title, i) => ({ id: `agm-${i + 1}`, title, file: `${PDF}agm-${i + 1}.pdf` }));
+  {
+    id: "agm-1",
+    title: "Transcript of 65th AGM 2025-26",
+    file: `${PDF}agm-trans-bordmeeting/Transcript-of-65th-AGM-2025-26.pdf`,
+  },
+  {
+    id: "agm-2",
+    title: "Board Meeting & AGM Dates FY 2025-26",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meeting-AGM-Dates-FY-2025-26.pdf`,
+  },
+  {
+    id: "agm-3",
+    title: "Transcript of 64th AGM 2024-2025",
+    file: `${PDF}agm-trans-bordmeeting/Transcript-of-64th-AGM-held-on-8th-August-2025.pdf`,
+  },
+  {
+    id: "agm-4",
+    title: "Board Meeting & AGM 2024-2025",
+    file: `${PDF}agm-trans-bordmeeting/BOARD-MEETING-AGM-DATES-2024-25.pdf`,
+  },
+  {
+    id: "agm-5",
+    title: "Board Meeting & AGM Dates FY 2021-22",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meetings-AGM-Dates-FY-2021-22.pdf`,
+  },
+  {
+    id: "agm-6",
+    title: "Board Meeting & AGM Dates FY 2020-21",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meeting-AGM-dates-FY-2020-21.pdf`,
+  },
+  {
+    id: "agm-7",
+    title: "Transcript of 63rd AGM 2023-2024",
+    file: `${PDF}agm-trans-bordmeeting/TRANSCRIPT-OF-63RD-AGM-HELD-ON-08.08.2024.pdf`,
+  },
+  {
+    id: "agm-8",
+    title: "Board Meeting & AGM Dates FY 2023-24",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meeting-AGM-dates-30-09-2023-2023-24.pdf`,
+  },
+  {
+    id: "agm-9",
+    title: "Board Meeting & AGM Dates FY 2022-23",
+    file: `${PDF}agm-trans-bordmeeting/BoardMeetingAGMdates2022-23.pdf`,
+  },
+  {
+    id: "agm-10",
+    title: "Transcript of 61st AGM 2021-2022",
+    file: `${PDF}agm-trans-bordmeeting/Transcriptof61stAGMheldon5thAugust2022.pdf`,
+  },
+  {
+    id: "agm-11",
+    title: "Transcript of 60th AGM 2020-2021",
+    file: `${PDF}agm-trans-bordmeeting/Transcript-of-the-60th-AGM-held-on-7th-September-2021.pdf`,
+  },
+  {
+    id: "agm-12",
+    title: "Transcript of 60th AGM 2020-2021 Copy",
+    file: `${PDF}agm-trans-bordmeeting/TranscriptOfThe60thAGM2021.pdf`,
+  },
+  {
+    id: "agm-13",
+    title: "Board Meeting & AGM Dates FY 2018-19",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meeting-AGM-dates-FY-2018-19.pdf`,
+  },
+  {
+    id: "agm-14",
+    title: "Board Meeting & AGM Dates May 2018",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meeting-AGM-dates-May-2018.pdf`,
+  },
+  {
+    id: "agm-15",
+    title: "Board Meeting & AGM Dates FY 2016-17",
+    file: `${PDF}agm-trans-bordmeeting/Board-Meeting-AGM-dates-FY-2016-17.pdf`,
+  },
+];
+
+// ==========================================
+// 3. ANNUAL RETURN
+// ==========================================
+
+const annualReturn = createReports("return", "annual-return", [
+  "Annual-Return-25-26.pdf",
+  "FINAL-ANNUAL-RETURN-2024-25-1.pdf",
+  "FINAL-ANNUAL-RETURN-2024-25-1 (1).pdf",
+  "Annual-Return-23-24.pdf",
+  "Final-Annual-Return-FY-2023-24.pdf",
+  "Annual-Return-22-23.pdf",
+  "Final-Annual-Return-2022-23.pdf",
+  "AnnualReutrn2021-22.pdf",
+  "FinalAnnualReturn2021-22.pdf",
+  "FinalAnnualReturn2021-22 (1).pdf",
+]);
+
+// ==========================================
+// 4. COMPOSITION OF BOARD & COMMITTEES
+// ==========================================
+
+const board = createReports(
+  "board",
+  "Composition of Board & Committees",
+  [
+    "BoardCommittees_02.05.2022.pdf",
+    "COMPOSITION-OF-BOARD-AND-COMMITTEES-OF-BOARD-OF-DIRECTORS.pdf",
+    "Composition-of-Board-and-Committees-of-Board-of-Directors-2025-26.pdf",
+  ]
+);
+
+// ==========================================
+// 5. INITIATIVES (GREEN INITIATIVE & CSR)
+// ==========================================
+
+const green = createReports(
+  "green",
+  "Initiatives (Green Initiative & CSR)",
+  [
+    "CSR-Project-approved-by-the-Board-of-Directors-2025-26.pdf",
+    "CSRProjectapprovedbytheBoardofDirectorsforFY2022-23.pdf",
+    "CSRProjectapprovedbytheBoardofDirectorsfortheFY2021-22.pdf",
+    "CSR-PROJECT-APPROVED-BY-THE-BOARD-OF-DIRECTORS-FOR-THE-FY-2024-25.pdf",
+    "CSR-projects-approved-by-the-Board-of-Directors-for-FY-26-27.pdf",
+    "CSR-Projects-approved-by-the-Board-of-Directors-for-the-FY-2023-2024.pdf",
+    "GreenInitiative.pdf",
+  ]
+);
+
+// ==========================================
+// 6. INVESTOR GRIEVANCES
+// ==========================================
+
+const grievances = createReports("grievances", "Investor Grievances", [
+  "ContactInformation-investorGrievances.pdf",
+]);
+
+// ==========================================
+// 7. NOTICE ANNOUNCEMENTS
+// ==========================================
+
+const notices = createReports("notice", "Notice Announcements", [
+  "NoticetoShareholders.pdf",
+  "Notice-to-Shareholders-to-transfer-the-Shares-to-IEPF-FY-18-19.pdf",
+  "Notice-to-Shareholders-to-Transfer-the-Shares-to-IEPF-FY-2016-17.pdf",
+  "NOTICE-TO-SHAREHOLDERS-TO-TRANSFER-THE-SHARES-TO-IEPF-FY-2017-18.pdf",
+  "NoticetoShareholders-TransferofShares-FY-2015-16.pdf",
+  "Notice-Transfershares2011-12.pdf",
+  "Notice-Transfershares2012-13.pdf",
+  "Notice-Transfershares2014-15.pdf",
+]);
+
+// ==========================================
+// 8. POLICIES
+// ==========================================
+
+const policies = createReports("policy", "polices", [
+  "CodeforIndependentDirectors (1).pdf",
+  "CodeforIndependentDirectors.pdf",
+  "CSRPolicy.pdf",
+  "InsiderTradingPolicy.pdf",
+  "ProhibitionOfSexualHarassmentPolicyandVigilMechanismPolicy.pdf",
+  "TransactionPolicy.pdf",
+]);
+
+// ==========================================
+// 9. UNCLAIMED DIVIDEND
+// ==========================================
+
+const unclaimedDividend = createReports(
+  "unclaimed",
+  "Unclaimed Dividend",
+  [
+    "Dividend-Unpaid-for-consecutive-7-years-base-year-2012-13.pdf",
+    "List-of-Unpaid-dividend-for-consecutive-7-years-from-2014-15.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2015-16.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2016-17.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2017-18.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2018-19.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2019-20.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2020-21.pdf",
+    "Unclaimed-dividend-as-on-31.03.2023-for-FY-2021-22.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2016-17-AS-ON-31.03.2024.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2017-18-AS-ON-31.03.2024.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2017-18-AS-ON-31.03.2025.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2018-19-AS-ON-31.03.2024.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2018-19-AS-ON-31.03.2025.pdf",
+    "Unclaimed-dividend-for-FY-2018-19-as-on-31.03.2026.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2019-20-AS-ON-31.03.2024-1.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2019-20-AS-ON-31.03.2025.pdf",
+    "Unclaimed-dividend-for-FY-2019-20-as-on-31.03.2026.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2020-21-AS-ON-31.03.2024.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2020-21-AS-ON-31.03.2025.pdf",
+    "Unclaimed-dividend-for-FY-2020-21-as-on-31.03.2026.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2021-22-AS-ON-31.03.2024.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2021-22-AS-ON-31.03.2025.pdf",
+    "Unclaimed-dividend-for-FY-2021-22-as-on-31.03.2026.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2022-23-AS-ON-31.03.2024.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2022-23-AS-ON-31.03.2025.pdf",
+    "Unclaimed-dividend-for-FY-2022-23-as-on-31.03.2026.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2023-24-AS-ON-31.03.2025.pdf",
+    "Unclaimed-dividend-for-FY-2023-24-as-on-31.03.2026.pdf",
+    "Unclaimed-dividend-for-FY-2024-25-as-on-31.03.2026.pdf",
+    "Unpaid-Dividend-as-on-1st-September-2023-for-FY-2022-23.pdf",
+    "Unpaid-dividend-for-consecutive-7-years-from-2013-14.pdf",
+    "Unpaid-Dividend-for-consecutive-7-years-from-2015-16.pdf",
+    "UNPAID-DIVIDEND-FOR-CONSECUTIVE-7-YEARS-FROM-2016-17.pdf",
+    "UNPAID-DIVIDEND-FOR-CONSECUTIVE-7-YEARS-FROM-2017-18.pdf",
+    "UNPAID-DIVIDEND-FOR-FY-2024-25-AS-ON-10TH-SEPTEMBER-2025.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2018-19-AS-ON-31.03.2025.pdf",
+    "UNCLAIMED-DIVIDEND-FOR-FY-2018-19-AS-ON-31.03.2024.pdf",
+  ]
+);
+
+// ==========================================
+// MAIN INVESTOR PAGE
+// ==========================================
 
 export const investorPage = {
   hero: {
@@ -67,57 +311,56 @@ export const investorPage = {
   reports: {
     title: "Reports & investor updates",
     text: "Access annual reports, notices, policies, and disclosures that reflect RPL's commitment to transparency and accountability.",
-    pageSize: 6, // pehli baar kitne dikhen
-    step: 6, // "Load more" par kitne aur aayen (5 chahiye to 5 kar do)
+
+    pageSize: 6,
+    step: 6,
+
     categories: [
-      /* category = { id, label, items } ; yearFilter: true = Financial Year dropdown dikhega */
-      { id: "agm", label: "AGM Transcripts & Board Meeting", items: agm },
-      { id: "annual", label: "Annual Reports", yearFilter: true, items: annual },
-      /* neeche ki categories me example reports rakhi hain, unhe apni asli reports se badlo */
+      {
+        id: "agm",
+        label: "AGM Transcripts & Board Meeting",
+        items: agm,
+      },
+      {
+        id: "annual",
+        label: "Annual Reports",
+        yearFilter: true,
+        items: annual,
+      },
       {
         id: "return",
         label: "Annual Return",
-        items: [
-          /* EXAMPLE: isse apni asli report se badlo, aur aise hi aur lines jodte jao */
-          { id: "return-1", title: "Annual Return FY 2024-25 (EXAMPLE)", file: PDF + "annual-return-1.pdf" },
-          { id: "return-2", title: "Annual Return FY 2024-25 (EXAMPLE 2)", file: PDF + "annual-return-2.pdf" },
-        ],
+        items: annualReturn,
       },
       {
         id: "board",
         label: "Composition of Board & Committees",
-        items: [
-          /* EXAMPLE: isse apni asli report se badlo, aur aise hi aur lines jodte jao */
-          { id: "board-1", title: "Composition of Board & Committees (EXAMPLE)", file: PDF + "board-composition-1.pdf" },
-          { id: "board-2", title: "Composition of Board & Committees (EXAMPLE 2)", file: PDF + "board-composition-2.pdf" },
-        ],
+        items: board,
       },
       {
         id: "green",
         label: "Initiatives (Green Initiative & CSR)",
-        items: [
-          /* EXAMPLE: isse apni asli report se badlo, aur aise hi aur lines jodte jao */
-          { id: "green-1", title: "Green Initiative Notice (EXAMPLE)", file: PDF + "green-initiative-1.pdf" },
-          { id: "green-2", title: "Green Initiative Notice (EXAMPLE 2)", file: PDF + "green-initiative-2.pdf" },
-        ],
+        items: green,
       },
       {
         id: "grievances",
         label: "Investor Grievances",
-        items: [
-          /* EXAMPLE: isse apni asli report se badlo, aur aise hi aur lines jodte jao */
-          { id: "grievances-1", title: "Investor Grievance Report Q1 FY 2025-26 (EXAMPLE)", file: PDF + "investor-grievances-1.pdf" },
-          { id: "grievances-2", title: "Investor Grievance Report Q1 FY 2025-26 (EXAMPLE 2)", file: PDF + "investor-grievances-2.pdf" },
-        ],
+        items: grievances,
       },
       {
         id: "notice",
         label: "Notice Announcements",
-        items: [
-          /* EXAMPLE: isse apni asli report se badlo, aur aise hi aur lines jodte jao */
-          { id: "notice-1", title: "Notice of Board Meeting (EXAMPLE)", file: PDF + "notice-1.pdf" },
-          { id: "notice-2", title: "Notice of Board Meeting (EXAMPLE 2)", file: PDF + "notice-2.pdf" },
-        ],
+        items: notices,
+      },
+      {
+        id: "policies",
+        label: "Policies",
+        items: policies,
+      },
+      {
+        id: "unclaimed",
+        label: "Unclaimed Dividend",
+        items: unclaimedDividend,
       },
     ],
   },
@@ -125,15 +368,29 @@ export const investorPage = {
   connect: {
     title: "Seamless connect for investors",
     text: "We offer seamless support for shareholders and investors through our Registrar & Transfer Agent and digital portals, ensuring transparency, efficiency, and timely assistance.",
+
     rta: {
       title: "Registrar & Transfer Agent (RTA) details",
       rows: [
-        { icon: "building", text: "MUFG Intime India Private Limited" },
-        { icon: "phone", text: "1800 1020 878  (Toll-free)" },
-        { icon: "pin", text: "C-101, 247 Park, L.B.S Marg, Vikhroli (West) Mumbai - 400 083" },
-        { icon: "mail", text: "rnt.helpdesk@in.mpms.mufg.com" },
+        {
+          icon: "building",
+          text: "MUFG Intime India Private Limited",
+        },
+        {
+          icon: "phone",
+          text: "1800 1020 878 (Toll-free)",
+        },
+        {
+          icon: "pin",
+          text: "C-101, 247 Park, L.B.S Marg, Vikhroli (West) Mumbai - 400 083",
+        },
+        {
+          icon: "mail",
+          text: "rnt.helpdesk@in.mpms.mufg.com",
+        },
       ],
     },
+
     actions: [
       {
         title: "Investor Self-Service with SWAYAM",
