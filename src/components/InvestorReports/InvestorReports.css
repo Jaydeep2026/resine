@@ -1,0 +1,445 @@
+.irp {
+  padding: 5.5rem 0 6rem;
+  background: #fff;
+}
+
+.irp__head {
+  text-align: center;
+}
+.irp__title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+}
+.irp__text {
+  max-width: 62rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: #3d3d3d;
+}
+
+/* ---- panel ---- */
+.irp__panel {
+  display: grid;
+  grid-template-columns: 22rem 1fr;
+  margin-top: 3rem;
+  background: #ddeffc;
+  border-radius: 2.1rem;
+  overflow: hidden;
+}
+
+/* categories */
+.irp__side {
+  padding: 1.9rem 1.7rem 2rem;
+  border-right: 1px solid rgba(26, 26, 26, 0.2);
+}
+.irp__side-title {
+  padding-bottom: 1.1rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+  border-bottom: 1px solid rgba(26, 26, 26, 0.2);
+}
+.irp__cats {
+  list-style: none;
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1.5rem;
+  max-height: 38rem;
+  overflow-y: auto;
+  padding-right: 0.3rem;
+  align-content: start;
+}
+.irp__cat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  width: 100%;
+  padding: 1rem 1.3rem;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 1rem;
+  text-align: left;
+  font: inherit;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: #2a2a2a;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.irp__cat:hover {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(224, 0, 27, 0.35);
+  color: var(--red);
+}
+.irp__cat.is-active:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+  color: #fff;
+}
+.irp__cat-arrow {
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.irp__cat.is-active {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+  font-weight: 600;
+}
+.irp__cat.is-active .irp__cat-arrow {
+  opacity: 1;
+}
+
+/* categories dropdown (sirf mobile / tablet par) */
+.irp__cats-dd {
+  display: none;
+}
+.irp__dd--cats {
+  width: 100%;
+}
+.irp__dd--cats .irp__dd-btn {
+  width: 100%;
+  height: auto;
+  min-height: 3.1rem;
+  justify-content: space-between;
+  padding: 0.7rem 1.1rem;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.3;
+}
+.irp__dd--cats .irp__dd-menu {
+  left: 0;
+  right: 0;
+  width: auto;
+}
+.irp__dd--cats .irp__dd-menu button {
+  white-space: normal;
+}
+
+/* right side */
+.irp__main {
+  padding: 1.9rem 2rem 2.2rem;
+  min-width: 0;
+}
+.irp__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.1rem;
+}
+.irp__count {
+  font-size: 1.05rem;
+  color: #3d3d3d;
+}
+
+/* Financial Year dropdown */
+.irp__dd {
+  position: relative;
+}
+.irp__dd-btn {
+  transition: border-color 0.3s, color 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  height: 3.1rem;
+  padding: 0 1.2rem;
+  white-space: nowrap;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 1rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+.irp__dd-btn svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  transition: transform 0.3s var(--ease);
+}
+.irp__dd.is-open .irp__dd-btn svg {
+  transform: rotate(180deg);
+}
+.irp__dd-menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 20;
+  min-width: 100%;
+  max-height: 18rem;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0.4rem;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-0.4rem);
+  transition: opacity 0.25s, transform 0.3s var(--ease), visibility 0.25s;
+}
+.irp__dd.is-open .irp__dd-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.irp__dd-menu button {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 1rem;
+  background: none;
+  border: 0;
+  border-radius: 0.6rem;
+  text-align: left;
+  white-space: nowrap;
+  font: inherit;
+  font-size: 1rem;
+  color: #2a2a2a;
+  cursor: pointer;
+}
+.irp__dd-menu button:hover {
+  background: rgba(224, 0, 27, 0.07);
+  color: var(--red);
+}
+.irp__dd-menu button.is-selected {
+  color: var(--red);
+}
+
+.irp__dd-btn:hover,
+.irp__dd.is-open .irp__dd-btn {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+/* red scrollbar (categories list + dropdown); scroll andar hi rahe, page na hile */
+.irp__cats,
+.irp__dd-menu {
+  overscroll-behavior: contain;
+}
+.irp__cats,
+.irp__dd-menu {
+  scrollbar-width: thin;
+  scrollbar-color: var(--red) rgba(224, 0, 27, 0.12);
+}
+.irp__cats::-webkit-scrollbar,
+.irp__dd-menu::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.irp__cats::-webkit-scrollbar-track,
+.irp__dd-menu::-webkit-scrollbar-track {
+  background: rgba(224, 0, 27, 0.12);
+  border-radius: 999px;
+}
+.irp__cats::-webkit-scrollbar-thumb,
+.irp__dd-menu::-webkit-scrollbar-thumb {
+  background: var(--red);
+  border-radius: 999px;
+}
+
+/* report cards */
+.irp__grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.3rem;
+  margin-top: 1.4rem;
+}
+.irp__card {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding: 1.4rem 1.5rem;
+  background: #fff;
+  border-radius: 1.3rem;
+  animation: irp-in 0.6s var(--ease) both;
+}
+@keyframes irp-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.irp__file {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3.1rem;
+  height: 3.1rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 50%;
+  color: var(--red);
+}
+.irp__file svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+.irp__info {
+  min-width: 0;
+}
+.irp__name {
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+.irp__dl {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--red);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.irp__dl svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+.irp__dl:hover {
+  color: var(--red-dark);
+}
+
+.irp__empty {
+  margin-top: 1.4rem;
+  padding: 2.4rem 1.5rem;
+  text-align: center;
+  font-size: 1.05rem;
+  color: #555;
+  background: #fff;
+  border-radius: 1.3rem;
+}
+
+/* load more */
+.irp__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.8rem;
+}
+.irp__more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.8rem;
+  padding: 0.4rem 1rem;
+  background: none;
+  border: 0;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--red);
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.irp__more-btn svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  transition: transform 0.3s var(--ease);
+}
+.irp__more-btn:hover:not(:disabled) svg {
+  transform: translateY(2px);
+}
+.irp__more-btn:disabled {
+  cursor: default;
+}
+.irp__spin {
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 2px solid rgba(224, 0, 27, 0.25);
+  border-top-color: var(--red);
+  border-radius: 50%;
+  animation: irp-spin 0.7s linear infinite;
+}
+@keyframes irp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 64rem) {
+  .irp {
+    padding-bottom: 4.5rem;
+  }
+  .irp__title {
+    font-size: 2.75rem;
+  }
+  .irp__panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .irp__side {
+    min-width: 0;
+    padding: 1.4rem 1.4rem 1.1rem;
+    border-right: 0;
+    border-bottom: 1px solid rgba(26, 26, 26, 0.2);
+  }
+  .irp__side-title {
+    padding-bottom: 0.9rem;
+  }
+  /* categories: list ki jagah dropdown */
+  .irp__cats {
+    display: none;
+  }
+  .irp__cats-dd {
+    display: block;
+    margin-top: 1rem;
+  }
+  .irp__panel {
+    overflow: visible;
+  }
+  .irp__main {
+    padding: 1.4rem;
+  }
+}
+@media (max-width: 40rem) {
+  .irp__title {
+    font-size: 2.1rem;
+  }
+  .irp__text {
+    font-size: 1rem;
+  }
+  .irp__panel {
+    margin-top: 2rem;
+    border-radius: 1.8rem;
+  }
+  .irp__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  .irp__card {
+    padding: 1.1rem 1.2rem;
+  }
+  .irp__name {
+    font-size: 1rem;
+  }
+  .irp__dl {
+    font-size: 0.95rem;
+  }
+  .irp__bar {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .irp__card,
+  .irp__spin {
+    animation-duration: 0.01s;
+  }
+}

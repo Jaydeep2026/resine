@@ -10,6 +10,8 @@ import ResearchDevelopment from "./pages/ResearchDevelopment/ResearchDevelopment
 import { lazy, Suspense } from "react";
 import Careers from "./pages/Careers/Careers";
 import News from "./pages/News/News";
+import Investor from "./pages/Investor/Investor";
+import Products from "./pages/Products/Products";
 import Contact from "./pages/Contact/Contact";
 
 const GriReport = lazy(() => import("./pages/GriReport/GriReport"));
@@ -27,6 +29,8 @@ export default function App() {
         <Route path="gri-report" element={<Suspense fallback={null}> <GriReport /> </Suspense> }/>
         <Route path="careers" element={<Careers />} />
         <Route path="news-updates" element={<News />} />
+        <Route path="products" element={<Products />} />
+        <Route path="investor-relations" element={<Investor />} />
         <Route path="contact" element={<Contact />} />
         <Route path="*" element={<Placeholder title="Page not found" />} />
       </Route>

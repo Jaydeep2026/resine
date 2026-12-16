@@ -15,11 +15,10 @@ export default function Layout() {
     return () => destroyLenis();
   }, []);
 
-  /* Page badalne par upar se start */
   useEffect(() => {
     const lenis = getLenis();
-    if (lenis) lenis.scrollTo(0, { immediate: true });
-    else window.scrollTo(0, 0);
+    if (lenis) lenis.scrollTo(0, { immediate: true, force: true });
+    window.scrollTo(0, 0);
   }, [pathname]);
 
   useScrollReveal(pathname);

@@ -1,31 +1,44 @@
 import { useEffect, useRef, useState } from "react";
 import * as pdfjs from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
+import usePinchZoom from "../../hooks/usePinchZoom";
 import "./PdfViewer.css";
 
 pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
 
-const MAX_PIXEL_RATIO = 2;
+const MAX_PIXEL_RATIO = 3;
+const MAX_CANVAS_PIXELS = 16000000;
 
-function PdfPage({ doc, number, ratio }) {
+function PdfPage({ doc, number, ratio, zoom }) {
   const pageRef = useRef(null);
   const canvasRef = useRef(null);
   const taskRef = useRef(null);
   const [near, setNear] = useState(false);
+  const [visible, setVisible] = useState(false);
   const [width, setWidth] = useState(0);
   const [aspect, setAspect] = useState(ratio);
   const [ready, setReady] = useState(false);
+
+  const boost = visible ? zoom : 1;
 
   useEffect(() => {
     const element = pageRef.current;
     if (!element) return undefined;
 
-    const observer = new IntersectionObserver(([entry]) => setNear(entry.isIntersecting), {
-      rootMargin: "1200px 0px",
+    const nearObserver = new IntersectionObserver(([entry]) => setNear(entry.isIntersecting), {
+      rootMargin: "1000px 0px",
+    });
+    const visibleObserver = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), {
+      rootMargin: "150px 0px",
     });
 
-    observer.observe(element);
-    return () => observer.disconnect();
+    nearObserver.observe(element);
+    visibleObserver.observe(element);
+
+    return () => {
+      nearObserver.disconnect();
+      visibleObserver.disconnect();
+    };
   }, []);
 
   useEffect(() => {
@@ -59,7 +72,9 @@ function PdfPage({ doc, number, ratio }) {
 
       const base = page.getViewport({ scale: 1 });
       const pixelRatio = Math.min(window.devicePixelRatio || 1, MAX_PIXEL_RATIO);
-      const viewport = page.getViewport({ scale: (width / base.width) * pixelRatio });
+      const wanted = (width / base.width) * pixelRatio * boost;
+      const limit = Math.sqrt(MAX_CANVAS_PIXELS / (base.width * base.height));
+      const viewport = page.getViewport({ scale: Math.min(wanted, limit) });
 
       canvas.width = Math.floor(viewport.width);
       canvas.height = Math.floor(viewport.height);
@@ -82,7 +97,7 @@ function PdfPage({ doc, number, ratio }) {
       cancelled = true;
       if (taskRef.current) taskRef.current.cancel();
     };
-  }, [doc, number, near, width]);
+  }, [doc, number, near, width, boost]);
 
   useEffect(() => {
     if (near) return;
@@ -106,6 +121,7 @@ function PdfPage({ doc, number, ratio }) {
 }
 
 export default function PdfViewer({ url }) {
+  const zoom = usePinchZoom();
   const [state, setState] = useState({ status: "loading", doc: null, pages: 0, ratio: 0.707 });
 
   useEffect(() => {
@@ -158,7 +174,13 @@ export default function PdfViewer({ url }) {
   return (
     <div className="pv">
       {Array.from({ length: state.pages }, (_, index) => (
-        <PdfPage key={index} doc={state.doc} number={index + 1} ratio={state.ratio} />
+        <PdfPage
+          key={index}
+          doc={state.doc}
+          number={index + 1}
+          ratio={state.ratio}
+          zoom={zoom}
+        />
       ))}
     </div>
   );

@@ -64,3 +64,45 @@
   .ph__media img { border-radius: 1.5rem; }
   .ph__notch { border-top-left-radius: 1.2rem; }
 }
+.ph__extra {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.ph--wide .ph__media {
+  height: 22rem;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+
+.ph--wide .ph__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ph--wide .ph__notch {
+  right: -2px;
+  bottom: -2px;
+  width: calc(11.75rem + 2px);
+  height: calc(4.25rem + 2px);
+}
+
+@media (max-width: 64rem) {
+  .ph--wide .ph__media {
+    height: 18rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .ph--wide .ph__media {
+    height: 15rem;
+  }
+
+  .ph--wide .ph__notch {
+    width: calc(6rem + 2px);
+    height: calc(3rem + 2px);
+  }
+}

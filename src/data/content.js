@@ -41,8 +41,21 @@ export const spotlight = [
 export const footer = {
   phone: "+ 91 22 61987000",
   email: "info@resplast.com",
-  about: ["About us", "Vision & Values", "Leadership", "Research & Development", "Initiatives"],
-  more: ["News & Updates", "Products", "Investor Relations", "Careers"],
+  linkedin: "https://www.linkedin.com/", 
+  about: [
+    { label: "About us", to: "/about-us" },
+    { label: "Vision & Values", to: "/vision-values" },
+    { label: "Leadership", to: "/leadership" },
+    { label: "Research & Development", to: "/research-development" },
+    { label: "Initiatives", to: "/initiatives" },
+  ],
+  more: [
+    { label: "News & Updates", to: "/news-updates" },
+    { label: "Products", to: "/products" },
+    { label: "Investor Relations", to: "/investor-relations" },
+    { label: "Careers", to: "/careers" },
+  ],
+  legal: { label: "Legal & Privacy Policy", to: "/legal-privacy-policy" },
 };
 
 export const about = {

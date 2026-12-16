@@ -28,3 +28,8 @@ img { display: block; max-width: 100%; }
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
 }
+html { scrollbar-width: thin; scrollbar-color: var(--red) #f3f3f3; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #f3f3f3; }
+::-webkit-scrollbar-thumb { background: var(--red); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--red-dark); }

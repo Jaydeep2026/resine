@@ -45,12 +45,14 @@ export default function Header() {
   }, [pathname]);
 
   useEffect(() => {
-    document.body.style.overflow = mobileOpen ? "hidden" : "";
-    const lenis = getLenis();
-    if (!lenis) return;
-    if (mobileOpen) lenis.stop();
-    else lenis.start();
-  }, [mobileOpen]);
+  const lenis = getLenis();
+  if (mobileOpen) lenis?.stop();
+  else lenis?.start();
+  document.documentElement.style.overflow = mobileOpen ? "hidden" : "";
+  return () => {
+    document.documentElement.style.overflow = "";
+  };
+},  [mobileOpen]);
 
   return (
     <header className="hd">
