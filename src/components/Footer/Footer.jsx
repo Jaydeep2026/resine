@@ -106,7 +106,7 @@ export default function Footer() {
             © 2026 Resins &amp; Plastics. All rights reserved
           </span>
 
-          <span className="ft__credit">
+          {/* <span className="ft__credit">
             <img
               className="ft__credit-icon"
               src="/images/SR.svg"
@@ -115,7 +115,7 @@ export default function Footer() {
             />
 
             Designed by <b>ScreenRoot</b>
-          </span>
+          </span> */}
         </div>
       </div>
     </footer>

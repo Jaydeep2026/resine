@@ -55,7 +55,10 @@ export const footer = {
     { label: "Investor Relations", to: "/investor-relations" },
     { label: "Careers", to: "/careers" },
   ],
-  legal: { label: "Legal & Privacy Policy", to: "/legal-privacy-policy" },
+  legal: {
+  label: "Legal & Privacy Policy",
+  to: "/legal-and-privacy-policy",
+},
 };
 
 export const about = {

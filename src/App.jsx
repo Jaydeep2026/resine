@@ -12,6 +12,7 @@ import Careers from "./pages/Careers/Careers";
 import News from "./pages/News/News";
 import Investor from "./pages/Investor/Investor";
 import Products from "./pages/Products/Products";
+import LegalPrivacy from "./pages/LegalPrivacy/LegalPrivacy";
 import Contact from "./pages/Contact/Contact";
 
 const GriReport = lazy(() => import("./pages/GriReport/GriReport"));
@@ -32,6 +33,7 @@ export default function App() {
         <Route path="products" element={<Products />} />
         <Route path="investor-relations" element={<Investor />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="legal-and-privacy-policy" element={<LegalPrivacy />} />
         <Route path="*" element={<Placeholder title="Page not found" />} />
       </Route>
     </Routes>
