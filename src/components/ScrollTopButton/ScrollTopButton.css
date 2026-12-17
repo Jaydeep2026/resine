@@ -1,13 +1,132 @@
-.stb { position: fixed; right: 1.5rem; bottom: 1.5rem; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: #cfcfd1; color: #111; display: grid; place-items: center; overflow: hidden; z-index: 90; isolation: isolate; opacity: 0; visibility: hidden; transform: translateY(1.5rem) scale(0.8); transition: opacity 0.4s, transform 0.5s var(--ease), visibility 0.4s; }
-.stb.is-show { opacity: 1; visibility: visible; transform: none; }
-.stb.is-show:hover { transform: translateY(-3px); }
 
-/* liquid: --p (0 se 1) scroll progress se aata hai */
-.stb__wave { position: absolute; left: 50%; width: 240%; height: 240%; margin-left: -120%; border-radius: 41%; z-index: -1; animation: stb-spin 6s linear infinite; transition: top 0.25s linear; }
-.stb__wave--1 { background: #e0001b; top: calc(104% - var(--p, 0) * 112%); }
-.stb__wave--2 { background: #ff4d63; border-radius: 38%; animation-duration: 9s; animation-direction: reverse; top: calc(111% - var(--p, 0) * 145%); }
-.stb__icon { position: relative; transition: transform 0.4s var(--ease); }
-.stb:hover .stb__icon { transform: translateY(-0.15rem); }
-@keyframes stb-spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .stb__wave { animation: none; } }
-@media (max-width: 64rem) { .stb { width: 4rem; height: 4rem; right: 1rem; bottom: 1rem; } }
+.stb {
+  --wave-size: 240%;
+  --wave-radius: 41%;
+
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 90;
+
+  display: grid;
+  place-items: center;
+
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+
+  background: #cfcfd1;
+  color: #111;
+
+  overflow: hidden;
+  isolation: isolate;
+  cursor: pointer;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(1.5rem) scale(0.8);
+
+  transition:
+    opacity 0.4s,
+    transform 0.5s var(--ease),
+    visibility 0.4s;
+}
+
+.stb.is-show {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.stb.is-show:hover {
+  transform: translateY(-3px);
+}
+
+.stb__wave {
+  position: absolute;
+  left: 50%;
+  z-index: -1;
+
+  width: var(--wave-size);
+  height: var(--wave-size);
+  margin-left: calc(var(--wave-size) / -2);
+
+  border-radius: var(--wave-radius);
+  pointer-events: none;
+
+  animation: stb-spin 6s linear infinite;
+  transition: top 0.25s linear;
+}
+
+.stb__wave--1 {
+  background: #e0001b;
+  top: calc(104% - var(--p, 0) * 112%);
+}
+
+.stb__icon {
+  position: relative;
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  transition: transform 0.4s var(--ease);
+}
+
+.stb:hover .stb__icon {
+  transform: translateY(-0.15rem);
+}
+
+@keyframes stb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .stb {
+    --wave-size: 220%;
+    --wave-radius: 44%;
+
+    right: 1rem;
+    bottom: 1rem;
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+
+  .stb__icon {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .stb {
+    --wave-size: 200%;
+    --wave-radius: 46%;
+
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .stb__icon {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .stb__wave {
+    animation-duration: 8s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stb,
+  .stb__icon,
+  .stb__wave {
+    transition: none;
+  }
+
+  .stb__wave {
+    animation: none;
+  }
+}

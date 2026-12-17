@@ -1,6 +1,6 @@
 
 .dsn {
-  padding: 0 0 7rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
@@ -23,8 +23,6 @@
   line-height: 1.55;
   color: #3d3d3d;
 }
-
-/* Main Panel */
 
 .dsn__panel {
   margin-top: 3.2rem;
@@ -58,8 +56,6 @@
   color: #3d3d3d;
 }
 
-/* Information Card */
-
 .dsn__info {
   background: #fff;
   border-radius: 1.5rem;
@@ -83,8 +79,6 @@
   padding: 1.1rem 1.8rem;
 }
 
-/* Common Icon and Text Rows */
-
 .dsn__row {
   display: flex;
   align-items: center;
@@ -101,13 +95,13 @@
   border: 1px solid #f5d5d9;
   border-radius: 50%;
   background: #fff;
-  color: #e0001b;
-  font-size: 1rem;
 }
 
 .dsn__icon svg {
-  color: #e0001b;
+  display: block;
   flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .dsn__val {
@@ -127,8 +121,6 @@
   color: var(--red);
 }
 
-/* Sales Team Section */
-
 .dsn__bottom {
   padding: 2.4rem 2.6rem 2.8rem;
 }
@@ -139,8 +131,6 @@
   justify-content: space-between;
   gap: 1.5rem;
 }
-
-/* Search */
 
 .dsn__search {
   display: flex;
@@ -179,8 +169,6 @@
   font-size: 1.2rem;
 }
 
-/* Sales Cards Grid */
-
 .dsn__grid {
   list-style: none;
   display: grid;
@@ -210,8 +198,6 @@
   padding: 1.3rem 1.8rem 1.5rem;
 }
 
-/* Empty Search Result */
-
 .dsn__empty {
   margin-top: 2rem;
   padding: 2rem;
@@ -222,9 +208,7 @@
   border-radius: 1.5rem;
 }
 
-/* Tablet */
-
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
   .dsn {
     padding-bottom: 5rem;
   }
@@ -248,9 +232,7 @@
   }
 }
 
-/* Mobile */
-
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
   .dsn {
     padding-bottom: 3.5rem;
   }
@@ -305,7 +287,11 @@
   .dsn__icon {
     width: 2.5rem;
     height: 2.5rem;
-    font-size: 0.9rem;
+  }
+
+  .dsn__icon svg {
+    width: 1.25rem;
+    height: 1.25rem;
   }
 
   .dsn__val {

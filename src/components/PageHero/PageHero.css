@@ -1,40 +1,90 @@
-.ph { padding: 0.9rem 0 0; --notch: 6rem; --fillet: 2.2rem; }
 
-/* Breadcrumb: Home • About us */
+.ph {
+  --notch: 6rem;
+  --fillet: 2.2rem;
+  padding: 0.9rem 0 0;
+}
+
 .ph__crumbs {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem;
   font-size: 1.05rem;
   font-weight: 500;
 }
-.ph__crumbs a { transition: color 0.3s; }
-.ph__crumbs a:hover { color: var(--red); }
-.ph__crumb { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--red); }
-.ph__dot { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--red); opacity: 0.45; }
 
-/* Center title + text */
-.ph__head { text-align: center; margin: 2.6rem auto 0; }
+.ph__crumbs a {
+  transition: color 0.3s;
+}
+
+.ph__crumbs a:hover {
+  color: var(--red);
+}
+
+.ph__crumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--red);
+}
+
+.ph__crumb a,
+.ph__crumb > span:not(.ph__dot) {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.ph__dot {
+  flex-shrink: 0;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--red);
+  opacity: 0.45;
+}
+
+.ph__head {
+  margin: 2.6rem auto 0;
+  text-align: center;
+}
+
 .ph__title {
-  font-size: clamp(2.4rem, 4.2vw, 3.75rem);
+  font-size: 3.5rem;
   font-weight: 500;
   line-height: 1.1;
-  letter-spacing: -0.03em;
-}
-.ph__text {
-  margin: 1.1rem auto 0;
-  max-width: 62rem;
-  font-size: 1.125rem;
-  line-height: 1.6;
+  letter-spacing: -0.035em;
+  color: #1f1f1f;
+  overflow-wrap: break-word;
 }
 
-/* Full-width image with rounded corners + bottom-right notch */
+.ph__text {
+  width: 100%;
+  max-width: 62rem;
+  margin: 0.5rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: #3d3d3d;
+  overflow-wrap: break-word;
+}
+
 .ph__media {
   position: relative;
+  min-width: 0;
   margin-top: 2.6rem;
   aspect-ratio: 3.1 / 1;
 }
-.ph__media img { width: 100%; height: 100%; object-fit: cover; border-radius: 2.5rem; background: #f3f3f3; }
+
+.ph__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 2.5rem;
+  background: #f3f3f3;
+  object-fit: cover;
+}
 
 .ph__notch {
   position: absolute;
@@ -42,31 +92,37 @@
   bottom: -1px;
   width: var(--notch);
   height: var(--notch);
-  background: #fff;
   border-top-left-radius: 2.5rem;
+  background: #fff;
 }
-/* ulte (inverted) corners: notch ko image se smoothly jodte hain */
+
 .ph__notch::before,
 .ph__notch::after {
   content: "";
   position: absolute;
   width: var(--fillet);
   height: var(--fillet);
-  background: radial-gradient(circle at 0 0, transparent calc(var(--fillet) - 1px), #fff var(--fillet));
+  background: radial-gradient(
+    circle at 0 0,
+    transparent calc(var(--fillet) - 1px),
+    #fff var(--fillet)
+  );
 }
-.ph__notch::before { left: calc(var(--fillet) * -1); bottom: 0; }
-.ph__notch::after { right: 0; top: calc(var(--fillet) * -1); }
 
-@media (max-width: 64rem) {
-  .ph { --notch: 3.5rem; --fillet: 1.4rem; }
-  .ph__head { margin-top: 1.8rem; }
-  .ph__media { aspect-ratio: 16 / 10; margin-top: 1.8rem; }
-  .ph__media img { border-radius: 1.5rem; }
-  .ph__notch { border-top-left-radius: 1.2rem; }
+.ph__notch::before {
+  left: calc(var(--fillet) * -1);
+  bottom: 0;
 }
+
+.ph__notch::after {
+  right: 0;
+  top: calc(var(--fillet) * -1);
+}
+
 .ph__extra {
   display: flex;
   justify-content: center;
+  min-width: 0;
   margin-top: 1.5rem;
 }
 
@@ -76,13 +132,6 @@
   aspect-ratio: auto;
 }
 
-.ph--wide .ph__media img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .ph--wide .ph__notch {
   right: -2px;
   bottom: -2px;
@@ -90,13 +139,47 @@
   height: calc(4.25rem + 2px);
 }
 
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
+  .ph {
+    --notch: 3.5rem;
+    --fillet: 1.4rem;
+  }
+
+  .ph__head {
+    margin-top: 1.8rem;
+  }
+
+  .ph__title {
+    font-size: 2.75rem;
+  }
+
+  .ph__media {
+    margin-top: 1.8rem;
+    aspect-ratio: 16 / 10;
+  }
+
+  .ph__media img {
+    border-radius: 1.5rem;
+  }
+
+  .ph__notch {
+    border-top-left-radius: 1.2rem;
+  }
+
   .ph--wide .ph__media {
     height: 18rem;
   }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
+  .ph__title {
+    font-size: 2.1rem;
+  }
+
+  .ph__text {
+    font-size: 1rem;
+  }
+
   .ph--wide .ph__media {
     height: 15rem;
   }

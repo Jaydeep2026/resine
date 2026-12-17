@@ -1,5 +1,6 @@
+
 .rc {
-  padding: 4rem 0 7rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
@@ -13,6 +14,7 @@
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
 
 .rc__text {
@@ -21,12 +23,15 @@
   font-size: 1.125rem;
   line-height: 1.4;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .rc__toggle {
   position: relative;
   display: flex;
+  box-sizing: border-box;
   width: fit-content;
+  max-width: 100%;
   margin: 2.5rem auto 0;
   padding: 0.45rem;
   border: 1px solid rgba(224, 0, 27, 0.4);
@@ -41,6 +46,7 @@
   border-radius: 3rem;
   background: var(--red);
   box-shadow: 0 0.5rem 1.25rem rgba(224, 0, 27, 0.3);
+  pointer-events: none;
   transition:
     transform 0.5s var(--ease),
     width 0.5s var(--ease);
@@ -49,6 +55,7 @@
 .rc__tab {
   position: relative;
   z-index: 1;
+  min-width: 0;
   height: 2.75rem;
   padding: 0 1.8rem;
   border-radius: 3rem;
@@ -66,18 +73,21 @@
 }
 
 .rc__legend {
-  list-style: none;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 1rem;
-  margin-top: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
 }
 
 .rc__chip {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
+  max-width: 100%;
+  min-width: 0;
   padding: 0.55rem 1.3rem;
   border-radius: 3rem;
   background: #fff;
@@ -85,10 +95,12 @@
   font-size: 1rem;
   font-weight: 600;
   color: #444;
+  overflow-wrap: break-word;
   animation: rc-fade 0.5s var(--ease) both;
 }
 
 .rc__dot {
+  flex-shrink: 0;
   width: 1rem;
   height: 1rem;
   border-radius: 50%;
@@ -102,9 +114,14 @@
   background: #5bb9f5;
 }
 
+.rc__body {
+  min-width: 0;
+}
+
 .rc__stage {
   display: grid;
   place-items: center;
+  min-width: 0;
   min-height: 27rem;
   margin-top: 2rem;
 }
@@ -112,6 +129,7 @@
 .rc__map {
   position: relative;
   width: 100%;
+  min-width: 0;
   animation: rc-stage 0.7s var(--ease) both;
 }
 
@@ -124,6 +142,7 @@
 }
 
 .rc__map > img {
+  display: block;
   width: 100%;
   height: auto;
   user-select: none;
@@ -200,7 +219,10 @@
 @keyframes rc-drop {
   from {
     opacity: 0;
-    transform: translate(-50%, calc(-100% - 1.5rem)) scale(0.6);
+    transform: translate(
+      -50%,
+      calc(-100% - 1.5rem)
+    ) scale(0.6);
   }
 
   to {
@@ -223,27 +245,9 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .rc__indicator,
-  .rc__tab,
-  .rc__tip {
-    transition: none;
-  }
-
-  .rc__map,
-  .rc__chip {
-    animation: none;
-  }
-
-  .rc.is-in .rc__pin {
-    animation: none;
-    opacity: 1;
-  }
-}
-
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
   .rc {
-    padding: 3rem 0 5rem;
+    padding: 3rem 0;
   }
 
   .rc__title {
@@ -251,9 +255,9 @@
   }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
   .rc {
-    padding: 2.5rem 0 4rem;
+    padding: 2.5rem 0;
   }
 
   .rc__title {
@@ -290,5 +294,29 @@
   .rc__pin {
     width: 1.1rem;
     height: 1.5rem;
+  }
+}
+
+@media (max-width: 376px) {
+  .rc__tab {
+    padding-inline: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rc__indicator,
+  .rc__tab,
+  .rc__tip {
+    transition: none;
+  }
+
+  .rc__map,
+  .rc__chip {
+    animation: none;
+  }
+
+  .rc.is-in .rc__pin {
+    animation: none;
+    opacity: 1;
   }
 }

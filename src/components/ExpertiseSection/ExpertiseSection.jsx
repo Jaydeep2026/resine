@@ -1,70 +1,149 @@
+
 import { useEffect, useRef, useState } from "react";
 import { expertise } from "../../data/content";
 import "./ExpertiseSection.css";
 
 export default function ExpertiseSection() {
   const { title, text, dna, cards } = expertise;
-  const [active, setActive] = useState(0); // kaun sa card open hai
+
+  const [active, setActive] = useState(0);
   const [inView, setInView] = useState(false);
+
   const ref = useRef(null);
 
-  /* section screen me aane par reveal animation */
   useEffect(() => {
-    const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { setInView(true); io.disconnect(); }
-    }, { threshold: 0.15 });
-    if (ref.current) io.observe(ref.current);
-    return () => io.disconnect();
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    if (ref.current) {
+      observer.observe(ref.current);
+    }
+
+    return () => observer.disconnect();
   }, []);
 
-  /* desktop: columns animate hote hain, mobile: rows animate hote hain */
-  const cols = cards.map((_, i) => (i === active ? "4.16fr" : "1fr")).join(" ");
-  const rows = cards.map((c, i) => (i === active ? c.openH : "7.8rem")).join(" ");
+  const columns = cards
+    .map((_, index) =>
+      index === active
+        ? "minmax(0, 4.16fr)"
+        : "minmax(0, 1fr)"
+    )
+    .join(" ");
+
+  const handleKeyDown = (event, index) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      setActive(index);
+    }
+  };
 
   return (
-    <section className={`ex ${inView ? "is-in" : ""}`} ref={ref}>
-      <div className="container">
+    <section
+      className={`ex ${inView ? "is-in" : ""}`}
+      ref={ref}
+    >
+      <div className="container ex__inner">
         <div className="ex__head">
           <h2 className="ex__title">{title}</h2>
           <p className="ex__text">{text}</p>
         </div>
 
-        <div className="ex__grid" style={{ "--cols": cols, "--rows": rows }}>
-          {cards.map((c, i) => (
-                <div
-                    key={c.id}
-                    className={`ex__card ${i === active ? "is-open" : ""}`}
-                    style={{ transitionDelay: `${0.1 + i * 0.12}s` }}
-                    role="button"
-                    tabIndex={0}
-                    aria-expanded={i === active}
-                    onClick={() => setActive(i)}
-                    onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setActive(i); } }}
+        <div
+          className="ex__grid"
+          style={{ "--cols": columns }}
+        >
+          {cards.map((card, index) => {
+            const isOpen = index === active;
+
+            return (
+              <div
+                key={card.id}
+                className={`ex__card ${
+                  isOpen ? "is-open" : ""
+                }`}
+                style={{
+                  "--delay": `${0.1 + index * 0.12}s`,
+                }}
+                role="button"
+                tabIndex={0}
+                aria-expanded={isOpen}
+                aria-label={card.title}
+                onClick={() => setActive(index)}
+                onKeyDown={(event) =>
+                  handleKeyDown(event, index)
+                }
+              >
+                <img
+                  className="ex__dna"
+                  src={dna}
+                  alt=""
+                  aria-hidden="true"
+                />
+
+                {card.img && (
+                  <div
+                    className="ex__photo"
+                    aria-hidden="true"
+                  >
+                    <picture>
+                      <source
+                        media="(min-width: 1025px)"
+                        srcSet={
+                          card.imgDesktop || card.img
+                        }
+                      />
+
+                      <img
+                        className="ex__bg"
+                        src={card.img}
+                        alt=""
+                      />
+                    </picture>
+
+                    <span className="ex__shade" />
+                  </div>
+                )}
+
+                <h3
+                  className={`ex__t-closed ${
+                    card.img ? "" : "is-dark"
+                  }`}
+                  aria-hidden={isOpen}
                 >
-                    {/* open design: sab cards me same (blue bg + DNA) */}
-                    <img className="ex__dna" src={dna} alt="" />
+                  {card.title}
+                </h3>
 
-                    {/* band hone par photo, open hone par fade out */}
-                    {c.img && (
-                    <div className="ex__photo">
-                        <picture>
-                        <source media="(min-width: 1025px)" srcSet={c.imgDesktop || c.img} />
-                        <img className="ex__bg" src={c.img} alt="" />
-                        </picture>
-                        <span className="ex__shade" />
-                    </div>
-                    )}
-
-                    <h3 className={`ex__t-closed ${c.img ? "" : "is-dark"}`}>{c.title}</h3>
-
+                <div
+                  className="ex__expand"
+                  aria-hidden={!isOpen}
+                >
+                  <div className="ex__clip">
                     <div className="ex__body">
-                    <h3 className="ex__b-title">{c.title}</h3>
-                    <p className="ex__b-text">{c.text}</p>
-                    </div>
+                      <h3 className="ex__b-title">
+                        {card.title}
+                      </h3>
 
-                    <span className="ex__notch" />
+                      <p className="ex__b-text">
+                        {card.text}
+                      </p>
+                    </div>
+                  </div>
                 </div>
-                ))}
+
+                <span
+                  className="ex__notch"
+                  aria-hidden="true"
+                />
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -16,10 +16,10 @@ export default function Products() {
         image={hero.image}
         variant="wide"
       >
-        <a className="prod__brochure" href={brochure.href} download>
+        {/* <a className="prod__brochure" href={brochure.href} download>
           <img src="/images/icons/download.svg" alt="" />
           {brochure.label}
-        </a>
+        </a> */}
       </PageHero>
       <ProductCatalog data={catalog} />
     </>

@@ -1,7 +1,8 @@
+
 .pl {
   position: relative;
   overflow: hidden;
-  padding: 4rem 0 6rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
@@ -21,6 +22,7 @@
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
 
 .pl__text {
@@ -29,21 +31,27 @@
   font-size: 1.125rem;
   line-height: 1.55;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .pl__grid {
   --gap: 1.55rem;
-  list-style: none;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   grid-auto-rows: 1fr;
   gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .pl__card {
   --r: 1.5rem;
   position: relative;
+  box-sizing: border-box;
   grid-column: span 2;
+  min-width: 0;
+  max-width: 100%;
   padding: 1.8rem 2rem 4.5rem 1.75rem;
   border-radius: 1.75rem;
   overflow: hidden;
@@ -84,6 +92,7 @@
 }
 
 .pl__icon img {
+  display: block;
   width: 2rem;
   height: 2rem;
   object-fit: contain;
@@ -99,6 +108,7 @@
   letter-spacing: -0.03em;
   text-wrap: balance;
   color: #222;
+  overflow-wrap: break-word;
 }
 
 .pl__desc {
@@ -107,6 +117,7 @@
   font-size: 1.0625rem;
   line-height: 1.45;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .pl__notch {
@@ -116,8 +127,8 @@
   z-index: 2;
   width: calc(3.25rem + 1px);
   height: calc(3.25rem + 1px);
-  background: #fff;
   border-top-left-radius: var(--r);
+  background: #fff;
   pointer-events: none;
 }
 
@@ -127,17 +138,21 @@
   position: absolute;
   width: var(--r);
   height: var(--r);
-  background: radial-gradient(circle at 0 0, transparent var(--r), #fff calc(var(--r) + 1px));
+  background: radial-gradient(
+    circle at 0 0,
+    transparent var(--r),
+    #fff calc(var(--r) + 1px)
+  );
 }
 
 .pl__notch::before {
-  left: calc(var(--r) * -1);
   bottom: 0;
+  left: calc(var(--r) * -1);
 }
 
 .pl__notch::after {
-  right: 0;
   top: calc(var(--r) * -1);
+  right: 0;
 }
 
 .pl__shape {
@@ -149,7 +164,11 @@
   pointer-events: none;
   user-select: none;
   will-change: transform;
-  transform: translate3d(0, calc(var(--py, 0) * 3rem), 0);
+  transform: translate3d(
+    0,
+    calc(var(--py, 0) * 3rem),
+    0
+  );
 }
 
 .pl__shape img {
@@ -170,19 +189,9 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .pl__shape {
-    transform: none;
-  }
-
-  .pl__shape img {
-    animation: none;
-  }
-}
-
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
   .pl {
-    padding: 3rem 0 4.5rem;
+    padding: 3rem 0;
   }
 
   .pl__title {
@@ -190,7 +199,7 @@
   }
 
   .pl__grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .pl__card,
@@ -209,9 +218,9 @@
   }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
   .pl {
-    padding: 2.5rem 0 4rem;
+    padding: 2.5rem 0;
   }
 
   .pl__title {
@@ -224,7 +233,7 @@
 
   .pl__grid {
     --gap: 1rem;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-auto-rows: auto;
   }
 
@@ -233,7 +242,8 @@
   .pl__card:nth-child(5) {
     --r: 1.1rem;
     grid-column: auto;
-    width: auto;
+    justify-self: stretch;
+    width: 100%;
     padding: 1.5rem 1.5rem 4rem;
     border-radius: 1.5rem;
     clip-path: inset(0 round 1.5rem);
@@ -241,11 +251,13 @@
 
   .pl__name {
     min-height: 0;
-    font-size: 1.4rem;
+    font-size: 1.25rem;
+    line-height: 1.2;
   }
 
   .pl__desc {
     font-size: 1rem;
+    line-height: 1.4;
   }
 
   .pl__notch {
@@ -260,5 +272,15 @@
   .pl__shape {
     width: 4.5rem;
     opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pl__shape {
+    transform: none;
+  }
+
+  .pl__shape img {
+    animation: none;
   }
 }

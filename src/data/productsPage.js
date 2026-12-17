@@ -1,111 +1,3131 @@
-const TDS = "/pdfs/products/";
-
 export const productsPage = {
-  hero: {
-    title: "Discover the right solutions",
-    text: "We offer one of the widest ranges of synthetic resins, serving adhesives, coatings, inks, and more. Alongside our portfolio, we develop custom formulations tailored to unique industry needs.",
-    image: "/images/investor/hero.png",
+  "hero": {
+    "title": "Discover the right solutions",
+    "text": "We offer one of the widest ranges of synthetic resins, serving adhesives, coatings, inks, and more. Alongside our portfolio, we develop custom formulations tailored to unique industry needs.",
+    "image": "/images/investor/hero.png"
   },
-  brochure: {
-    label: "Product Brochure",
-    href: "/documents/product-brochure.pdf",
+  "brochure": {
+    "label": "Product Brochure",
+    "href": "/documents/product-brochure.pdf"
   },
-catalog: {
-    chemistry: [
-      { id: "alkyd", label: "Alkyd Resins", items: ["Long Oil Alkyds", "Medium Oil Alkyds", "Short Oil Alkyds", "Rosinated Alkyds", "Specialized Alkyds"] },
-      { id: "acrylic", label: "Acrylic Resins", items: ["Thermoplastic", "Thermosetting", "Two Pack Polyurethane based Systems"] },
-      { id: "polyamide", label: "Polyamide Resins", items: ["Reactive Polyamide", "Non Reactive Polyamide"] },
-      { id: "epoxies", label: "Epoxies", items: ["Epoxy Resins", "Epoxy Ester Resins", "Reactive Diluents", "Epoxy Accelerator", "Cycloaliphatic Hardeners"] },
-      { id: "maleic", label: "Maleic Resins", items: ["Oil Soluble Maleic Resins", "Spirit Soluble Maleic Resins"] },
-      /* TODO: Phenolic ke asli items daalein */
-      { id: "phenolic", label: "Phenolic Resins", open: false, items: ["Pure Phenolic Resins", "Modified Phenolic Resins"] },
-      /* TODO: in 5 items ki sahi group heading likhein */
-      { id: "other", label: "Other Resins", items: ["Saturated Polyester Resin", "Urea Formaldehyde Resins", "Melamine Formaldehyde Resin", "Polyisocyanates Resins", "Ketonic Resin"] },
+  "catalog": {
+    "chemistry": [
+      {
+        "id": "alkyd",
+        "label": "Alkyd Resins",
+        "items": [
+          "Long Oil Alkyds",
+          "Medium Oil Alkyds",
+          "Short Oil Alkyds",
+          "Rosinated Alkyds",
+          "Specialized Alkyds"
+        ]
+      },
+      {
+        "id": "acrylic",
+        "label": "Acrylic Resins",
+        "items": [
+          "Thermoplastic",
+          "Thermosetting",
+          "Two Pack Polyurethane based Systems",
+          "Acrylic Resins"
+        ]
+      },
+      {
+        "id": "polyamide",
+        "label": "Polyamide Resins",
+        "items": [
+          "Reactive Polyamide",
+          "Non Reactive Polyamide",
+          "Polyamide Resins"
+        ]
+      },
+      {
+        "id": "epoxies",
+        "label": "Epoxies",
+        "items": [
+          "Epoxy Resins",
+          "Epoxy Ester Resins",
+          "Reactive Diluents",
+          "Epoxy Accelerator",
+          "Cycloaliphatic Hardeners"
+        ]
+      },
+      {
+        "id": "maleic",
+        "label": "Maleic Resins",
+        "items": [
+          "Oil Soluble Maleic Resins",
+          "Spirit Soluble Maleic Resins"
+        ]
+      },
+      {
+        "id": "phenolic",
+        "label": "Phenolic Resins",
+        "items": [
+          "Rosin Modified Phenolic Resins",
+          "Alkyl Phenol Formaldehyde Resins",
+          "Butylated Phenolic Resin"
+        ],
+        "open": false
+      },
+      {
+        "id": "other",
+        "label": "Other Resins",
+        "items": [
+          "Saturated Polyester Resin",
+          "Urea Formaldehyde Resins",
+          "Melamine Formaldehyde Resin",
+          "Polyisocyanates Resins",
+          "Ketonic Resin"
+        ]
+      }
     ],
-    brands: ["Replakyd", "Replakryl", "Replamide", "Replaster", "Replacol", "Reploxy", "Replamin", "Repleic", "Replonic", "Replacure"],
-
-    /* EXAMPLE products: inko hata kar apne asli 149 products daalein */
-    products: [
-      {
-        id: "r-5101", code: "R-5101", brand: "Replacure", chemistry: "Cycloaliphatic Hardeners",
-        applications: "Self leveling top-coats, high gloss coating, Flooring and floor coating, Grouting",
-        specs: [
-          { label: "Appearance", value: "Clear light yellow liquid" },
-          { label: "Colour", value: "1 Max" },
-          { label: "Viscosity at 25oC (cPs)", value: "270-380" },
-        ],
-        tds: TDS + "R-5101.pdf",
-      },
-      {
-        id: "r-5104", code: "R-5104", brand: "Replacure", chemistry: "Epoxy Accelerator",
-        applications: "Accelerator for epoxy curing agents for the application in paints and coating, construction chemical and adhesives",
-        specs: [
-          { label: "Type", value: "Tertiary aromatic amine" },
-          { label: "Colour", value: "4 max" },
-          { label: "Viscosity at 25oC", value: "2 to 5 ps" },
-        ],
-        tds: TDS + "R-5104.pdf",
-      },
-      {
-        id: "r-2210", code: "R-2210", brand: "Reploxy", chemistry: "Epoxy Resins",
-        applications: "Primers, protective coatings, flooring, adhesives",
-        specs: [
-          { label: "Appearance", value: "Clear viscous liquid" },
-          { label: "Epoxy equivalent (g/eq)", value: "182-192" },
-          { label: "Viscosity at 25oC (cPs)", value: "11000-14000" },
-        ],
-        tds: TDS + "R-2210.pdf",
-      },
-      {
-        id: "r-1105", code: "R-1105", brand: "Replakyd", chemistry: "Long Oil Alkyds",
-        applications: "Decorative enamels, wood coatings, primers",
-        specs: [
-          { label: "Appearance", value: "Clear amber liquid" },
-          { label: "Solid content (%)", value: "60 +/- 2" },
-          { label: "Acid value (mg KOH/g)", value: "10 max" },
-        ],
-        tds: TDS + "R-1105.pdf",
-      },
-      {
-        id: "r-1308", code: "R-1308", brand: "Replakyd", chemistry: "Medium Oil Alkyds",
-        applications: "Industrial coatings, machinery enamels",
-        specs: [
-          { label: "Appearance", value: "Clear liquid" },
-          { label: "Solid content (%)", value: "55 +/- 2" },
-          { label: "Viscosity (Poise)", value: "4-8" },
-        ],
-        tds: TDS + "R-1308.pdf",
-      },
-      {
-        id: "r-3402", code: "R-3402", brand: "Replakryl", chemistry: "Thermoplastic",
-        applications: "Road marking, metal primers, concrete coatings",
-        specs: [
-          { label: "Appearance", value: "Clear liquid" },
-          { label: "Solid content (%)", value: "50 +/- 1" },
-          { label: "Colour (Gardner)", value: "1 max" },
-        ],
-        tds: TDS + "R-3402.pdf",
-      },
-      {
-        id: "r-4120", code: "R-4120", brand: "Replamide", chemistry: "Reactive Polyamide",
-        applications: "Epoxy hardener for marine and anti-corrosive coatings",
-        specs: [
-          { label: "Appearance", value: "Amber viscous liquid" },
-          { label: "Amine value (mg KOH/g)", value: "230-260" },
-          { label: "Viscosity at 25oC (cPs)", value: "6000-10000" },
-        ],
-        tds: TDS + "R-4120.pdf",
-      },
-      {
-        id: "r-6015", code: "R-6015", brand: "Repleic", chemistry: "Oil Soluble Maleic Resins",
-        applications: "Printing inks, overprint varnishes",
-        specs: [
-          { label: "Appearance", value: "Light yellow flakes" },
-          { label: "Softening point (oC)", value: "130-140" },
-          { label: "Acid value (mg KOH/g)", value: "25 max" },
-        ],
-        tds: "",
-      },
+    "brands": [
+      "Replakyd",
+      "Replakryl",
+      "Replamide",
+      "Replaster",
+      "Replacol",
+      "Reploxy",
+      "Replamin",
+      "Repleic",
+      "Replonic",
+      "Replacure"
     ],
-  },
+    "products": [
+      {
+        "id": "r-5101",
+        "code": "R-5101",
+        "brand": "Replacure",
+        "chemistry": "Cycloaliphatic Hardeners",
+        "applications": "Self leveling top-coats, high gloss coating, Flooring and floor coating, Grouting",
+        "specs": [
+          {
+            "label": "Appearance",
+            "value": "Clear light yellow liquid"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (cPs)",
+            "value": "270-380"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5104",
+        "code": "R-5104",
+        "brand": "Replacure",
+        "chemistry": "Epoxy Accelerator",
+        "applications": "Accelerator for epoxy curing agents for the application in paints and coating, construction chemical and adhesives",
+        "specs": [
+          {
+            "label": "Type",
+            "value": "Tertiary aromatic amine"
+          },
+          {
+            "label": "Colour",
+            "value": "4max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "2to5ps"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5196",
+        "code": "R-5196",
+        "brand": "Replacure",
+        "chemistry": "Reactive Diluents",
+        "applications": "Electrical applications, Flooring and adhesives",
+        "specs": [
+          {
+            "label": "Colour",
+            "value": "2Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "4-10 cps"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5197",
+        "code": "R-5197",
+        "brand": "Replacure",
+        "chemistry": "Reactive Diluents",
+        "applications": "Structural grouts, overlays and decorative gravel surfaces, potting and tooling applications, FRP composite for automotive, construction and other industrial application",
+        "specs": [
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "3-20 cps"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5198",
+        "code": "R-5198",
+        "brand": "Replacure",
+        "chemistry": "Reactive Diluents",
+        "applications": "Adhesives and tooling system, casting and potting for electrical and electronic system, civil engineering and flooring , glass fibre lamination, solvent containing coating",
+        "specs": [
+          {
+            "label": "Colour",
+            "value": "2Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "6-8 cps"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5201",
+        "code": "R-5201",
+        "brand": "Replacure",
+        "chemistry": "Cycloaliphatic Hardeners",
+        "applications": "Self leveling top-coats, high gloss coating, Flooring and floor coating, Grouting",
+        "specs": [
+          {
+            "label": "Appearance",
+            "value": "Clear light yellow liquid"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (cPs)",
+            "value": "350-400"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5301",
+        "code": "R-5301",
+        "brand": "Replacure",
+        "chemistry": "Cycloaliphatic Hardeners",
+        "applications": "Self leveling top-coats, high gloss coating, Flooring and floor coating, Grouting",
+        "specs": [
+          {
+            "label": "Appearance",
+            "value": "Clear light yellow liquid"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (cPs)",
+            "value": "400-800"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5451",
+        "code": "R-5451",
+        "brand": "Reploxy",
+        "chemistry": "Epoxy Resins",
+        "applications": "Used in clear lacquer, coal tar epoxy coating, white glossy finish",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "7"
+          },
+          {
+            "label": "Type",
+            "value": "Solid Epoxy resin"
+          },
+          {
+            "label": "Colour",
+            "value": "4Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "0.65-1.25"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5452",
+        "code": "R-5452",
+        "brand": "Reploxy",
+        "chemistry": "Epoxy Resins",
+        "applications": "Product is suitable for cold curing chemical resistant paint & coatings. It is used for corrossion resistant coating with coal tar",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "7541%"
+          },
+          {
+            "label": "Type",
+            "value": "Solution Epoxy resin"
+          },
+          {
+            "label": "Colour",
+            "value": "2Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "63.4-148"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5460",
+        "code": "R-5460",
+        "brand": "Reploxy",
+        "chemistry": "Epoxy Resins",
+        "applications": "It is used in laminates, flooring composition, casting, bedding constuction, Electrical industries & grouting compound",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "99.5+0.5%"
+          },
+          {
+            "label": "Type",
+            "value": "Unmodified Liquid epoxy resin"
+          },
+          {
+            "label": "Colour",
+            "value": "2Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "63.4-148"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5467",
+        "code": "R-5467",
+        "brand": "Reploxy",
+        "chemistry": "Epoxy Resins",
+        "applications": "Itis used in epoxy grouting, FRP laminates, flooring composition, casting, bedding construction and electrical industries",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "-"
+          },
+          {
+            "label": "Type",
+            "value": "Modified Liquid epoxy resin"
+          },
+          {
+            "label": "Colour",
+            "value": "2Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "4.35-6.27"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5491",
+        "code": "R-5491",
+        "brand": "Reploxy",
+        "chemistry": "Epoxy Ester Resins",
+        "applications": "Air Drying & stoving chemical resistant finishes for appliances & metal decorations",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "541%"
+          },
+          {
+            "label": "Type",
+            "value": "Epoxy ester (55% in Xylene)"
+          },
+          {
+            "label": "Colour",
+            "value": "5 Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "6.2712.9"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5492",
+        "code": "R-5492",
+        "brand": "Reploxy",
+        "chemistry": "Epoxy Ester Resins",
+        "applications": "Air drying as well as baking chemical resistant finishes for household appliances, furniture and Alloy wheel",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "75£2%"
+          },
+          {
+            "label": "Type",
+            "value": "Epoxy ester (55% in Xylene)"
+          },
+          {
+            "label": "Colour",
+            "value": "10 Max"
+          },
+          {
+            "label": "Viscosity at 25oC",
+            "value": "46-146"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5802",
+        "code": "R-5802",
+        "brand": "Replamin",
+        "chemistry": "Melamine Formaldehyde Resin",
+        "applications": "Highly reactive, Used for curing short oil alkyds, imparting excellent hardness, sharp gloss and mar-proofness to stoving system",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          },
+          {
+            "label": "Type",
+            "value": "Butylated MF"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (Ps)",
+            "value": "5-107"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5803",
+        "code": "R-5803",
+        "brand": "Replamin",
+        "chemistry": "Melamine Formaldehyde Resin",
+        "applications": "Low reactive. Used in economical stoving finishes, roller coating enamel etc",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "542%"
+          },
+          {
+            "label": "Type",
+            "value": "Butylated MF"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (Ps)",
+            "value": "5-107"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5804",
+        "code": "R-5804",
+        "brand": "Replamin",
+        "chemistry": "Melamine Formaldehyde Resin",
+        "applications": "Medium reactive. It is fast curing & imparts excellent gloss & hardness when cured with short oil alkyd.",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "65+2%"
+          },
+          {
+            "label": "Type",
+            "value": "Butylated MF"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (Ps)",
+            "value": "10.7176"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5806",
+        "code": "R-5806",
+        "brand": "Replamin",
+        "chemistry": "Melamine Formaldehyde Resin",
+        "applications": "Fast Curing, It is used in curing of short oil alkyds, acrylic importing excellent hardness sharp gloss and mar- proofness",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "80+2%"
+          },
+          {
+            "label": "Type",
+            "value": "Butylated MF (High Solid)"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (Ps)",
+            "value": "22.7-63.4"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5810",
+        "code": "R-5810",
+        "brand": "Replamin",
+        "chemistry": "Melamine Formaldehyde Resin",
+        "applications": "Finishes for Refrigerators, quality furniture finishes and Automotive coatings",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "65+2%"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (Ps)",
+            "value": "6.2712.9"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5813",
+        "code": "R-5813",
+        "brand": "Replamin",
+        "chemistry": "Urea Formaldehyde Resins",
+        "applications": "It is used for epoxy finishes for refrigerators, furniture and flow agent",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "52%"
+          },
+          {
+            "label": "Type",
+            "value": "Butylated UF"
+          },
+          {
+            "label": "Colour",
+            "value": "1Max"
+          },
+          {
+            "label": "Viscosity at 25oC (Ps)",
+            "value": "176-27"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5818",
+        "code": "R-5818",
+        "brand": "Replamin",
+        "chemistry": "Urea Formaldehyde Resins",
+        "applications": "Fast curing. It is used for wood and screen finishes, finishes for quality furniture and flow agent for epoxy finishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5819-lff",
+        "code": "R-5819 (LFF)",
+        "brand": "Replamin",
+        "chemistry": "Urea Formaldehyde Resins",
+        "applications": "Acid cured wood finishes, stoving enamels, Varnishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "r-5820",
+        "code": "R-5820",
+        "brand": "Replamin",
+        "chemistry": "Urea Formaldehyde Resins",
+        "applications": "stoving enamels, NC Lacquers, Low order wood coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-214",
+        "code": "Replacol 214",
+        "brand": "Replacol",
+        "chemistry": "Rosin Modified Phenolic Resins",
+        "applications": "Paints, Printing Inks, Insulating varnishes, Oil Varnishes, etc",
+        "specs": [
+          {
+            "label": "Ball & Ring (oC)",
+            "value": "130-140"
+          },
+          {
+            "label": "Melting Point Capillary (oC)",
+            "value": "120-130"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "20 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-227",
+        "code": "Replacol 227",
+        "brand": "Replacol",
+        "chemistry": "Rosin Modified Phenolic Resins",
+        "applications": "Liquid Inks having better solvent release and scratch- proofness.",
+        "specs": [
+          {
+            "label": "Ball & Ring (oC)",
+            "value": "140-150"
+          },
+          {
+            "label": "Melting Point Capillary (oC)",
+            "value": "130-140"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "20 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-229",
+        "code": "Replacol 229",
+        "brand": "Replacol",
+        "chemistry": "Rosin Modified Phenolic Resins",
+        "applications": "Paints & Varnishes",
+        "specs": [
+          {
+            "label": "Ball & Ring (oC)",
+            "value": "1353"
+          },
+          {
+            "label": "Melting Point Capillary (oC)",
+            "value": "120-130"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "23 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-237",
+        "code": "Replacol 237",
+        "brand": "Replacol",
+        "chemistry": "Rosin Modified Phenolic Resins",
+        "applications": "Heatset, Quickset, high gloss, for web-offset printing",
+        "specs": [
+          {
+            "label": "Ball & Ring (oC)",
+            "value": "160+5"
+          },
+          {
+            "label": "Melting Point Capillary (oC)",
+            "value": "150-160"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "25 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-262",
+        "code": "Replacol 262",
+        "brand": "Replacol",
+        "chemistry": "Alkyl Phenol Formaldehyde Resins",
+        "applications": "Weather & Chemical resistant varnishes & paints based on RLO, DCO & tung oil. Auto Primer varnishes & wire enamels",
+        "specs": [
+          {
+            "label": "Appearance",
+            "value": "Pale Yellow Solid Lumps"
+          },
+          {
+            "label": "Melting Point Capillary (0C)",
+            "value": "65-70"
+          },
+          {
+            "label": "Methyl Content (%)",
+            "value": "8-12"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-263",
+        "code": "Replacol 263",
+        "brand": "Replacol",
+        "chemistry": "Alkyl Phenol Formaldehyde Resins",
+        "applications": "Adhesives based on neoprene rubber solutions",
+        "specs": [
+          {
+            "label": "Appearance",
+            "value": "Pale Yellow Solid Lumps"
+          },
+          {
+            "label": "Melting Point Capillary (oC)",
+            "value": "70-80"
+          },
+          {
+            "label": "Methyl Content (%)",
+            "value": "14-18"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-268",
+        "code": "Replacol 268",
+        "brand": "Replacol",
+        "chemistry": "Alkyl Phenol Formaldehyde Resins",
+        "applications": "Adhesives based on neoprene rubber solutions",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "-"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "-"
+          },
+          {
+            "label": "Appearance",
+            "value": "Reddish Violet Solid Lumps"
+          },
+          {
+            "label": "Melting Point Capillary (oC)",
+            "value": "70-80"
+          },
+          {
+            "label": "Methyl Content (%)",
+            "value": "12-16"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-277",
+        "code": "Replacol 277",
+        "brand": "Replacol",
+        "chemistry": "Butylated Phenolic Resin",
+        "applications": "High chemical and abrasion resistant one pack hot curing epoxy based coatings for cans etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "-"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "722%"
+          },
+          {
+            "label": "Appearance",
+            "value": "Yellowish Brown Liquid"
+          },
+          {
+            "label": "Viscosity at 30oC on (Gardner) (in Stokes)",
+            "value": "5-107"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacol-279",
+        "code": "Replacol 279",
+        "brand": "Replacol",
+        "chemistry": "Butylated Phenolic Resin",
+        "applications": "-",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          },
+          {
+            "label": "Appearance",
+            "value": "Reddish Brown Liquid"
+          },
+          {
+            "label": "Viscosity at 30oC on (Gardner) (in Stokes)",
+            "value": "2.5-4.5"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacure-152",
+        "code": "Replacure 152",
+        "brand": "Replacure",
+        "chemistry": "Polyisocyanates Resins",
+        "applications": "Laminating adhesive, sealants chemical and abrasion resistant coatings, coatings for sports goods",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "74+1"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replacure-171",
+        "code": "Replacure 171",
+        "brand": "Replacure",
+        "chemistry": "Polyisocyanates Resins",
+        "applications": "Good Exterior durability colour, gloss retention",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "7541.5"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-912",
+        "code": "Replakryl 912",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Lacquers for PVC Leather cloth, walls, floor, metals, wood and cement coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "50+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-914",
+        "code": "Replakryl 914",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Enamels & Lacquers for walls, floors, metals, wood, cement tiles, plastic etc. & as a modifying resin to improve the drying time/durability of other coating systems. Fast drying Industrial coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "50+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-915",
+        "code": "Replakryl 915",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Lacquers for PVC Leather cloth, paver block coatings, metalizing over lacquers.",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "45+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-916",
+        "code": "Replakryl 916",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Enamels & Lacquers for Walls, floors, Metal, Wood Cement Tiles, Plastic etc. & as a modifying resin to improve the drying time/ durability of other coating systems. Fast dryig coating.",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "40+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-920",
+        "code": "Replakryl 920",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Paver block coatings, metallizing over lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "}0+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-920b",
+        "code": "Replakryl 920B",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "It is used for plastic substrate for adhesion test and also for paver blocks and metal substrates",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-920dp",
+        "code": "Replakryl 920DP",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Glossy lacquers for paver blocks and metals substrate",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-921",
+        "code": "Replakryl 921",
+        "brand": "Replakryl",
+        "chemistry": "Thermoplastic",
+        "applications": "Fast drying glossy lacquers for plastics, brass and thermoplastic inks, Automotive finishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "40+1%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-922",
+        "code": "Replakryl 922",
+        "brand": "Replakryl",
+        "chemistry": "Thermosetting",
+        "applications": "Automotive OEM (2/4 wheelers), GI coatings & domestic applications",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/CA"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "6042%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-923",
+        "code": "Replakryl 923",
+        "brand": "Replakryl",
+        "chemistry": "Thermosetting",
+        "applications": "General purpose stoving, Finishes for OEM & domestic appliances",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butanol"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "6042%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-924",
+        "code": "Replakryl 924",
+        "brand": "Replakryl",
+        "chemistry": "Thermosetting",
+        "applications": "Automotive OEM, Gl coatings, domestic appliances can be used as 2K-PU",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Solvent CIX (C9)"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-926",
+        "code": "Replakryl 926",
+        "brand": "Replakryl",
+        "chemistry": "Thermosetting",
+        "applications": "High quality Automotive OEM & domestic appliances",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butanol"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-927",
+        "code": "Replakryl 927",
+        "brand": "Replakryl",
+        "chemistry": "Two Pack Polyurethane based Systems",
+        "applications": "High Performance polyurethane based coatings with low polyisocyanate requirement",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "}0+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-928",
+        "code": "Replakryl 928",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "High Performance coatings with excellent flexibility and low isocyanate requirement",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-929",
+        "code": "Replakryl 929",
+        "brand": "Replakryl",
+        "chemistry": "Two Pack Polyurethane based Systems",
+        "applications": "Suitable for acid resistant paints, durable metal coatings, in aircraft finishes, fiber glasss components/boats, plastics, etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/MPA Cellosolve Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-932",
+        "code": "Replakryl 932",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Vehicle refinishing in view of excellent durable and resistance properties primer/ surface and top coat application",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-933",
+        "code": "Replakryl 933",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial OEM (applicable to metal and plastic substrate), wood finish segment",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Cellosolve Acetate/Solvent EEP/MEK"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-936",
+        "code": "Replakryl 936",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial paints, metal coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+1.5%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-938",
+        "code": "Replakryl 938",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Vehicle refinishing in view of excellent durable and resistance properties primer/ surface and top coat application",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-939",
+        "code": "Replakryl 939",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Suitable for coatings on plastics, wood, concrete finishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Cellosolve Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-940",
+        "code": "Replakryl 940",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Interior Coatings on metal furniture, agriculture machinery, domestic appliances",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Cellosolve Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-941",
+        "code": "Replakryl 941",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Interior Coatings on metal furniture, agriculture machinery, domestic appliances",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-945",
+        "code": "Replakryl 945",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Metal furniture, Agricultural machineries & Domestic appliances",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-946",
+        "code": "Replakryl 946",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial, Auto refinish, glass and wood coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-947",
+        "code": "Replakryl 947",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial coating and Auto refinish",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-950",
+        "code": "Replakryl 950",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial OEM, applicable to metal, wood and glass substrate",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-951",
+        "code": "Replakryl 951",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Monocoat application, Auto refinishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-952",
+        "code": "Replakryl 952",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial Coating, bus body, small decorative metal articles",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-953",
+        "code": "Replakryl 953",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Metalic base coat and clear coat for OEM/GI",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-954",
+        "code": "Replakryl 954",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "High quality refinishing coatings with excellent flow & gloss retention",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-955",
+        "code": "Replakryl 955",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "High quality Auto refinishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-955-sf",
+        "code": "Replakryl 955 SF",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Refinish and Industrial coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-957",
+        "code": "Replakryl 957",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Automotive C/C on metal and plastics",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/MPA"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "4542%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-959",
+        "code": "Replakryl 959",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Top/Base coat in Automotive & Gl coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-961",
+        "code": "Replakryl 961",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial Auto refinishes, Glass, OEM B/C & C/C",
+        "specs": [
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-963",
+        "code": "Replakryl 963",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial, Auto refinishes, glass and wood coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-964",
+        "code": "Replakryl 964",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Industrial paints, Metal coatings, Interior coatings on metal furniture",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "602%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-965",
+        "code": "Replakryl 965",
+        "brand": "Replakryl",
+        "chemistry": "Acrylic Resins",
+        "applications": "Metal Coating, Industrial coating, Good Outdoor Durability",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "50+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-991",
+        "code": "Replakryl 991",
+        "brand": "Replakryl",
+        "chemistry": "Two Pack Polyurethane based Systems",
+        "applications": "Low Molecular weight, excellent gloss, Good Adhesion on Metal, Excellent flow and leveling",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Buty! Acetate/C9"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "}0+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakryl-992",
+        "code": "Replakryl 992",
+        "brand": "Replakryl",
+        "chemistry": "Two Pack Polyurethane based Systems",
+        "applications": "Narrow Molecular weight distribution, excellent gloss, excellent mechanical and chemical resistance. Good Appearance and pigment dispensability",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene/C9"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "}0+2%"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-513",
+        "code": "Replakyd 513",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "High Gloss Enamels and Printing Inks",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "99+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "66"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-514",
+        "code": "Replakyd 514",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "First Quality Enamels",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "60"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-514-hv",
+        "code": "Replakyd 514 HV",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "High Gloss Enamels, Furniture Finishes, Glossy Varnishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "White Spirit"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "60"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-514m",
+        "code": "Replakyd 514M",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "High Gloss Enamels, Furniture Finishes, Glossy Varnishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "60"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-515",
+        "code": "Replakyd 515",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "First Quality Enamels and Printing Inks",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "64"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-515-60",
+        "code": "Replakyd 515-60%",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "Non-Yellowing White first quality enamels, roller coatings, insulating varnishes, etc.",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "64"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-516",
+        "code": "Replakyd 516",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "Non-Yellowing White first quality enamels, roller coatings, insulating varnishes, etc.",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "9941"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "64"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-516-70",
+        "code": "Replakyd 516-70%",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "-",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "64"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-517",
+        "code": "Replakyd 517",
+        "brand": "Replakyd",
+        "chemistry": "Medium Oil Alkyds",
+        "applications": "Can Coating, Tube Coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Aromax"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "55"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-518",
+        "code": "Replakyd 518",
+        "brand": "Replakyd",
+        "chemistry": "Medium Oil Alkyds",
+        "applications": "Primer for NC coatings, good corrosion & water resistant coatings, auto primer.",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "5141"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "45"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-519",
+        "code": "Replakyd 519",
+        "brand": "Replakyd",
+        "chemistry": "Medium Oil Alkyds",
+        "applications": "Toy enamels, primers and undercoats, furniture enamels, printing inks",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "99+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "52"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-519-60",
+        "code": "Replakyd 519-60%",
+        "brand": "Replakyd",
+        "chemistry": "Medium Oil Alkyds",
+        "applications": "-do-",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "52"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-520",
+        "code": "Replakyd 520",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "Acrylic Compatible",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "7042"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "60"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-521",
+        "code": "Replakyd 521",
+        "brand": "Replakyd",
+        "chemistry": "Long Oil Alkyds",
+        "applications": "First Quality Enamels",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "60"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-522",
+        "code": "Replakyd 522",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "High Quality glossy Enamels, furniture finishes, glossy varnishes.",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "35"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-523",
+        "code": "Replakyd 523",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "Stoving Enamel",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "69+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "37"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-524",
+        "code": "Replakyd 524",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "White Stoving Finishes, NC Lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "35"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-525",
+        "code": "Replakyd 525",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "Stoving Enamels for refrigerators, washing machines and others",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "40"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-526",
+        "code": "Replakyd 526",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "White Stoving Finishes, NC Lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "30"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-526hv",
+        "code": "Replakyd 526HV",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "Stoving enamels, Plasticizer in NC Lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "29"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-526m",
+        "code": "Replakyd 526M",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "Stoving enamels, Plasticizer in NC Lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "30"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-526t",
+        "code": "Replakyd 526T",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "White Stoving Finishes, Water Lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "30"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-526tm",
+        "code": "Replakyd 526TM",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "Stoving enamels, Plasticizer in NC Lacquers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "30"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-527",
+        "code": "Replakyd 527",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "Acid Curing wood finishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "30"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-534",
+        "code": "Replakyd 534",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Stoving enamels. Not recommended for white and light shade stoving enamels",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "35"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-536",
+        "code": "Replakyd 536",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Quick Drying Machinery Paints",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55+1, 7041"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "27"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-537",
+        "code": "Replakyd 537",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Wide range of vehicle refinishing. Quick drying enamels",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "6041.5"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "36"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-538",
+        "code": "Replakyd 538",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Fast Drying paint for vehicle refinishes, Machinery paints",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "S+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "25"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-539",
+        "code": "Replakyd 539",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Wood Coating with high gloss and Pencil hardness",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "27"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-540",
+        "code": "Replakyd 540",
+        "brand": "Replakyd",
+        "chemistry": "Rosinated Alkyds",
+        "applications": "Air Drying, Stoving Industrial finishes & primers",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "5141"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "40"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-561",
+        "code": "Replakyd 561",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Stationary Coating with high gloss",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "80+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "70"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-575-51",
+        "code": "Replakyd 575-51%",
+        "brand": "Replakyd",
+        "chemistry": "Rosinated Alkyds",
+        "applications": "Economic air drying Paints and Primers Low cost Industrial stoving Finishes, Primers, etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "5141"
+          },
+          {
+            "label": "Oil Length %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-575-70",
+        "code": "Replakyd 575-70%",
+        "brand": "Replakyd",
+        "chemistry": "Rosinated Alkyds",
+        "applications": "Air drying enamel, primers and undercoats",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "M.T.O/Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "0+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "40"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-581",
+        "code": "Replakyd 581",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "M.T.O, Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "5541, 70+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "42"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-584",
+        "code": "Replakyd 584",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Air drying auto refinishing, low bake industrial stoving enamel, two pack polyurethane based coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "70+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "42"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-589-55",
+        "code": "Replakyd 589-55%",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Wood Finishes in view of excellent resistance to general household products",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "MT.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "S541"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "50"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-589-65",
+        "code": "Replakyd 589-65%",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Wood finishes 1K PU system for metal substrate",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Urethane Alkyd"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "6542"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "50"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-591",
+        "code": "Replakyd 591",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Decorative metal finishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "29"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-593-50",
+        "code": "Replakyd 593-50%",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Quick Drying Machinery Paints",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "50+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "30"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-593-55",
+        "code": "Replakyd 593-55%",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Quick Drying Chemical resistant paints",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "26"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-593-60",
+        "code": "Replakyd 593-60%",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Quick Drying Chemical resistant paints",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "26"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-595",
+        "code": "Replakyd 595",
+        "brand": "Replakyd",
+        "chemistry": "Specialized Alkyds",
+        "applications": "Oil based primer used in NC. Good corrosion & water resistant coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "M.T.O"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55±1"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "44"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-598",
+        "code": "Replakyd 598",
+        "brand": "Replakyd",
+        "chemistry": "",
+        "applications": "Suitable for Roller Coating paints for can coatings. Machinery Paints",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Garasol 150"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55±2"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "26"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replakyd-599-75",
+        "code": "Replakyd 599-75",
+        "brand": "Replakyd",
+        "chemistry": "Short Oil Alkyds",
+        "applications": "General Industrial coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Butyl Acetate"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "7542"
+          },
+          {
+            "label": "Oil Length %",
+            "value": "27"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-301",
+        "code": "Replamide 301",
+        "brand": "Replamide",
+        "chemistry": "Non Reactive Polyamide",
+        "applications": "Flexographic and Rotogravure Inks used for printing flexible plastic films like untreated polyethylene, polypropylene, Polyester, coated cellophane, coated aluminium foil, paper boards, glassine, etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-310",
+        "code": "Replamide 310",
+        "brand": "Replamide",
+        "chemistry": "Non Reactive Polyamide",
+        "applications": "Flexographic and Gravure Printing Inks for treated, Polyethylene, Bopp, Polyester, Aluminium Foil etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-311",
+        "code": "Replamide 311",
+        "brand": "Replamide",
+        "chemistry": "Non Reactive Polyamide",
+        "applications": "Flexographic and Gravure Printing Inks for treated, Polyethylene, Bopp, Polyester, Aluminium Foil etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-312",
+        "code": "Replamide 312",
+        "brand": "Replamide",
+        "chemistry": "Non Reactive Polyamide",
+        "applications": "-",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-314",
+        "code": "Replamide 314",
+        "brand": "Replamide",
+        "chemistry": "Non Reactive Polyamide",
+        "applications": "Flexographic and Gravure Printing Inks for treated, Polyethylene, Bopp, Polyester, Aluminium Foil etc",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-315",
+        "code": "Replamide 315",
+        "brand": "Replamide",
+        "chemistry": "",
+        "applications": "",
+        "specs": [],
+        "tds": ""
+      },
+      {
+        "id": "replamide-315-2",
+        "code": "Replamide 315",
+        "brand": "Replamide",
+        "chemistry": "Reactive Polyamide",
+        "applications": "Protective Surface Coatings and Adhesive",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "-"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "-"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-315-70-in-xylene",
+        "code": "Replamide 315 (70% in Xylene)",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Protective Surface Coatings and Adhesive",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "-"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "-"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-317-70-in-xylene",
+        "code": "Replamide 317 (70% in Xylene)",
+        "brand": "Replamide",
+        "chemistry": "Reactive Polyamide",
+        "applications": "Protective Surface Coatings and Adhesive",
+        "specs": [],
+        "tds": ""
+      },
+      {
+        "id": "replamide-317p-70-in-xylene",
+        "code": "Replamide 317P (70% in Xylene)",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Protective Surface Coatings and Construction Chemicals",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-324",
+        "code": "Replamide 324",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Hardener for Bangle Industry",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-325",
+        "code": "Replamide 325",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Protective Surface Coatings, Flooring and Construction Chemicals & Adhesive",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-326",
+        "code": "Replamide 326",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Protective Surface Coatings, Adhesive and Construction Chemicals",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-340",
+        "code": "Replamide 340",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Solventless Surface coatings, Adhesives, Casting and Lamination, Epoxy Grout and flooring and floor coatings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-360",
+        "code": "Replamide 360",
+        "brand": "Replamide",
+        "chemistry": "Polyamide Resins",
+        "applications": "Casting, Potting, Encapsulations & Construction chemical applications such as Epoxy grout, Concrete repair compound, Floorings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replamide-360-h",
+        "code": "Replamide 360 H",
+        "brand": "Replamide",
+        "chemistry": "Non Reactive Polyamide",
+        "applications": "Casting, Potting, Encapsulations & Construction chemical applications such as Epoxy grout, Concrete repair compound, Floorings",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-609",
+        "code": "Replaster 609",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Top Coat & Clear Coat for 2/4 Wheeler",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "75+2%"
+          },
+          {
+            "label": "Colour on'scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-621",
+        "code": "Replaster 621",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Can Coating and Overprint Varnishes",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C10/DBE"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "50+2%"
+          },
+          {
+            "label": "Colour on ‘scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-622",
+        "code": "Replaster 622",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Can Coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C10/PMA"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "55+2%"
+          },
+          {
+            "label": "Colour on'scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-623",
+        "code": "Replaster 623",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Can Coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C10"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "6042%"
+          },
+          {
+            "label": "Colour on'scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-624",
+        "code": "Replaster 624",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Can and Coil Coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C10/BG"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "60+2%"
+          },
+          {
+            "label": "Colour on'scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-625",
+        "code": "Replaster 625",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Can and Tube Coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C10"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "6142%"
+          },
+          {
+            "label": "Colour on ‘scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-626",
+        "code": "Replaster 626",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Coil Coating",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C9/BG"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "67+2%"
+          },
+          {
+            "label": "Colour on'scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-627",
+        "code": "Replaster 627",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "Coil coating Primer, General Industrial stoving applications",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "C10/BG"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "65+2%"
+          },
+          {
+            "label": "Colour on'scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replaster-629",
+        "code": "Replaster 629",
+        "brand": "Replaster",
+        "chemistry": "Saturated Polyester Resin",
+        "applications": "General Industrial stoving enamel",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": "Xylene"
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": "65+2%"
+          },
+          {
+            "label": "Colour on ‘scale",
+            "value": "2Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "repleic-350",
+        "code": "Repleic 350",
+        "brand": "Repleic",
+        "chemistry": "Oil Soluble Maleic Resins",
+        "applications": "For Varnishes, Paints and NC Lacquers",
+        "specs": [
+          {
+            "label": "General Ingredients",
+            "value": "Rosin+Maleic+Glycerine"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "20 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "repleic-351",
+        "code": "Repleic 351",
+        "brand": "Repleic",
+        "chemistry": "Oil Soluble Maleic Resins",
+        "applications": "For Varnishes, Paints and NC Lacquers",
+        "specs": [
+          {
+            "label": "General Ingredients",
+            "value": "Rosin+Maleic+Glycerine"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "20 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "repleic-351-50-in-m-t-o",
+        "code": "Repleic 351 (50% in M.T.O)",
+        "brand": "Repleic",
+        "chemistry": "Oil Soluble Maleic Resins",
+        "applications": "For Varnishes, Paints and NC Lacquers",
+        "specs": [
+          {
+            "label": "General Ingredients",
+            "value": "Rosin+Maleic+Glycerine"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "20 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "repleic-352",
+        "code": "Repleic 352",
+        "brand": "Repleic",
+        "chemistry": "Oil Soluble Maleic Resins",
+        "applications": "For NC Lacquers",
+        "specs": [
+          {
+            "label": "General Ingredients",
+            "value": "Rosin+Maleic+Penta"
+          },
+          {
+            "label": "Acid Value (mgs of KOH/gm)",
+            "value": "20 Max"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "repleic-353",
+        "code": "Repleic 353",
+        "brand": "Repleic",
+        "chemistry": "Spirit Soluble Maleic Resins",
+        "applications": "Spirit Soluble Varnishes & NC Lacquers, Ball point ink",
+        "specs": [
+          {
+            "label": "Solvent",
+            "value": ""
+          },
+          {
+            "label": "Non-Volatile %",
+            "value": ""
+          },
+          {
+            "label": "Color",
+            "value": "12 Max"
+          },
+          {
+            "label": "Viscosity",
+            "value": "20-25 Sec"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "repleic-354",
+        "code": "Repleic 354",
+        "brand": "Repleic",
+        "chemistry": "Spirit Soluble Maleic Resins",
+        "applications": "Paper Varnish and Printing Inks",
+        "specs": [
+          {
+            "label": "Color",
+            "value": "12 Max"
+          },
+          {
+            "label": "Viscosity",
+            "value": "25-30 Sec"
+          }
+        ],
+        "tds": ""
+      },
+      {
+        "id": "replonic-5851",
+        "code": "Replonic 5851",
+        "brand": "Replonic",
+        "chemistry": "Ketonic Resin",
+        "applications": "Ball Pen Ink, NC Lacquers. It is used to improve gloss & adhesion in Surface coating",
+        "specs": [
+          {
+            "label": "Appearance",
+            "value": "Yellowish Lumps"
+          },
+          {
+            "label": "Colour",
+            "value": "4Max"
+          },
+          {
+            "label": "Viscosity at 30oC",
+            "value": "20+2%"
+          }
+        ],
+        "tds": ""
+      }
+    ]
+  }
 };

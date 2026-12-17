@@ -1,7 +1,8 @@
+
 .ms {
   position: relative;
   overflow: hidden;
-  padding: 4rem 0 5rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
@@ -22,6 +23,7 @@
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
 
 .ms__text {
@@ -30,23 +32,30 @@
   font-size: 1.125rem;
   line-height: 1.4;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .ms__viewport {
   position: relative;
   z-index: 1;
+  min-width: 0;
   overflow: hidden;
 }
 
 .ms__track {
-  list-style: none;
   display: flex;
-  transform: translateX(calc(var(--i) * -100% / var(--n)));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transform: translateX(
+    calc(var(--i) * -100% / var(--n))
+  );
   transition: transform 0.8s var(--ease);
 }
 
 .ms__item {
   --pad: 1.55rem;
+  box-sizing: border-box;
   flex: 0 0 calc(100% / var(--n));
   min-width: 0;
   padding: 0 var(--pad);
@@ -65,6 +74,7 @@
 }
 
 .ms__card img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -77,8 +87,8 @@
   z-index: 2;
   width: calc(2.2rem + 1px);
   height: calc(2.3rem + 1px);
-  background: #fff;
   border-top-left-radius: var(--r);
+  background: #fff;
   pointer-events: none;
 }
 
@@ -88,7 +98,11 @@
   position: absolute;
   width: var(--r);
   height: var(--r);
-  background: radial-gradient(circle at 0 0, transparent var(--r), #fff calc(var(--r) + 1px));
+  background: radial-gradient(
+    circle at 0 0,
+    transparent var(--r),
+    #fff calc(var(--r) + 1px)
+  );
 }
 
 .ms__notch::before {
@@ -105,8 +119,13 @@
   position: relative;
   height: 1.3rem;
   margin: 1.2rem calc(var(--pad) * -1) 0;
-  background: linear-gradient(90deg, #d8d8d8 1px, transparent 1px) 0 0 / calc(100% / 6) 0.65rem
-    repeat-x;
+  background:
+    linear-gradient(
+      90deg,
+      #d8d8d8 1px,
+      transparent 1px
+    )
+    0 0 / calc(100% / 6) 0.65rem repeat-x;
 }
 
 .ms__axis::before {
@@ -144,6 +163,7 @@
   font-size: 1rem;
   line-height: 1.55;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .ms__controls {
@@ -161,7 +181,11 @@
   pointer-events: none;
   user-select: none;
   will-change: transform;
-  transform: translate3d(0, calc(var(--py, 0) * 3rem), 0);
+  transform: translate3d(
+    0,
+    calc(var(--py, 0) * 3rem),
+    0
+  );
 }
 
 .ms__shape img {
@@ -182,23 +206,9 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .ms__track {
-    transition: none;
-  }
-
-  .ms__shape {
-    transform: none;
-  }
-
-  .ms__shape img {
-    animation: none;
-  }
-}
-
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
   .ms {
-    padding: 3rem 0 4rem;
+    padding: 3rem 0;
   }
 
   .ms__title {
@@ -214,7 +224,11 @@
   }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
+  .ms {
+    padding: 2.5rem 0;
+  }
+
   .ms__title {
     font-size: 2.1rem;
   }
@@ -249,5 +263,19 @@
   .ms__shape {
     width: 4.5rem;
     opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ms__track {
+    transition: none;
+  }
+
+  .ms__shape {
+    transform: none;
+  }
+
+  .ms__shape img {
+    animation: none;
   }
 }

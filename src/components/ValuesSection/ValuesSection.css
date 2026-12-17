@@ -1,46 +1,78 @@
-.vs { padding: 5.5rem 0 7rem; background: #fff; overflow: hidden; }
-.vs__inner { position: relative; }
 
-/* upar-left ka halka molecule shape */
-.vs__shape { position: absolute; top: -2.5rem; left: -1rem; width: 7.5rem; pointer-events: none; user-select: none; }
-.vs__shape img { display: block; width: 100%; height: auto; opacity: 0.9; }
+.vs {
+  padding: 3rem 0;
+  overflow: hidden;
+  background: #fff;
+}
 
-.vs__head { text-align: center; position: relative; }
+.vs__inner {
+  position: relative;
+}
+
+.vs__shape {
+  position: absolute;
+  top: -2.5rem;
+  left: -1rem;
+  width: 7.5rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+.vs__shape img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.9;
+}
+
+.vs__head {
+  position: relative;
+  text-align: center;
+}
+
 .vs__title {
   font-size: 3.5rem;
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
+
 .vs__text {
   max-width: 62rem;
   margin: 0.8rem auto 0;
   font-size: 1.125rem;
   line-height: 1.6;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
-/* 3 cards upar, 2 neeche (center me) */
 .vs__grid {
   --gap: 1.5rem;
   --notch: 3.2rem;
   --fillet: 1.2rem;
-  list-style: none;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: var(--gap);
-  margin-top: 3.2rem;
+  margin: 3.2rem 0 0;
+  padding: 0;
+  list-style: none;
 }
+
 .vs__card {
   position: relative;
+  box-sizing: border-box;
   flex: 0 0 calc((100% - var(--gap) * 2) / 3);
+  min-width: 0;
+  max-width: 100%;
   min-height: 17rem;
   padding: 1.75rem 1.75rem 4rem;
-  background: #ddeffc;
   border-radius: 1.7rem;
+  background: #ddeffc;
 }
+
 .vs__mol {
   position: absolute;
   top: 0.4rem;
@@ -50,7 +82,9 @@
   opacity: 0.55;
   pointer-events: none;
   user-select: none;
+  filter: grayscale(1) brightness(1.1);
 }
+
 .vs__icon {
   position: relative;
   display: grid;
@@ -60,6 +94,14 @@
   border-radius: 50%;
   background: #fff;
 }
+
+.vs__icon img {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
+
 .vs__name {
   position: relative;
   margin-top: 1.3rem;
@@ -67,51 +109,96 @@
   font-weight: 600;
   letter-spacing: -0.02em;
   color: #1a1a1a;
+  overflow-wrap: break-word;
 }
+
 .vs__desc {
   position: relative;
-  margin-top: 0.7rem;
   max-width: 20.5rem;
+  margin-top: 0.7rem;
   font-size: 1.02rem;
   line-height: 1.55;
   color: #333;
+  overflow-wrap: break-word;
 }
 
-/* bottom-right notch (page ke white background se kata hua corner) */
 .vs__notch {
   position: absolute;
   right: -1px;
   bottom: -1px;
   width: var(--notch);
   height: var(--notch);
-  background: #fff;
   border-top-left-radius: 1.4rem;
+  background: #fff;
+  pointer-events: none;
 }
+
 .vs__notch::before,
 .vs__notch::after {
   content: "";
   position: absolute;
   width: var(--fillet);
   height: var(--fillet);
-  background: radial-gradient(circle at 0 0, transparent calc(var(--fillet) - 1px), #fff var(--fillet));
+  background: radial-gradient(
+    circle at 0 0,
+    transparent calc(var(--fillet) - 1px),
+    #fff var(--fillet)
+  );
 }
-.vs__notch::before { left: calc(var(--fillet) * -1); bottom: 0; }
-.vs__notch::after { right: 0; top: calc(var(--fillet) * -1); }
 
-@media (max-width: 64rem) {
-  .vs { padding: 3.5rem 0 5rem; }
-  .vs__title { font-size: 2.75rem; }
-  .vs__card { flex-basis: calc((100% - var(--gap)) / 2); }
+.vs__notch::before {
+  bottom: 0;
+  left: calc(var(--fillet) * -1);
 }
-@media (max-width: 40rem) {
-  .vs__title { font-size: 2.1rem; }
-  .vs__text { font-size: 1rem; }
-  .vs__card { flex-basis: 100%; min-height: 0; }
-  .vs__shape { width: 5rem; }
+
+.vs__notch::after {
+  top: calc(var(--fillet) * -1);
+  right: 0;
 }
-.vs__icon img {
-  display: block;
-  width: 2rem;
-  height: 2rem;
-  object-fit: contain;
+
+@media (max-width: 1024px) {
+  .vs {
+    padding: 3rem 0;
+  }
+
+  .vs__title {
+    font-size: 2.75rem;
+  }
+
+  .vs__card {
+    flex-basis: calc((100% - var(--gap)) / 2);
+  }
+}
+
+@media (max-width: 640px) {
+  .vs {
+    padding: 2.5rem 0;
+  }
+
+  .vs__title {
+    font-size: 2.1rem;
+  }
+
+  .vs__text {
+    font-size: 1rem;
+  }
+
+  .vs__card {
+    flex-basis: 100%;
+    min-height: 0;
+  }
+
+  .vs__name {
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+
+  .vs__desc {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .vs__shape {
+    width: 5rem;
+  }
 }

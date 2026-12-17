@@ -1,7 +1,8 @@
+
 .ce {
   position: relative;
   overflow: hidden;
-  padding: 4rem 0 6rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
@@ -22,6 +23,7 @@
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
 
 .ce__text {
@@ -30,15 +32,18 @@
   font-size: 1.125rem;
   line-height: 1.4;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .ce__grid {
   position: relative;
   z-index: 1;
-  list-style: none;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.875rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .ce__card {
@@ -46,6 +51,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  min-width: 0;
   border-radius: 1.5rem;
   overflow: hidden;
   clip-path: inset(0 round 1.5rem);
@@ -56,11 +62,14 @@
   display: grid;
   place-items: center;
   height: 12.5rem;
+  min-width: 0;
   background: #f3f9fe;
 }
 
 .ce__badge img {
+  display: block;
   width: 8.5rem;
+  max-width: 100%;
   height: 8.5rem;
   object-fit: contain;
 }
@@ -69,15 +78,17 @@
   display: flex;
   flex: 1;
   flex-direction: column;
+  min-width: 0;
   padding: 1.1rem 1.5rem 1.6rem;
 }
 
 .ce__name {
-  font-size: 1.25rem;
+  font-size: 1.4rem;
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.03em;
   color: #222;
+  overflow-wrap: break-word;
 }
 
 .ce__date {
@@ -85,6 +96,7 @@
   font-size: 1rem;
   line-height: 1.4;
   color: #777;
+  overflow-wrap: break-word;
 }
 
 .ce__view {
@@ -92,13 +104,18 @@
   align-items: center;
   align-self: flex-start;
   gap: 0.6rem;
+  max-width: 100%;
+  min-width: 0;
   margin-top: 1.1rem;
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--red);
+  text-align: left;
+  overflow-wrap: break-word;
 }
 
 .ce__view img {
+  flex-shrink: 0;
   width: 1.1rem;
   height: auto;
 }
@@ -110,8 +127,8 @@
   z-index: 2;
   width: calc(3.25rem + 1px);
   height: calc(3rem + 1px);
-  background: #fff;
   border-top-left-radius: var(--r);
+  background: #fff;
   pointer-events: none;
 }
 
@@ -121,7 +138,11 @@
   position: absolute;
   width: var(--r);
   height: var(--r);
-  background: radial-gradient(circle at 0 0, transparent var(--r), #fff calc(var(--r) + 1px));
+  background: radial-gradient(
+    circle at 0 0,
+    transparent var(--r),
+    #fff calc(var(--r) + 1px)
+  );
 }
 
 .ce__notch::before {
@@ -136,14 +157,18 @@
 
 .ce__shape {
   position: absolute;
-  top: -0.5rem;
-  right: 1.5rem;
+  top: -5.5rem;
+  right: -1.5rem;
   z-index: 0;
-  width: 8rem;
+  width: 12rem;
   pointer-events: none;
   user-select: none;
   will-change: transform;
-  transform: translate3d(0, calc(var(--py, 0) * -3rem), 0);
+  transform: translate3d(
+    0,
+    calc(var(--py, 0) * -3rem),
+    0
+  );
 }
 
 .ce__shape img {
@@ -164,19 +189,9 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .ce__shape {
-    transform: none;
-  }
-
-  .ce__shape img {
-    animation: none;
-  }
-}
-
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
   .ce {
-    padding: 3rem 0 4.5rem;
+    padding: 3rem 0;
   }
 
   .ce__title {
@@ -184,7 +199,7 @@
   }
 
   .ce__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     max-width: 34rem;
     margin: 0 auto;
   }
@@ -194,7 +209,11 @@
   }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
+  .ce {
+    padding: 2.5rem 0;
+  }
+
   .ce__title {
     font-size: 2.1rem;
   }
@@ -214,12 +233,14 @@
   }
 
   .ce__name {
-    font-size: 1.4rem;
+    font-size: 1.25rem;
+    line-height: 1.2;
   }
 
   .ce__date,
   .ce__view {
     font-size: 1rem;
+    line-height: 1.4;
   }
 
   .ce__notch {
@@ -230,5 +251,15 @@
   .ce__shape {
     width: 4.5rem;
     opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ce__shape {
+    transform: none;
+  }
+
+  .ce__shape img {
+    animation: none;
   }
 }

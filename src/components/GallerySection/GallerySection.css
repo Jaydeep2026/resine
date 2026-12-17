@@ -1,5 +1,6 @@
+
 .gl {
-  padding: 4rem 0 5rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
@@ -13,6 +14,7 @@
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
 
 .gl__text {
@@ -21,45 +23,59 @@
   font-size: 1.125rem;
   line-height: 1.55;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .gl__tabs {
   display: flex;
   justify-content: center;
+  min-width: 0;
   margin-top: 2.25rem;
 }
 
 .gl__body {
+  min-width: 0;
   margin-top: 2.25rem;
 }
 
 .gl__stage {
+  min-width: 0;
   animation: gl-swap 0.6s var(--ease) both;
 }
 
 .gl__viewport {
   --gap: 1.5rem;
+  min-width: 0;
   margin: 0 -4px -4px;
   padding: 0 4px 4px;
   overflow: hidden;
+  touch-action: pan-y;
 }
 
 .gl__track {
-  list-style: none;
   display: flex;
   gap: var(--gap);
-  transform: translateX(calc(var(--p) * -1 * (100% + var(--gap))));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transform: translateX(
+    calc(var(--p) * -1 * (100% + var(--gap)))
+  );
   transition: transform 0.8s var(--ease);
 }
 
 .gl__item {
-  flex: 0 0 calc((100% - (var(--n) - 1) * var(--gap)) / var(--n));
+  box-sizing: border-box;
+  flex: 0 0 calc(
+    (100% - (var(--n) - 1) * var(--gap)) / var(--n)
+  );
   min-width: 0;
 }
 
 .gl__card {
   --r: 1.5rem;
   position: relative;
+  min-width: 0;
   height: 20.5rem;
   margin: 0;
   border-radius: 2rem;
@@ -79,7 +95,12 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(0deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.38) 35%, rgba(0, 0, 0, 0) 65%);
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.38) 35%,
+    rgba(0, 0, 0, 0) 65%
+  );
   pointer-events: none;
 }
 
@@ -92,6 +113,7 @@
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
+  min-width: 0;
   color: #fff;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
 }
@@ -100,24 +122,26 @@
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.3;
+  overflow-wrap: break-word;
 }
 
 .gl__year {
   font-size: 1rem;
   line-height: 1.3;
   opacity: 0.92;
+  overflow-wrap: break-word;
 }
 
 .gl__notch {
-    position: absolute;
-    right: -1px;
-    bottom: -1px;
-    z-index: 2;
-    width: calc(3.25rem + 1px);
-    height: calc(3.25rem + 1px);
-    background: #fff;
-    border-top-left-radius: var(--r);
-    pointer-events: none;
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  z-index: 2;
+  width: calc(3.25rem + 1px);
+  height: calc(3.25rem + 1px);
+  border-top-left-radius: var(--r);
+  background: #fff;
+  pointer-events: none;
 }
 
 .gl__notch::before,
@@ -126,17 +150,21 @@
   position: absolute;
   width: var(--r);
   height: var(--r);
-  background: radial-gradient(circle at 0 0, transparent var(--r), #fff calc(var(--r) + 1px));
+  background: radial-gradient(
+    circle at 0 0,
+    transparent var(--r),
+    #fff calc(var(--r) + 1px)
+  );
 }
 
 .gl__notch::before {
-  left: calc(var(--r) * -1);
   bottom: 0;
+  left: calc(var(--r) * -1);
 }
 
 .gl__notch::after {
-  right: 0;
   top: calc(var(--r) * -1);
+  right: 0;
 }
 
 .gl__controls {
@@ -148,21 +176,16 @@
     opacity: 0;
     transform: translateY(1rem);
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .gl__stage {
-    animation: none;
-  }
-
-  .gl__track {
-    transition: none;
+  to {
+    opacity: 1;
+    transform: none;
   }
 }
 
-@media (max-width: 64rem) {
+@media (max-width: 1024px) {
   .gl {
-    padding: 3rem 0 4rem;
+    padding: 3rem 0;
   }
 
   .gl__title {
@@ -170,9 +193,9 @@
   }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 640px) {
   .gl {
-    padding: 2.5rem 0 3.5rem;
+    padding: 2.5rem 0;
   }
 
   .gl__title {
@@ -205,8 +228,24 @@
     left: 1.25rem;
   }
 
+  .gl__name,
+  .gl__year {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+
   .gl__notch {
     width: calc(2.75rem + 1px);
     height: calc(2.75rem + 1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gl__stage {
+    animation: none;
+  }
+
+  .gl__track {
+    transition: none;
   }
 }

@@ -1,40 +1,51 @@
+
 .pst {
-  padding: 0.5rem 0 4.5rem;
+  padding: 3rem 0;
   background: #fff;
 }
 
 .pst__head {
   text-align: center;
 }
+
 .pst__title {
-  font-size: 3rem;
+  font-size: 3.5rem;
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.035em;
   color: #1f1f1f;
+  overflow-wrap: break-word;
 }
+
 .pst__text {
   max-width: 54rem;
   margin: 0.7rem auto 0;
-  font-size: 1.05rem;
+  font-size: 1.125rem;
   line-height: 1.55;
   color: #3d3d3d;
+  overflow-wrap: break-word;
 }
 
 .pst__viewport {
   --notch: 3.4rem;
   --fillet: 1.2rem;
+  min-width: 0;
   max-width: 60rem;
   margin: 2.4rem auto 0;
   overflow: hidden;
   touch-action: pan-y;
 }
+
 .pst__track {
-  list-style: none;
   display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   transition: transform 0.7s var(--ease);
 }
+
 .pst__slide {
+  display: flex;
   flex: 0 0 100%;
   min-width: 0;
 }
@@ -42,21 +53,26 @@
 .pst__card {
   position: relative;
   display: flex;
+  flex: 1;
+  box-sizing: border-box;
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
+  min-width: 0;
   min-height: 17rem;
   padding: 1.8rem 2.6rem 1.8rem 2.8rem;
-  background: #ddeffc;
   border-radius: 2.1rem;
+  background: #ddeffc;
 }
 
 .pst__content {
   display: flex;
   align-items: flex-start;
   gap: 1.3rem;
+  min-width: 0;
   max-width: 29rem;
 }
+
 .pst__mark {
   flex: none;
   width: 2.9rem;
@@ -64,20 +80,31 @@
   margin-top: 0.2rem;
   color: var(--red);
 }
+
+.pst__body {
+  flex: 1;
+  min-width: 0;
+}
+
 .pst__quote {
   font-size: 1rem;
   line-height: 1.6;
   color: #2a2a2a;
+  overflow-wrap: break-word;
 }
+
 .pst__name {
   margin-top: 1.7rem;
   font-size: 1.05rem;
   font-weight: 600;
   color: #1a1a1a;
+  overflow-wrap: break-word;
 }
+
 .pst__role {
   font-size: 1rem;
   color: #555;
+  overflow-wrap: break-word;
 }
 
 .pst__photo {
@@ -88,6 +115,7 @@
   border-radius: 50%;
   overflow: hidden;
 }
+
 .pst__photo img {
   display: block;
   width: 100%;
@@ -95,16 +123,17 @@
   object-fit: cover;
 }
 
-/* bottom-right notch */
 .pst__notch {
   position: absolute;
   right: -1px;
   bottom: -1px;
   width: var(--notch);
   height: var(--notch);
-  background: #fff;
   border-top-left-radius: 1.4rem;
+  background: #fff;
+  pointer-events: none;
 }
+
 .pst__notch::before,
 .pst__notch::after {
   content: "";
@@ -117,13 +146,15 @@
     #fff var(--fillet)
   );
 }
+
 .pst__notch::before {
-  left: calc(var(--fillet) * -1);
   bottom: 0;
+  left: calc(var(--fillet) * -1);
 }
+
 .pst__notch::after {
-  right: 0;
   top: calc(var(--fillet) * -1);
+  right: 0;
 }
 
 .pst__controls {
@@ -132,55 +163,85 @@
   margin-top: 1.4rem;
 }
 
-@media (max-width: 64rem) {
-  .pst__title {
-    font-size: 2.4rem;
+@media (max-width: 1024px) {
+  .pst {
+    padding: 3rem 0;
   }
+
+  .pst__title {
+    font-size: 2.75rem;
+  }
+
   .pst__card {
     padding: 1.8rem 2rem;
   }
+
   .pst__photo {
     width: 10.5rem;
     height: 10.5rem;
     margin-right: 0.5rem;
   }
 }
-@media (max-width: 40rem) {
+
+@media (max-width: 640px) {
   .pst {
-    padding-bottom: 3.5rem;
+    padding: 2.5rem 0;
   }
+
   .pst__title {
-    font-size: 1.9rem;
+    font-size: 2.1rem;
   }
+
   .pst__text {
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
+
   .pst__viewport {
     --notch: 3rem;
     --fillet: 1rem;
     margin-top: 2rem;
   }
+
   .pst__card {
     flex-direction: column-reverse;
     align-items: flex-start;
     gap: 1.3rem;
     padding: 1.6rem 1.4rem 3.4rem;
   }
+
   .pst__photo {
     width: 8rem;
     height: 8rem;
     margin: 0;
   }
-  .pst__mark {
-    width: 2.2rem;
-  }
+
   .pst__content {
+    width: 100%;
+    max-width: none;
     gap: 0.9rem;
   }
+
+  .pst__mark {
+    width: 2rem;
+  }
+
+  .pst__quote {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
   .pst__name {
     margin-top: 1.2rem;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .pst__role {
+    font-size: 1rem;
+    line-height: 1.4;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
   .pst__track {
     transition: none;

@@ -27,15 +27,15 @@ export const heroSlides = [
   { id: 1, title: "Resins", sub: "that power industries", text: "With a legacy of precision and scale, we deliver resin technologies that set benchmarks across industries.", img: "/images/banner-1.webp" },
   { id: 2, title: "Superior Resins", sub: "for better gloss", text: "Our resins are trusted for delivering premium gloss and protection, ensuring products look as good as they perform.", img: "/images/banner-2.webp" },
   { id: 3, title: "Durable Resins", sub: "for tough equipment", text: "Engineered for strength and reliability, our resins deliver consistent performance even in the most demanding applications.", img:  "/images/Frame-1707481609.webp" },
-  { id: 4, title: "Industrial Resins", sub: "that stand the test of time", text: "We create industrial resins that go beyond performance, offering unmatched durability and precision to help industries thrive over time.", img:  "/images/banner-4-1.webp" },
+  { id: 4, title: "Industrial Resins", sub: "that stand the test of time", text: "We create industrial resins that go beyond performance, offering unmatched durability and precision to help industries thrive over time.", img:  "/images/Frame-1707481612-1.png" },
   { id: 5, title: "Sustainability", sub: "at the core of our work", text: "Our commitment to sustainability ensures resin technologies that perform reliably while reducing environmental impact.", img: "/images/banner-5.webp" },
 ];
 
 export const spotlight = [
-  { id: 1, tag: "Exhibitions", title: "Paint India Exhibition 19 – 21 Feb’ 26", href: "https://resplast.com/news-updates/paint-india-exhibition/" },
-  { id: 2, tag: "New products", title: "Polyester Resin", href: "https://resplast.com/news-updates/polyester-resin/" },
-  { id: 3, tag: "New products", title: "Cycloaliphatic Amine Hardener", href: "https://resplast.com/news-updates/cycloaliphatic-amine-hardener/" },
-  { id: 4, tag: "New products", title: "Reactive Diluent", href: "https://resplast.com/news-updates/reactive-diluent/" },
+  { id: 1, tag: "Exhibitions", title: "Paint India Exhibition 19 – 21 Feb’ 26", },
+  { id: 2, tag: "New products", title: "Polyester Resin",},
+  { id: 3, tag: "New products", title: "Cycloaliphatic Amine Hardener", },
+  { id: 4, tag: "New products", title: "Reactive Diluent", },
 ];
 
 export const footer = {

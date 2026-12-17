@@ -1,46 +1,69 @@
+
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import useInView from "../../hooks/useInView";
 import "./ImpactSection.css";
 
-/* "₹133.6L" -> prefix "₹", number 133.6, suffix "L". Number na ho ("LCA") to as-it-is */
 function parseStat(value) {
-  const match = String(value).match(/^(\D*?)(\d+(?:\.\d+)?)(.*)$/);
+  const match = String(value).match(
+    /^(\D*?)(\d+(?:\.\d+)?)(.*)$/
+  );
+
   if (!match) return null;
+
   const [, prefix, num, suffix] = match;
   const [whole, decimals = ""] = num.split(".");
+
   return {
     prefix,
     suffix,
     target: parseFloat(num),
     decimals: decimals.length,
-    width: whole.startsWith("0") ? whole.length : 0, // "03+" me leading zero bacha kar rakho
+    width: whole.startsWith("0") ? whole.length : 0,
   };
 }
 
-/* 0 se target tak count-up */
 function CountUp({ value, run }) {
   const parsed = parseStat(value);
   const [n, setN] = useState(0);
 
   useEffect(() => {
-    if (!parsed || !run) return undefined;
+    const stat = parseStat(value);
+
+    if (!stat || !run) return;
+
     const duration = 1800;
     const start = performance.now();
+
     let raf;
+
     const tick = (now) => {
-      const p = Math.min((now - start) / duration, 1);
-      setN(parsed.target * (1 - Math.pow(1 - p, 3))); // ease-out
-      if (p < 1) raf = requestAnimationFrame(tick);
+      const progress = Math.min(
+        (now - start) / duration,
+        1
+      );
+
+      const eased = 1 - Math.pow(1 - progress, 3);
+
+      setN(stat.target * eased);
+
+      if (progress < 1) {
+        raf = requestAnimationFrame(tick);
+      }
     };
+
     raf = requestAnimationFrame(tick);
+
     return () => cancelAnimationFrame(raf);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [run, value]);
 
   if (!parsed) return value;
 
   const shown = n.toFixed(parsed.decimals);
-  const text = parsed.width ? shown.padStart(parsed.width, "0") : shown;
+
+  const text = parsed.width
+    ? shown.padStart(parsed.width, "0")
+    : shown;
+
   return (
     <>
       {parsed.prefix}
@@ -56,11 +79,21 @@ function StatsList({ stats }) {
   return (
     <ul className="im__stats" ref={ref}>
       {stats.map((stat, index) => (
-        <li className="im__stat" key={stat.label} style={{ "--i": index }}>
+        <li
+          className="im__stat"
+          key={stat.label}
+          style={{ "--i": index }}
+        >
           <strong className="im__num">
-            <CountUp value={stat.value} run={inView} />
+            <CountUp
+              value={stat.value}
+              run={inView}
+            />
           </strong>
-          <span className="im__label">{stat.label}</span>
+
+          <span className="im__label">
+            {stat.label}
+          </span>
         </li>
       ))}
     </ul>
@@ -69,37 +102,83 @@ function StatsList({ stats }) {
 
 export default function ImpactSection({ data }) {
   const { title, text, tabs } = data;
-  const [activeId, setActiveId] = useState(tabs[0].id);
-  const [indicator, setIndicator] = useState({ left: 0, width: 0 });
+
   const tabRefs = useRef({});
 
-  const tab = tabs.find((item) => item.id === activeId);
+  const [activeId, setActiveId] = useState(tabs[0].id);
 
-  /* sliding red pill ki position */
+  const [indicator, setIndicator] = useState({
+    left: 0,
+    width: 0,
+  });
+
+  const tab = tabs.find(
+    (item) => item.id === activeId
+  );
+
   useLayoutEffect(() => {
-    const update = () => {
+    let cancelled = false;
+
+    const updateIndicator = () => {
+      if (cancelled) return;
+
       const button = tabRefs.current[activeId];
-      if (button) setIndicator({ left: button.offsetLeft, width: button.offsetWidth });
+
+      if (button) {
+        setIndicator({
+          left: button.offsetLeft,
+          width: button.offsetWidth,
+        });
+      }
     };
-    update();
-    window.addEventListener("resize", update);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
-    return () => window.removeEventListener("resize", update);
+
+    updateIndicator();
+
+    window.addEventListener(
+      "resize",
+      updateIndicator
+    );
+
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(updateIndicator);
+    }
+
+    return () => {
+      cancelled = true;
+
+      window.removeEventListener(
+        "resize",
+        updateIndicator
+      );
+    };
   }, [activeId]);
 
   return (
     <section className="im">
       <div className="container">
-        <header className="im__head" data-reveal="up">
+        <header
+          className="im__head"
+          data-reveal="up"
+        >
           <h2 className="im__title">{title}</h2>
           <p className="im__text">{text}</p>
         </header>
 
-        <div className="im__toggle" role="tablist" data-reveal="up" data-delay="0.1">
+        <div
+          className="im__toggle"
+          role="tablist"
+          data-reveal="up"
+          data-delay="0.1"
+        >
           <span
             className="im__indicator"
-            style={{ width: indicator.width, transform: `translateX(${indicator.left}px)` }}
+            aria-hidden="true"
+            style={{
+              width: indicator.width,
+              transform: `translateX(${indicator.left}px)`,
+            }}
           />
+
           {tabs.map((item) => (
             <button
               key={item.id}
@@ -109,7 +188,11 @@ export default function ImpactSection({ data }) {
               type="button"
               role="tab"
               aria-selected={item.id === activeId}
-              className={`im__tab ${item.id === activeId ? "is-active" : ""}`}
+              className={`im__tab ${
+                item.id === activeId
+                  ? "is-active"
+                  : ""
+              }`}
               onClick={() => setActiveId(item.id)}
             >
               {item.label}
@@ -117,12 +200,28 @@ export default function ImpactSection({ data }) {
           ))}
         </div>
 
-        <div className="im__media" data-reveal="up" data-delay="0.15">
-          <img key={tab.id} className="im__img" src={tab.image} alt={`${tab.label} initiatives`} />
-          <span className="im__notch" aria-hidden="true" />
+        <div
+          className="im__media"
+          data-reveal="up"
+          data-delay="0.15"
+        >
+          <img
+            key={tab.id}
+            className="im__img"
+            src={tab.image}
+            alt={`${tab.label} initiatives`}
+          />
+
+          <span
+            className="im__notch"
+            aria-hidden="true"
+          />
         </div>
 
-        <StatsList key={tab.id} stats={tab.stats} />
+        <StatsList
+          key={tab.id}
+          stats={tab.stats}
+        />
       </div>
     </section>
   );
