@@ -114,7 +114,7 @@ export const productsPage = {
             "value": "270-380"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/R-5101.pdf"
       },
       {
         "id": "r-5104",
@@ -136,7 +136,7 @@ export const productsPage = {
             "value": "2to5ps"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-OC-5104.pdf"
       },
       {
         "id": "r-5196",
@@ -154,7 +154,7 @@ export const productsPage = {
             "value": "4-10 cps"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-OC-5196.pdf"
       },
       {
         "id": "r-5197",
@@ -172,7 +172,7 @@ export const productsPage = {
             "value": "3-20 cps"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5197.pdf"
       },
       {
         "id": "r-5198",
@@ -190,7 +190,7 @@ export const productsPage = {
             "value": "6-8 cps"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5198.pdf"
       },
       {
         "id": "r-5201",
@@ -212,7 +212,7 @@ export const productsPage = {
             "value": "350-400"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/R-5201.pdf"
       },
       {
         "id": "r-5301",
@@ -234,7 +234,7 @@ export const productsPage = {
             "value": "400-800"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/R-5301.pdf"
       },
       {
         "id": "r-5451",
@@ -260,7 +260,7 @@ export const productsPage = {
             "value": "0.65-1.25"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5451.pdf"
       },
       {
         "id": "r-5452",
@@ -286,7 +286,7 @@ export const productsPage = {
             "value": "63.4-148"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5452.pdf"
       },
       {
         "id": "r-5460",
@@ -312,7 +312,7 @@ export const productsPage = {
             "value": "63.4-148"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5460.pdf"
       },
       {
         "id": "r-5467",
@@ -338,7 +338,7 @@ export const productsPage = {
             "value": "4.35-6.27"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5467.pdf"
       },
       {
         "id": "r-5491",
@@ -364,7 +364,7 @@ export const productsPage = {
             "value": "6.2712.9"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5491.pdf"
       },
       {
         "id": "r-5492",
@@ -390,7 +390,7 @@ export const productsPage = {
             "value": "46-146"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5492.pdf"
       },
       {
         "id": "r-5802",
@@ -416,7 +416,7 @@ export const productsPage = {
             "value": "5-107"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5802.pdf"
       },
       {
         "id": "r-5803",
@@ -442,7 +442,7 @@ export const productsPage = {
             "value": "5-107"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5803.pdf"
       },
       {
         "id": "r-5804",
@@ -468,7 +468,7 @@ export const productsPage = {
             "value": "10.7176"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5804.pdf"
       },
       {
         "id": "r-5806",
@@ -494,7 +494,7 @@ export const productsPage = {
             "value": "22.7-63.4"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5806.pdf"
       },
       {
         "id": "r-5810",
@@ -516,7 +516,7 @@ export const productsPage = {
             "value": "6.2712.9"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5810.pdf"
       },
       {
         "id": "r-5813",
@@ -542,7 +542,7 @@ export const productsPage = {
             "value": "176-27"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5813.pdf"
       },
       {
         "id": "r-5818",
@@ -560,7 +560,7 @@ export const productsPage = {
             "value": "602%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5818.pdf"
       },
       {
         "id": "r-5819-lff",
@@ -578,7 +578,7 @@ export const productsPage = {
             "value": "602%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5819.pdf"
       },
       {
         "id": "r-5820",
@@ -596,7 +596,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5820.pdf"
       },
       {
         "id": "replacol-214",
@@ -618,7 +618,7 @@ export const productsPage = {
             "value": "20 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-214.pdf"
       },
       {
         "id": "replacol-227",
@@ -640,7 +640,7 @@ export const productsPage = {
             "value": "20 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-227.pdf"
       },
       {
         "id": "replacol-229",
@@ -662,7 +662,7 @@ export const productsPage = {
             "value": "23 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-229.pdf"
       },
       {
         "id": "replacol-237",
@@ -684,7 +684,7 @@ export const productsPage = {
             "value": "25 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-237.pdf"
       },
       {
         "id": "replacol-262",
@@ -706,7 +706,7 @@ export const productsPage = {
             "value": "8-12"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-262.pdf"
       },
       {
         "id": "replacol-263",
@@ -728,7 +728,7 @@ export const productsPage = {
             "value": "14-18"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-263.pdf"
       },
       {
         "id": "replacol-268",
@@ -758,7 +758,7 @@ export const productsPage = {
             "value": "12-16"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-268.pdf"
       },
       {
         "id": "replacol-277",
@@ -820,7 +820,7 @@ export const productsPage = {
             "value": "74+1"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-152.pdf"
       },
       {
         "id": "replacure-171",
@@ -834,7 +834,7 @@ export const productsPage = {
             "value": "7541.5"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-171.pdf"
       },
       {
         "id": "replakryl-912",
@@ -852,7 +852,7 @@ export const productsPage = {
             "value": "50+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-912.pdf"
       },
       {
         "id": "replakryl-914",
@@ -870,7 +870,7 @@ export const productsPage = {
             "value": "50+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-914.pdf"
       },
       {
         "id": "replakryl-915",
@@ -888,7 +888,7 @@ export const productsPage = {
             "value": "45+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-915.pdf"
       },
       {
         "id": "replakryl-916",
@@ -906,7 +906,7 @@ export const productsPage = {
             "value": "40+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-916.pdf"
       },
       {
         "id": "replakryl-920",
@@ -942,7 +942,7 @@ export const productsPage = {
             "value": "602%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-920-B.pdf"
       },
       {
         "id": "replakryl-920dp",
@@ -978,7 +978,7 @@ export const productsPage = {
             "value": "40+1%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-921.pdf"
       },
       {
         "id": "replakryl-922",
@@ -996,7 +996,7 @@ export const productsPage = {
             "value": "6042%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-922.pdf"
       },
       {
         "id": "replakryl-923",
@@ -1014,7 +1014,7 @@ export const productsPage = {
             "value": "6042%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-923.pdf"
       },
       {
         "id": "replakryl-924",
@@ -1032,7 +1032,7 @@ export const productsPage = {
             "value": "70+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-924.pdf"
       },
       {
         "id": "replakryl-926",
@@ -1050,7 +1050,7 @@ export const productsPage = {
             "value": "602%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-926.pdf"
       },
       {
         "id": "replakryl-927",
@@ -1068,7 +1068,7 @@ export const productsPage = {
             "value": "}0+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-927.pdf"
       },
       {
         "id": "replakryl-928",
@@ -1086,7 +1086,7 @@ export const productsPage = {
             "value": "55+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-928.pdf"
       },
       {
         "id": "replakryl-929",
@@ -1104,7 +1104,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-929.pdf"
       },
       {
         "id": "replakryl-932",
@@ -1122,7 +1122,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-932.pdf"
       },
       {
         "id": "replakryl-933",
@@ -1140,7 +1140,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-933.pdf"
       },
       {
         "id": "replakryl-936",
@@ -1176,7 +1176,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-938.pdf"
       },
       {
         "id": "replakryl-939",
@@ -1194,7 +1194,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-939.pdf"
       },
       {
         "id": "replakryl-940",
@@ -1212,7 +1212,7 @@ export const productsPage = {
             "value": "70+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-940.pdf"
       },
       {
         "id": "replakryl-941",
@@ -1230,7 +1230,7 @@ export const productsPage = {
             "value": "70+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-941.pdf"
       },
       {
         "id": "replakryl-945",
@@ -1248,7 +1248,7 @@ export const productsPage = {
             "value": "70+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-945.pdf"
       },
       {
         "id": "replakryl-946",
@@ -1266,7 +1266,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-946.pdf"
       },
       {
         "id": "replakryl-947",
@@ -1284,7 +1284,7 @@ export const productsPage = {
             "value": "70+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-947.pdf"
       },
       {
         "id": "replakryl-950",
@@ -1302,7 +1302,7 @@ export const productsPage = {
             "value": "70+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-950.pdf"
       },
       {
         "id": "replakryl-951",
@@ -1320,7 +1320,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-951.pdf"
       },
       {
         "id": "replakryl-952",
@@ -1338,7 +1338,7 @@ export const productsPage = {
             "value": "55+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-952.pdf"
       },
       {
         "id": "replakryl-953",
@@ -1356,7 +1356,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-953.pdf"
       },
       {
         "id": "replakryl-954",
@@ -1374,7 +1374,7 @@ export const productsPage = {
             "value": "70+2"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-954.pdf"
       },
       {
         "id": "replakryl-955",
@@ -1392,7 +1392,7 @@ export const productsPage = {
             "value": "70+2"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-955.pdf"
       },
       {
         "id": "replakryl-955-sf",
@@ -1410,7 +1410,7 @@ export const productsPage = {
             "value": "60+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-955-SF.pdf"
       },
       {
         "id": "replakryl-957",
@@ -1428,7 +1428,7 @@ export const productsPage = {
             "value": "4542%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-957.pdf"
       },
       {
         "id": "replakryl-959",
@@ -1446,7 +1446,7 @@ export const productsPage = {
             "value": "70+2"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-959.pdf"
       },
       {
         "id": "replakryl-961",
@@ -1460,7 +1460,7 @@ export const productsPage = {
             "value": "70+2"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-961.pdf"
       },
       {
         "id": "replakryl-963",
@@ -1478,7 +1478,7 @@ export const productsPage = {
             "value": "602%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-963.pdf"
       },
       {
         "id": "replakryl-964",
@@ -1496,7 +1496,7 @@ export const productsPage = {
             "value": "602%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-964.pdf"
       },
       {
         "id": "replakryl-965",
@@ -1514,7 +1514,7 @@ export const productsPage = {
             "value": "50+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-965.pdf"
       },
       {
         "id": "replakryl-991",
@@ -1572,7 +1572,7 @@ export const productsPage = {
             "value": "66"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-513-1.pdf"
       },
       {
         "id": "replakyd-514",
@@ -1594,7 +1594,7 @@ export const productsPage = {
             "value": "60"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-514.pdf"
       },
       {
         "id": "replakyd-514-hv",
@@ -1616,7 +1616,7 @@ export const productsPage = {
             "value": "60"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-514-70HV-1.pdf"
       },
       {
         "id": "replakyd-514m",
@@ -1638,7 +1638,7 @@ export const productsPage = {
             "value": "60"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-514-70M.pdf"
       },
       {
         "id": "replakyd-515",
@@ -1660,7 +1660,7 @@ export const productsPage = {
             "value": "64"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-515-100.pdf"
       },
       {
         "id": "replakyd-515-60",
@@ -1682,7 +1682,7 @@ export const productsPage = {
             "value": "64"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-515-60.pdf"
       },
       {
         "id": "replakyd-516",
@@ -1748,7 +1748,7 @@ export const productsPage = {
             "value": "55"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-517-60.pdf"
       },
       {
         "id": "replakyd-518",
@@ -1792,7 +1792,7 @@ export const productsPage = {
             "value": "52"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-519.pdf"
       },
       {
         "id": "replakyd-519-60",
@@ -1814,7 +1814,7 @@ export const productsPage = {
             "value": "52"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-519-60.pdf"
       },
       {
         "id": "replakyd-520",
@@ -1836,7 +1836,7 @@ export const productsPage = {
             "value": "60"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-520.pdf"
       },
       {
         "id": "replakyd-521",
@@ -1880,7 +1880,7 @@ export const productsPage = {
             "value": "35"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-522-60.pdf"
       },
       {
         "id": "replakyd-523",
@@ -1902,7 +1902,7 @@ export const productsPage = {
             "value": "37"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-523.pdf"
       },
       {
         "id": "replakyd-524",
@@ -1924,7 +1924,7 @@ export const productsPage = {
             "value": "35"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-524.pdf"
       },
       {
         "id": "replakyd-525",
@@ -1946,7 +1946,7 @@ export const productsPage = {
             "value": "40"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-525.pdf"
       },
       {
         "id": "replakyd-526",
@@ -1968,7 +1968,7 @@ export const productsPage = {
             "value": "30"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-526.pdf"
       },
       {
         "id": "replakyd-526hv",
@@ -1990,7 +1990,7 @@ export const productsPage = {
             "value": "29"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-526-70HV.pdf"
       },
       {
         "id": "replakyd-526m",
@@ -2012,7 +2012,7 @@ export const productsPage = {
             "value": "30"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-526-70M.pdf"
       },
       {
         "id": "replakyd-526t",
@@ -2034,7 +2034,7 @@ export const productsPage = {
             "value": "30"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-526-70-T.pdf"
       },
       {
         "id": "replakyd-526tm",
@@ -2056,7 +2056,7 @@ export const productsPage = {
             "value": "30"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-526-70-TM.pdf"
       },
       {
         "id": "replakyd-527",
@@ -2078,7 +2078,7 @@ export const productsPage = {
             "value": "30"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-527.pdf"
       },
       {
         "id": "replakyd-534",
@@ -2100,7 +2100,7 @@ export const productsPage = {
             "value": "35"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-534-55.pdf"
       },
       {
         "id": "replakyd-536",
@@ -2122,7 +2122,7 @@ export const productsPage = {
             "value": "27"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-536-55.pdf"
       },
       {
         "id": "replakyd-537",
@@ -2144,7 +2144,7 @@ export const productsPage = {
             "value": "36"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-537.pdf"
       },
       {
         "id": "replakyd-538",
@@ -2166,7 +2166,7 @@ export const productsPage = {
             "value": "25"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-538.pdf"
       },
       {
         "id": "replakyd-539",
@@ -2188,7 +2188,7 @@ export const productsPage = {
             "value": "27"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-539-70.pdf"
       },
       {
         "id": "replakyd-540",
@@ -2210,7 +2210,7 @@ export const productsPage = {
             "value": "40"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-540.pdf"
       },
       {
         "id": "replakyd-561",
@@ -2232,7 +2232,7 @@ export const productsPage = {
             "value": "70"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-561-70.pdf"
       },
       {
         "id": "replakyd-575-51",
@@ -2254,7 +2254,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-575.pdf"
       },
       {
         "id": "replakyd-575-70",
@@ -2276,7 +2276,7 @@ export const productsPage = {
             "value": "40"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-575-70.pdf"
       },
       {
         "id": "replakyd-581",
@@ -2298,7 +2298,7 @@ export const productsPage = {
             "value": "42"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-581-55.pdf"
       },
       {
         "id": "replakyd-584",
@@ -2320,7 +2320,7 @@ export const productsPage = {
             "value": "42"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-584.pdf"
       },
       {
         "id": "replakyd-589-55",
@@ -2342,7 +2342,7 @@ export const productsPage = {
             "value": "50"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-589-55.pdf"
       },
       {
         "id": "replakyd-589-65",
@@ -2386,7 +2386,7 @@ export const productsPage = {
             "value": "29"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-591-60.pdf"
       },
       {
         "id": "replakyd-593-50",
@@ -2430,7 +2430,7 @@ export const productsPage = {
             "value": "26"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-593-55.pdf"
       },
       {
         "id": "replakyd-593-60",
@@ -2452,7 +2452,7 @@ export const productsPage = {
             "value": "26"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-593-60.pdf"
       },
       {
         "id": "replakyd-595",
@@ -2474,7 +2474,7 @@ export const productsPage = {
             "value": "44"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-595.pdf"
       },
       {
         "id": "replakyd-598",
@@ -2496,7 +2496,7 @@ export const productsPage = {
             "value": "26"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-598.pdf"
       },
       {
         "id": "replakyd-599-75",
@@ -2518,7 +2518,7 @@ export const productsPage = {
             "value": "27"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-599-75.pdf"
       },
       {
         "id": "replamide-301",
@@ -2536,7 +2536,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-301.pdf"
       },
       {
         "id": "replamide-310",
@@ -2554,7 +2554,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-310.pdf"
       },
       {
         "id": "replamide-311",
@@ -2572,7 +2572,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-311.pdf"
       },
       {
         "id": "replamide-312",
@@ -2590,7 +2590,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-312.pdf"
       },
       {
         "id": "replamide-314",
@@ -2608,7 +2608,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-314-1.pdf"
       },
       {
         "id": "replamide-315",
@@ -2635,7 +2635,7 @@ export const productsPage = {
             "value": "-"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-315-100.pdf"
       },
       {
         "id": "replamide-315-70-in-xylene",
@@ -2662,7 +2662,7 @@ export const productsPage = {
         "chemistry": "Reactive Polyamide",
         "applications": "Protective Surface Coatings and Adhesive",
         "specs": [],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-317-70.pdf"
       },
       {
         "id": "replamide-317p-70-in-xylene",
@@ -2698,7 +2698,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-324.pdf"
       },
       {
         "id": "replamide-325",
@@ -2716,7 +2716,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-325.pdf"
       },
       {
         "id": "replamide-326",
@@ -2734,7 +2734,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-326.pdf"
       },
       {
         "id": "replamide-340",
@@ -2752,7 +2752,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-340.pdf"
       },
       {
         "id": "replamide-360",
@@ -2770,7 +2770,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-360.pdf"
       },
       {
         "id": "replamide-360-h",
@@ -2788,7 +2788,7 @@ export const productsPage = {
             "value": ""
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-360-H.pdf"
       },
       {
         "id": "replaster-609",
@@ -2810,7 +2810,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-609.pdf"
       },
       {
         "id": "replaster-621",
@@ -2832,7 +2832,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-621.pdf"
       },
       {
         "id": "replaster-622",
@@ -2854,7 +2854,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-622.pdf"
       },
       {
         "id": "replaster-623",
@@ -2876,7 +2876,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-623.pdf"
       },
       {
         "id": "replaster-624",
@@ -2898,7 +2898,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-624.pdf"
       },
       {
         "id": "replaster-625",
@@ -2920,7 +2920,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-625.pdf"
       },
       {
         "id": "replaster-626",
@@ -2942,7 +2942,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-626.pdf"
       },
       {
         "id": "replaster-627",
@@ -2964,7 +2964,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-627.pdf"
       },
       {
         "id": "replaster-629",
@@ -2986,7 +2986,7 @@ export const productsPage = {
             "value": "2Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-629.pdf"
       },
       {
         "id": "repleic-350",
@@ -3004,7 +3004,7 @@ export const productsPage = {
             "value": "20 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-350.pdf"
       },
       {
         "id": "repleic-351",
@@ -3022,7 +3022,7 @@ export const productsPage = {
             "value": "20 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-351.pdf"
       },
       {
         "id": "repleic-351-50-in-m-t-o",
@@ -3040,7 +3040,7 @@ export const productsPage = {
             "value": "20 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-351-50.pdf"
       },
       {
         "id": "repleic-352",
@@ -3058,7 +3058,7 @@ export const productsPage = {
             "value": "20 Max"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-352.pdf"
       },
       {
         "id": "repleic-353",
@@ -3084,7 +3084,7 @@ export const productsPage = {
             "value": "20-25 Sec"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-353.pdf"
       },
       {
         "id": "repleic-354",
@@ -3102,7 +3102,7 @@ export const productsPage = {
             "value": "25-30 Sec"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-354.pdf"
       },
       {
         "id": "replonic-5851",
@@ -3124,7 +3124,7 @@ export const productsPage = {
             "value": "20+2%"
           }
         ],
-        "tds": ""
+        "tds": "/images/pdf/TDS-R-5851.pdf"
       }
     ]
   }
