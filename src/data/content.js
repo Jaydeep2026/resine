@@ -191,12 +191,12 @@ export const news = {
   title: "Resins & Plastics in focus",
   text: "Stay up to date with company news, announcements, and industry insights.",
   items: [
-    { id: 1, tag: "Exhibitions", title: "European coating show 2025", date: "10 Dec", read: "1 min read", img: "/images/news/1.webp"},
-    { id: 2, tag: "Exhibitions", title: "Paint India Exhibition 19 – 21 Feb’ 26", date: "3 Dec", read: "1 min read", img: "/images/news/2.webp"},
-    { id: 3, tag: "New products", title: "Polyester Resin", date: "20 Nov", read: "1 min read", img: "/images/news/3.png"},
-    { id: 4, tag: "New products", title: "Cycloaliphatic Amine Hardener", date: "20 Nov", read: "1 min read", img: "/images/news/4.webp" },
-    { id: 5, tag: "New products", title: "Reactive Diluent", date: "18 Nov", read: "1 min read", img: "/images/news/5.png"},
     { id: 6, tag: "Exhibitions", title: "Middle East Coating Show Dubai 16-19th April’26", date: "29 Dec", read: "1 min read", img: "/images/news/6.jpg" },
+    { id: 5, tag: "New products", title: "Reactive Diluent", date: "18 Nov", read: "1 min read", img: "/images/news/5.png"},
+    { id: 4, tag: "New products", title: "Cycloaliphatic Amine Hardener", date: "20 Nov", read: "1 min read", img: "/images/news/4.webp" },
+    { id: 3, tag: "New products", title: "Polyester Resin", date: "20 Nov", read: "1 min read", img: "/images/news/3.png"},
+    { id: 2, tag: "Exhibitions", title: "Paint India Exhibition 19 – 21 Feb’ 26", date: "3 Dec", read: "1 min read", img: "/images/news/2.webp"}, 
+    { id: 1, tag: "Exhibitions", title: "European coating show 2025", date: "10 Dec", read: "1 min read", img: "/images/news/1.webp"},
   ],
 };
 
