@@ -333,7 +333,7 @@
 }
 .pcat__value {
   margin-top: 0.15rem;
-  font-size: 1.1rem;
+  font-size: 1rem;
   line-height: 1.35;
   color: #1a1a1a;
 }
@@ -347,7 +347,7 @@
   display: flex;
   justify-content: space-between;
   gap: 1.5rem;
-  font-size: 1.1rem;
+  font-size: 1rem;
   line-height: 1.35;
 }
 .pcat__spec dt {
