@@ -129,11 +129,11 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "4max"
+            "value": "4 max"
           },
           {
             "label": "Viscosity at 25oC",
-            "value": "2to5ps"
+            "value": "2 to 5 ps"
           }
         ],
         "tds": "/images/pdf/TDS-OC-5104.pdf"
@@ -147,7 +147,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Colour",
-            "value": "2Max"
+            "value": "2 Max"
           },
           {
             "label": "Viscosity at 25oC",
@@ -165,7 +165,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC",
@@ -183,7 +183,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Colour",
-            "value": "2Max"
+            "value": "2 Max"
           },
           {
             "label": "Viscosity at 25oC",
@@ -205,7 +205,7 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (cPs)",
@@ -227,7 +227,7 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (cPs)",
@@ -245,7 +245,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "7"
+            "value": "-"
           },
           {
             "label": "Type",
@@ -253,7 +253,7 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "4Max"
+            "value": "4 Max"
           },
           {
             "label": "Viscosity at 25oC",
@@ -271,7 +271,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "7541%"
+            "value": "75±1%"
           },
           {
             "label": "Type",
@@ -279,7 +279,7 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "2Max"
+            "value": "2 Max"
           },
           {
             "label": "Viscosity at 25oC",
@@ -297,7 +297,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "99.5+0.5%"
+            "value": "99.5±0.5%"
           },
           {
             "label": "Type",
@@ -331,7 +331,7 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "2Max"
+            "value": "2 Max"
           },
           {
             "label": "Viscosity at 25oC",
@@ -349,7 +349,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "541%"
+            "value": "54±1%"
           },
           {
             "label": "Type",
@@ -361,7 +361,7 @@ export const productsPage = {
           },
           {
             "label": "Viscosity at 25oC",
-            "value": "6.2712.9"
+            "value": "6.27-12.9"
           }
         ],
         "tds": "/images/pdf/TDS-R-5491.pdf"
@@ -375,7 +375,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "75£2%"
+            "value": "75±2%"
           },
           {
             "label": "Type",
@@ -401,7 +401,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           },
           {
             "label": "Type",
@@ -413,7 +413,7 @@ export const productsPage = {
           },
           {
             "label": "Viscosity at 25oC (Ps)",
-            "value": "5-107"
+            "value": "5-10.7"
           }
         ],
         "tds": "/images/pdf/TDS-R-5802.pdf"
@@ -427,7 +427,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "542%"
+            "value": "65±2%"
           },
           {
             "label": "Type",
@@ -435,11 +435,11 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (Ps)",
-            "value": "5-107"
+            "value": "5-10.7"
           }
         ],
         "tds": "/images/pdf/TDS-R-5803.pdf"
@@ -453,7 +453,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "65+2%"
+            "value": "65±2%"
           },
           {
             "label": "Type",
@@ -461,11 +461,11 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (Ps)",
-            "value": "10.7176"
+            "value": "10.7-17.6"
           }
         ],
         "tds": "/images/pdf/TDS-R-5804.pdf"
@@ -479,7 +479,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "80+2%"
+            "value": "80±2%"
           },
           {
             "label": "Type",
@@ -487,7 +487,7 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (Ps)",
@@ -505,15 +505,15 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "65+2%"
+            "value": "65±2%"
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (Ps)",
-            "value": "6.2712.9"
+            "value": "6.27-12.9"
           }
         ],
         "tds": "/images/pdf/TDS-R-5810.pdf"
@@ -527,7 +527,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "52%"
+            "value": "65±2%"
           },
           {
             "label": "Type",
@@ -535,11 +535,11 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "1Max"
+            "value": "1 Max"
           },
           {
             "label": "Viscosity at 25oC (Ps)",
-            "value": "176-27"
+            "value": "17.6-27"
           }
         ],
         "tds": "/images/pdf/TDS-R-5813.pdf"
@@ -553,11 +553,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-5818.pdf"
@@ -571,11 +571,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-5819.pdf"
@@ -589,11 +589,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-5820.pdf"
@@ -651,7 +651,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Ball & Ring (oC)",
-            "value": "1353"
+            "value": "135±3"
           },
           {
             "label": "Melting Point Capillary (oC)",
@@ -673,7 +673,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Ball & Ring (oC)",
-            "value": "160+5"
+            "value": "160±5"
           },
           {
             "label": "Melting Point Capillary (oC)",
@@ -773,7 +773,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "722%"
+            "value": "72±2%"
           },
           {
             "label": "Appearance",
@@ -781,7 +781,7 @@ export const productsPage = {
           },
           {
             "label": "Viscosity at 30oC on (Gardner) (in Stokes)",
-            "value": "5-107"
+            "value": "5-10.7"
           }
         ],
         "tds": ""
@@ -795,7 +795,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           },
           {
             "label": "Appearance",
@@ -817,7 +817,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "74+1"
+            "value": "74±1"
           }
         ],
         "tds": "/images/pdf/TDS-R-152.pdf"
@@ -831,7 +831,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "7541.5"
+            "value": "75±1.5"
           }
         ],
         "tds": "/images/pdf/TDS-R-171.pdf"
@@ -849,7 +849,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "50+2%"
+            "value": "50±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-912.pdf"
@@ -867,7 +867,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "50+2%"
+            "value": "50±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-914.pdf"
@@ -885,7 +885,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "45+2%"
+            "value": "45±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-915.pdf"
@@ -903,7 +903,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "40+2%"
+            "value": "40±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-916.pdf"
@@ -921,7 +921,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "}0+2%"
+            "value": "60±2%"
           }
         ],
         "tds": ""
@@ -939,7 +939,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-920-B.pdf"
@@ -957,7 +957,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": ""
@@ -975,7 +975,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "40+1%"
+            "value": "40±1%"
           }
         ],
         "tds": "/images/pdf/TDS-R-921.pdf"
@@ -993,7 +993,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "6042%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-922.pdf"
@@ -1011,7 +1011,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "6042%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-923.pdf"
@@ -1029,7 +1029,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2%"
+            "value": "70±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-924.pdf"
@@ -1047,7 +1047,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-926.pdf"
@@ -1065,7 +1065,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "}0+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-927.pdf"
@@ -1083,7 +1083,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "55+2%"
+            "value": "55±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-928.pdf"
@@ -1101,7 +1101,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-929.pdf"
@@ -1119,7 +1119,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-932.pdf"
@@ -1137,7 +1137,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-933.pdf"
@@ -1155,7 +1155,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+1.5%"
+            "value": "60±1.5%"
           }
         ],
         "tds": ""
@@ -1173,7 +1173,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-938.pdf"
@@ -1191,7 +1191,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-939.pdf"
@@ -1209,7 +1209,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2%"
+            "value": "70±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-940.pdf"
@@ -1227,7 +1227,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2%"
+            "value": "70±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-941.pdf"
@@ -1245,7 +1245,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2%"
+            "value": "70±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-945.pdf"
@@ -1263,7 +1263,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-946.pdf"
@@ -1281,7 +1281,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2%"
+            "value": "70±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-947.pdf"
@@ -1299,7 +1299,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2%"
+            "value": "70±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-950.pdf"
@@ -1317,7 +1317,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-951.pdf"
@@ -1335,7 +1335,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "55+2%"
+            "value": "55±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-952.pdf"
@@ -1353,7 +1353,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-953.pdf"
@@ -1371,7 +1371,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           }
         ],
         "tds": "/images/pdf/TDS-R-954.pdf"
@@ -1389,7 +1389,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           }
         ],
         "tds": "/images/pdf/TDS-R-955.pdf"
@@ -1407,7 +1407,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-955-SF.pdf"
@@ -1425,7 +1425,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "4542%"
+            "value": "45±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-957.pdf"
@@ -1443,7 +1443,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           }
         ],
         "tds": "/images/pdf/TDS-R-959.pdf"
@@ -1457,7 +1457,7 @@ export const productsPage = {
         "specs": [
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           }
         ],
         "tds": "/images/pdf/TDS-R-961.pdf"
@@ -1475,7 +1475,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-963.pdf"
@@ -1493,7 +1493,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "602%"
+            "value": "60±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-964.pdf"
@@ -1511,7 +1511,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "50+2%"
+            "value": "50±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-965.pdf"
@@ -1529,7 +1529,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "}0+2%"
+            "value": "80±2%"
           }
         ],
         "tds": ""
@@ -1547,7 +1547,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "}0+2%"
+            "value": "80±2%"
           }
         ],
         "tds": ""
@@ -1561,11 +1561,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "99+1"
+            "value": "99±1"
           },
           {
             "label": "Oil Length %",
@@ -1587,7 +1587,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1609,7 +1609,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1631,7 +1631,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1649,11 +1649,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "+1"
+            "value": "99±1"
           },
           {
             "label": "Oil Length %",
@@ -1675,7 +1675,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+1"
+            "value": "60±1"
           },
           {
             "label": "Oil Length %",
@@ -1693,11 +1693,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "9941"
+            "value": "99±1"
           },
           {
             "label": "Oil Length %",
@@ -1719,7 +1719,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+1"
+            "value": "70±1"
           },
           {
             "label": "Oil Length %",
@@ -1741,7 +1741,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2"
+            "value": "60±2"
           },
           {
             "label": "Oil Length %",
@@ -1763,7 +1763,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "5141"
+            "value": "51±1"
           },
           {
             "label": "Oil Length %",
@@ -1781,11 +1781,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": "99+1"
+            "value": "99±1"
           },
           {
             "label": "Oil Length %",
@@ -1807,7 +1807,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+1"
+            "value": "60±1"
           },
           {
             "label": "Oil Length %",
@@ -1829,7 +1829,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "7042"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1851,7 +1851,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1873,7 +1873,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "+1"
+            "value": "60±1"
           },
           {
             "label": "Oil Length %",
@@ -1895,7 +1895,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "69+1"
+            "value": "69±1"
           },
           {
             "label": "Oil Length %",
@@ -1917,7 +1917,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1939,7 +1939,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1961,7 +1961,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -1983,7 +1983,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2005,7 +2005,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2027,7 +2027,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2049,7 +2049,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2071,7 +2071,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2093,7 +2093,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "55+2"
+            "value": "55±2"
           },
           {
             "label": "Oil Length %",
@@ -2115,7 +2115,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "55+1, 7041"
+            "value": "55±1, 70±1"
           },
           {
             "label": "Oil Length %",
@@ -2137,7 +2137,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "6041.5"
+            "value": "60±1.5"
           },
           {
             "label": "Oil Length %",
@@ -2159,7 +2159,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "S+2"
+            "value": "55±2"
           },
           {
             "label": "Oil Length %",
@@ -2181,7 +2181,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2203,7 +2203,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "5141"
+            "value": "51±1"
           },
           {
             "label": "Oil Length %",
@@ -2225,7 +2225,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "80+2"
+            "value": "80±2"
           },
           {
             "label": "Oil Length %",
@@ -2247,11 +2247,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "5141"
+            "value": "51±1"
           },
           {
             "label": "Oil Length %",
-            "value": ""
+            "value": "46"
           }
         ],
         "tds": "/images/pdf/TDS-R-575.pdf"
@@ -2269,7 +2269,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "0+2"
+            "value": "70±2"
           },
           {
             "label": "Oil Length %",
@@ -2291,7 +2291,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "5541, 70+1"
+            "value": "55±1, 70+1"
           },
           {
             "label": "Oil Length %",
@@ -2313,7 +2313,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "70+1"
+            "value": "70±1"
           },
           {
             "label": "Oil Length %",
@@ -2335,7 +2335,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "S541"
+            "value": "55±1"
           },
           {
             "label": "Oil Length %",
@@ -2357,7 +2357,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "6542"
+            "value": "65±2"
           },
           {
             "label": "Oil Length %",
@@ -2379,7 +2379,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2"
+            "value": "60±2"
           },
           {
             "label": "Oil Length %",
@@ -2401,7 +2401,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "50+1"
+            "value": "50±1"
           },
           {
             "label": "Oil Length %",
@@ -2423,7 +2423,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "55+1"
+            "value": "55±1"
           },
           {
             "label": "Oil Length %",
@@ -2445,7 +2445,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+1"
+            "value": "60±1"
           },
           {
             "label": "Oil Length %",
@@ -2511,7 +2511,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "7542"
+            "value": "75±2"
           },
           {
             "label": "Oil Length %",
@@ -2529,11 +2529,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-301.pdf"
@@ -2547,11 +2547,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-310.pdf"
@@ -2565,11 +2565,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-311.pdf"
@@ -2583,11 +2583,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-312.pdf"
@@ -2601,11 +2601,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-314-1.pdf"
@@ -2673,11 +2673,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": ""
@@ -2691,11 +2691,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-324.pdf"
@@ -2709,11 +2709,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-325.pdf"
@@ -2727,11 +2727,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-326.pdf"
@@ -2745,11 +2745,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-340.pdf"
@@ -2763,11 +2763,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-360.pdf"
@@ -2781,11 +2781,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           }
         ],
         "tds": "/images/pdf/TDS-R-360-H.pdf"
@@ -2803,11 +2803,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "75+2%"
+            "value": "75±2%"
           },
           {
             "label": "Colour on'scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-609.pdf"
@@ -2825,11 +2825,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "50+2%"
+            "value": "50±2%"
           },
           {
             "label": "Colour on ‘scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-621.pdf"
@@ -2847,11 +2847,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "55+2%"
+            "value": "55±2%"
           },
           {
             "label": "Colour on'scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-622.pdf"
@@ -2869,7 +2869,7 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "6042%"
+            "value": "60±2%"
           },
           {
             "label": "Colour on'scale",
@@ -2891,11 +2891,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "60+2%"
+            "value": "60±2%"
           },
           {
             "label": "Colour on'scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-624.pdf"
@@ -2913,11 +2913,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "6142%"
+            "value": "61±2%"
           },
           {
             "label": "Colour on ‘scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-625.pdf"
@@ -2935,11 +2935,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "67+2%"
+            "value": "67±2%"
           },
           {
             "label": "Colour on'scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-626.pdf"
@@ -2957,11 +2957,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "65+2%"
+            "value": "65±2%"
           },
           {
             "label": "Colour on'scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-627.pdf"
@@ -2979,11 +2979,11 @@ export const productsPage = {
           },
           {
             "label": "Non-Volatile %",
-            "value": "65+2%"
+            "value": "65±2%"
           },
           {
             "label": "Colour on ‘scale",
-            "value": "2Max"
+            "value": "2 Max"
           }
         ],
         "tds": "/images/pdf/TDS-R-629.pdf"
@@ -3069,11 +3069,11 @@ export const productsPage = {
         "specs": [
           {
             "label": "Solvent",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Non-Volatile %",
-            "value": ""
+            "value": "-"
           },
           {
             "label": "Color",
@@ -3117,11 +3117,11 @@ export const productsPage = {
           },
           {
             "label": "Colour",
-            "value": "4Max"
+            "value": "4 Max"
           },
           {
             "label": "Viscosity at 30oC",
-            "value": "20+2%"
+            "value": "20±2%"
           }
         ],
         "tds": "/images/pdf/TDS-R-5851.pdf"
