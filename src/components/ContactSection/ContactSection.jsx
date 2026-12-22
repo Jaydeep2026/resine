@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 import { useEffect, useRef, useState } from "react";
 import Swal from "sweetalert2";
 import { contact } from "../../data/content";
@@ -506,7 +507,7 @@ const onSubmit = async (event) => {
           </div>
 
           <span className="ct__shape">
-            <img
+            <LazyImage
               loading="lazy"
               decoding="async"
               src="/images/shape/shape.png"

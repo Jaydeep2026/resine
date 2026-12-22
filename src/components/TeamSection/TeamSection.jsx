@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useLayoutEffect, useRef, useState } from "react";
 import "./TeamSection.css";
@@ -111,10 +112,9 @@ export default function TeamSection({ data }) {
               style={{ "--i": index }}
             >
               <div className="tm__photo">
-                <img
+                <LazyImage
                   src={person.image}
                   alt={person.name}
-                  loading="lazy"
                   onError={(event) => {
                     event.currentTarget.style.display =
                       "none";

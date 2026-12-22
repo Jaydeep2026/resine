@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState } from "react";
 import CarouselControls from "../CarouselControls/CarouselControls";
@@ -67,10 +68,9 @@ export default function CareersGallery({ data }) {
                 key={item.id}
               >
                 <figure className="cgl__card">
-                  <img
+                  <LazyImage
                     src={item.image}
                     alt={item.caption}
-                    loading="lazy"
                   />
 
                   <figcaption className="cgl__caption">

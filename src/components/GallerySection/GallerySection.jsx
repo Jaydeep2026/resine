@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState } from "react";
 import CarouselControls from "../CarouselControls/CarouselControls";
@@ -91,11 +92,10 @@ export default function GallerySection({ data }) {
                     key={item.image}
                   >
                     <figure className="gl__card">
-                      <img
+                      <LazyImage
                         className="gl__img"
                         src={item.image}
                         alt={item.title}
-                        loading="lazy"
                       />
 
                       <figcaption className="gl__caption">

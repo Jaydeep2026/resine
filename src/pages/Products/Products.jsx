@@ -1,3 +1,4 @@
+import LazyImage from "../../components/LazyImage/LazyImage";
 import PageHero from "../../components/PageHero/PageHero";
 import ProductCatalog from "../../components/ProductCatalog/ProductCatalog";
 import { productsPage } from "../../data/productsPage";
@@ -17,7 +18,7 @@ export default function Products() {
         variant="wide"
       >
         {/* <a className="prod__brochure" href={brochure.href} download>
-          <img src="/images/icons/download.svg" alt="" />
+          <LazyImage loading="eager" src="/images/icons/download.svg" alt="" />
           {brochure.label}
         </a> */}
       </PageHero>

@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { leaders } from "../../data/content";
@@ -76,7 +77,7 @@ export default function LeadersSection({ data = leaders }) {
     >
       <div className="container ld__grid">
         <span className="ld__shape" aria-hidden="true">
-          <img
+          <LazyImage
             loading="lazy"
             decoding="async"
             src="/images/shape/shape-3.webp"
@@ -98,7 +99,7 @@ export default function LeadersSection({ data = leaders }) {
                 "--delay": `${0.2 + index * 0.12}s`,
               }}
             >
-              <img
+              <LazyImage
                 loading="lazy"
                 decoding="async"
                 className="ld__icon"

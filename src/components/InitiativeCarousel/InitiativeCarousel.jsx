@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState } from "react";
 import useSwipe from "../../hooks/useSwipe";
@@ -24,7 +25,7 @@ function SlideLink({ link }) {
           aria-hidden="true"
         />
       ) : (
-        <img
+        <LazyImage
           loading="lazy"
           decoding="async"
           src={link.icon}
@@ -120,9 +121,8 @@ export default function InitiativeCarousel({ slides }) {
                 </div>
 
                 <div className="ic__right">
-                  <img
-                    loading="lazy"
-                    decoding="async"
+                  <LazyImage
+
                     className="ic__badge"
                     src={slide.badge.src}
                     alt={slide.badge.alt}

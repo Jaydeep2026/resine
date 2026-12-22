@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { industries } from "../../data/content";
@@ -75,7 +76,7 @@ export default function IndustrySection() {
       ref={ref}
     >
       <span className="in__shape">
-        <img
+        <LazyImage
           loading="lazy"
           decoding="async"
           src="/images/shape/shape-5.webp"
@@ -103,11 +104,10 @@ export default function IndustrySection() {
                 className="in__card"
                 href={item.href}
               >
-                <img
+                <LazyImage
                   className="in__img"
                   src={item.img}
                   alt=""
-                  loading="lazy"
                 />
 
                 <h3 className="in__name">

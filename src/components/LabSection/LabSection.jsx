@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState } from "react";
 import "./LabSection.css";
@@ -13,14 +14,14 @@ export default function LabSection({ data }) {
         className="lab__shape lab__shape--l"
         aria-hidden="true"
       >
-        <img loading="lazy" decoding="async" src="/images/shape/shape-11.png" alt="" />
+        <LazyImage loading="lazy" decoding="async" src="/images/shape/shape-11.png" alt="" />
       </span>
 
       <span
         className="lab__shape lab__shape--r"
         aria-hidden="true"
       >
-        <img loading="lazy" decoding="async" src="/images/shape/shape.png" alt="" />
+        <LazyImage loading="lazy" decoding="async" src="/images/shape/shape.png" alt="" />
       </span>
 
       <div className="container">
@@ -41,7 +42,7 @@ export default function LabSection({ data }) {
         >
           <div className="lab__media">
             {items.map((item, index) => (
-              <img
+              <LazyImage
                 loading="lazy"
                 decoding="async"
                 key={item.id}

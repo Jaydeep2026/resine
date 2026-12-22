@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { news } from "../../data/content";
@@ -160,7 +161,7 @@ export default function NewsSection() {
       ref={ref}
     >
       <span className="nw__shape">
-        <img
+        <LazyImage
           loading="lazy"
           decoding="async"
           src="/images/shape/shape-4.png"
@@ -196,11 +197,10 @@ export default function NewsSection() {
                   href={item.href}
                 >
                   <div className="nw__media">
-                    <img
+                    <LazyImage
                       className="nw__img"
                       src={item.img}
                       alt=""
-                      loading="lazy"
                     />
                   </div>
 

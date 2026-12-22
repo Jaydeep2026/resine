@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import useInView from "../../hooks/useInView";
@@ -205,7 +206,7 @@ export default function ImpactSection({ data }) {
           data-reveal="up"
           data-delay="0.15"
         >
-          <img
+          <LazyImage
             loading="lazy"
             decoding="async"
             key={tab.id}

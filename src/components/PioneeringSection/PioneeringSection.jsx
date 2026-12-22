@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { pioneering } from "../../data/content";
@@ -123,7 +124,7 @@ export default function PioneeringSection() {
       ref={ref}
     >
       <span className="pt__shape" aria-hidden="true">
-        <img
+        <LazyImage
           loading="lazy"
           decoding="async"
           src="/images/shape/shape-4.webp"
@@ -151,7 +152,7 @@ export default function PioneeringSection() {
                 }`}
                 aria-hidden={index !== active}
               >
-                <img
+                <LazyImage
                   loading="lazy"
                   decoding="async"
                   className="pt__img"

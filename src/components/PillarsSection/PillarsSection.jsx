@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useRef } from "react";
 import useParallax from "../../hooks/useParallax";
@@ -16,7 +17,7 @@ export default function PillarsSection({ data }) {
         className="pl__shape"
         aria-hidden="true"
       >
-        <img
+        <LazyImage
           loading="lazy"
           decoding="async"
           src="/images/shape/shape-1.png"
@@ -43,7 +44,7 @@ export default function PillarsSection({ data }) {
               key={item.title}
               data-reveal="up"
             >
-              <img
+              <LazyImage
                 loading="lazy"
                 decoding="async"
                 className="pl__decor"
@@ -53,7 +54,7 @@ export default function PillarsSection({ data }) {
               />
 
               <span className="pl__icon">
-                <img loading="lazy" decoding="async" src={item.icon} alt="" />
+                <LazyImage loading="lazy" decoding="async" src={item.icon} alt="" />
               </span>
 
               <h3 className="pl__name">

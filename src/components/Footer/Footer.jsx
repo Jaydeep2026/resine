@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { Link } from "react-router-dom";
 import { logo, footer } from "../../data/content";
@@ -8,7 +9,7 @@ export default function Footer() {
     <footer className="ft">
       <div className="container ft__top">
         <Link to="/" className="ft__logo">
-          <img
+          <LazyImage
             loading="lazy"
             decoding="async"
             src={logo}
@@ -109,7 +110,7 @@ export default function Footer() {
           </span>
 
           {/* <span className="ft__credit">
-            <img
+            <LazyImage
               loading="lazy"
               decoding="async"
               className="ft__credit-icon"

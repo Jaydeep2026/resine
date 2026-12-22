@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import "./LeaderQuote.css";
 
@@ -12,9 +13,8 @@ export default function LeaderQuote({ data }) {
             className="lq__photo"
             data-reveal="left"
           >
-            <img
-              loading="lazy"
-              decoding="async"
+            <LazyImage
+
               src={image}
               alt={name}
               onError={(event) => {

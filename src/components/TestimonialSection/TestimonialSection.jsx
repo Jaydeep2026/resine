@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { testimonials } from "../../data/content";
@@ -59,10 +60,9 @@ export default function TestimonialSection() {
               }}
             >
               <div className="tr__logo">
-                <img
+                <LazyImage
                   src={item.logo}
                   alt={item.name}
-                  loading="lazy"
                 />
               </div>
 

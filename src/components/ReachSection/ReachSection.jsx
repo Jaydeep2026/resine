@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useLayoutEffect, useRef, useState } from "react";
 import useInView from "../../hooks/useInView";
@@ -165,9 +166,8 @@ export default function ReachSection({ data }) {
             <div
               className={`rc__map rc__map--${tab.id}`}
             >
-              <img
-                loading="lazy"
-                decoding="async"
+              <LazyImage
+
                 src={tab.map}
                 alt={`${tab.label} distribution map`}
               />

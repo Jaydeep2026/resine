@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useRef, useState } from "react";
 import CarouselControls from "../CarouselControls/CarouselControls";
@@ -39,7 +40,7 @@ export default function StoriesSection({ data }) {
         className="sty__shape"
         aria-hidden="true"
       >
-        <img
+        <LazyImage
           loading="lazy"
           decoding="async"
           src="/images/shape/shape-4.png"
@@ -77,11 +78,10 @@ export default function StoriesSection({ data }) {
                   href={item.href}
                 >
                   <div className="sty__media">
-                    <img
+                    <LazyImage
                       className="sty__img"
                       src={item.img}
                       alt=""
-                      loading="lazy"
                     />
                   </div>
 

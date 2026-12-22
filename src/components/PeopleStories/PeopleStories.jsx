@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState } from "react";
 import CarouselControls from "../CarouselControls/CarouselControls";
@@ -82,10 +83,9 @@ export default function PeopleStories({ data }) {
                   </div>
 
                   <div className="pst__photo">
-                    <img
+                    <LazyImage
                       src={item.photo}
                       alt={item.name}
-                      loading="lazy"
                     />
                   </div>
 

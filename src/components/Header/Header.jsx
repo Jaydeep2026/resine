@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
@@ -110,7 +111,7 @@ export default function Header() {
         </button>
 
         <Link to="/" className="hd__logo">
-          <img
+          <LazyImage loading="eager"
             src={logo}
             alt="Resins & Plastics Ltd."
           />

@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState } from "react";
 import CarouselControls from "../CarouselControls/CarouselControls";
@@ -57,10 +58,9 @@ export default function RecentProducts({ data }) {
               >
                 <article className="rpd__card">
                   <div className="rpd__media">
-                    <img
+                    <LazyImage
                       src={item.image}
                       alt={item.title}
-                      loading="lazy"
                     />
                   </div>
 

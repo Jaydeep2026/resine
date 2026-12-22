@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { about } from "../../data/content";
@@ -118,14 +119,14 @@ export default function AboutSection() {
         className="ab__shape ab__shape--right"
         aria-hidden="true"
       >
-        <img loading="lazy" decoding="async" src="/images/shape/shape-1.png" alt="" />
+        <LazyImage loading="lazy" decoding="async" src="/images/shape/shape-1.png" alt="" />
       </span>
 
       <span
         className="ab__shape ab__shape--left"
         aria-hidden="true"
       >
-        <img loading="lazy" decoding="async" src="/images/shape/shape.png" alt="" />
+        <LazyImage loading="lazy" decoding="async" src="/images/shape/shape.png" alt="" />
       </span>
 
       <div

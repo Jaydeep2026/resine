@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useRef, useState } from "react";
 import Lightbox from "../Lightbox/Lightbox";
@@ -22,7 +23,7 @@ export default function CertificationsSection({ data }) {
     <section className="ce" ref={sectionRef}>
       <div className="container ce__inner">
         <span className="ce__shape">
-          <img
+          <LazyImage
             loading="lazy"
             decoding="async"
             src="/images/shape/shape.png"
@@ -50,10 +51,9 @@ export default function CertificationsSection({ data }) {
               data-reveal="up"
             >
               <div className="ce__badge">
-                <img
+                <LazyImage
                   src={item.badge}
                   alt={item.title}
-                  loading="lazy"
                 />
               </div>
 
@@ -71,7 +71,7 @@ export default function CertificationsSection({ data }) {
                   className="ce__view"
                   onClick={() => setActive(index)}
                 >
-                  <img
+                  <LazyImage
                     loading="lazy"
                     decoding="async"
                     src="/images/Eye.svg"

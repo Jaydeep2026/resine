@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import "./ValuesSection.css";
 
@@ -11,7 +12,7 @@ export default function ValuesSection({ data }) {
           className="vs__shape"
           aria-hidden="true"
         >
-          <img
+          <LazyImage
             loading="lazy"
             decoding="async"
             src="/images/shape/shape-1.png"
@@ -35,7 +36,7 @@ export default function ValuesSection({ data }) {
               data-reveal="up"
               data-delay={(index % 3) * 0.1}
             >
-              <img
+              <LazyImage
                 loading="lazy"
                 decoding="async"
                 className="vs__mol"
@@ -45,7 +46,7 @@ export default function ValuesSection({ data }) {
               />
 
               <span className="vs__icon">
-                <img
+                <LazyImage
                   loading="lazy"
                   decoding="async"
                   src={item.icon}

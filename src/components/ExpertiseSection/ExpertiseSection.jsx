@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import { expertise } from "../../data/content";
@@ -80,7 +81,7 @@ export default function ExpertiseSection() {
                   handleKeyDown(event, index)
                 }
               >
-                <img
+                <LazyImage
                   loading="lazy"
                   decoding="async"
                   className="ex__dna"
@@ -102,7 +103,7 @@ export default function ExpertiseSection() {
                         }
                       />
 
-                      <img
+                      <LazyImage
                         loading="lazy"
                         decoding="async"
                         className="ex__bg"

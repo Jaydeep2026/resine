@@ -1,0 +1,14 @@
+.lazy-image--loaded {
+  animation: rpl-lazy-image-fade 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes rpl-lazy-image-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lazy-image--loaded {
+    animation: none;
+  }
+}

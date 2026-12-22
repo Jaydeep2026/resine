@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 import { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import ArrowIcon from "../Icons/ArrowIcon";
@@ -88,7 +89,7 @@ export default function Lightbox({ items, index, onClose, onChange }) {
             {isPdf(shown.src) ? (
               <iframe className="lb__frame" src={shown.src} title={shown.title} />
             ) : (
-              <img className="lb__img" src={shown.src} alt={shown.title} />
+              <LazyImage loading="eager" className="lb__img" src={shown.src} alt={shown.title} />
             )}
           </div>
         )}

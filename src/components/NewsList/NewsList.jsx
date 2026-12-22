@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useEffect, useRef, useState } from "react";
 import "./NewsList.css";
@@ -182,10 +183,9 @@ export default function NewsList({ data }) {
                 rel="noreferrer"
               >
                 <span className="nws__media">
-                  <img
+                  <LazyImage
                     src={item.image}
                     alt=""
-                    loading="lazy"
                   />
                 </span>
 

@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 import { Link } from "react-router-dom";
 import "./PageHero.css";
 
@@ -45,7 +46,7 @@ export default function PageHero({
 
         {image && (
           <div className="ph__media" data-reveal="up" data-delay="0.15">
-            <img
+            <LazyImage
               src={image}
               alt=""
               loading="eager"

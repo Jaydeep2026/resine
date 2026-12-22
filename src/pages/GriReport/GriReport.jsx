@@ -1,3 +1,4 @@
+import LazyImage from "../../components/LazyImage/LazyImage";
 import Breadcrumbs from "../../components/Breadcrumbs/Breadcrumbs";
 import PdfViewer from "../../components/PdfViewer/PdfViewer";
 import { griReportPage } from "../../data/griReportPage";
@@ -14,7 +15,7 @@ export default function GriReport() {
 
         <div className="gri__action" data-reveal="up" data-delay="0.1">
           <a className="gri__download" href={pdf} download>
-            <img src="/images/icons/download.svg" alt="" />
+            <LazyImage loading="eager" src="/images/icons/download.svg" alt="" />
             {button}
           </a>
         </div>

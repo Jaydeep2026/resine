@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useState, useEffect } from "react";
 import Spotlight from "../Spotlight/Spotlight";
@@ -28,7 +29,7 @@ export default function HeroSlider() {
                 index === active ? "is-active" : ""
               }`}
             >
-              <img
+              <LazyImage
                 className="hero__img"
                 src={slide.img}
                 alt={slide.title}

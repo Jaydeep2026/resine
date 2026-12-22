@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 import { useEffect, useRef, useState, useCallback } from "react";
 import { useLocation } from "react-router-dom";
 import "./PageLoader.css";
@@ -121,7 +122,7 @@ function LoaderAnimation({ isFirst, onComplete }) {
     >
       <div className="rplLoader__inner">
         <div className="rplLoader__logo">
-          <img
+          <LazyImage
             className="rplLoader__base"
             src={LOGO}
             alt=""
@@ -129,7 +130,7 @@ function LoaderAnimation({ isFirst, onComplete }) {
             loading="eager"
           />
 
-          <img
+          <LazyImage
             className="rplLoader__fill"
             src={LOGO}
             alt="Resins & Plastics Ltd."

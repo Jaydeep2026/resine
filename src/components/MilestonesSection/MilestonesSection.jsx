@@ -1,3 +1,4 @@
+import LazyImage from "../LazyImage/LazyImage";
 
 import { useRef, useState } from "react";
 import CarouselControls from "../CarouselControls/CarouselControls";
@@ -35,7 +36,7 @@ export default function MilestonesSection({ data }) {
     <section className="ms" ref={sectionRef}>
       <div className="container ms__inner">
         <span className="ms__shape">
-          <img
+          <LazyImage
             loading="lazy"
             decoding="async"
             src="/images/shape/shape-1.png"
@@ -69,10 +70,9 @@ export default function MilestonesSection({ data }) {
                 key={item.year}
               >
                 <figure className="ms__card">
-                  <img
+                  <LazyImage
                     src={item.image}
                     alt={`${item.year}: ${item.text}`}
-                    loading="lazy"
                   />
 
                   <span className="ms__notch" />
