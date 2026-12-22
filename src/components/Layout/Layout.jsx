@@ -26,7 +26,7 @@ export default function Layout() {
 
   return (
     <>
-      <PageLoader />
+      {/* <PageLoader /> */}
       <Header />
       <main>
         <Outlet />
