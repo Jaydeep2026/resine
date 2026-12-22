@@ -219,3 +219,70 @@ export const contact = {
     "Distributor Details",
   ],
 };
+
+export const faq = {
+  title: "Frequently Asked Questions",
+  items: [
+    {
+      id: "faq-1",
+      question: "What does Resins & Plastics Ltd. (RPL) specialise in?",
+      answer:
+        "Resins & Plastics Ltd. (RPL) is an established Indian manufacturer and exporter of synthetic resins, founded in 1971. With over five decades of industry experience, RPL develops quality-driven resin solutions for coatings, adhesives, printing inks, construction chemicals and other industrial applications.",
+    },
+    {
+      id: "faq-2",
+      question: "Which industries and applications does RPL cater to?",
+      answer:
+        "RPL serves a diverse range of industries through its resin solutions, including automotive coatings, can coatings, industrial coatings, floor coatings, wood finishes, printing inks, adhesives and construction chemicals.",
+    },
+    {
+      id: "faq-3",
+      question: "What types of resin products does RPL offer?",
+      answer:
+        "RPL offers a wide portfolio of synthetic resin solutions, supported by over 125 unique formulations and a diverse range of active products. Its portfolio includes solutions for coatings, adhesives, inks and specialised industrial applications. Recent product developments include Saturated Polyester Resin, Cycloaliphatic Hardener and Reactive Diluent.",
+    },
+    {
+      id: "faq-4",
+      question: "Does RPL offer customised resin formulations?",
+      answer:
+        "Yes. RPL develops tailored resin formulations to meet specific industry requirements and application needs. Its dedicated R&D capabilities and application testing facilities support the development and validation of solutions designed around customer requirements.",
+    },
+    {
+      id: "faq-5",
+      question: "How does RPL ensure product quality and performance?",
+      answer:
+        "RPL maintains dedicated research and testing facilities at its Taloja R&D centre. Its capabilities include testing for gloss, hardness, adhesion, durability and weathering. Application simulation facilities further help validate product performance under real-world conditions before market introduction.",
+    },
+    {
+      id: "faq-6",
+      question: "Where are RPL's manufacturing facilities located?",
+      answer:
+        "RPL operates three manufacturing facilities across India: one at Taloja in Maharashtra and two at Ankleshwar in Gujarat. These facilities support its manufacturing capabilities, production scale and supply network.",
+    },
+    {
+      id: "faq-7",
+      question: "Does RPL supply synthetic resins to international markets?",
+      answer:
+        "Yes. RPL has an established distribution network across India and South Asia, with international distributor presence in markets across the Middle East, Africa, Europe, South America and East and Southeast Asia. Customers can connect with the RPL team to enquire about product availability and regional distribution.",
+    },
+    {
+      id: "faq-8",
+      question: "What quality and safety certifications does RPL hold?",
+      answer:
+        "RPL follows internationally recognised management standards and holds ISO 9001:2015 for Quality Management, ISO 14001:2015 for Environmental Management and ISO 45001:2018 for Occupational Health and Safety. Its operations are also supported by an Integrated Management System (IMS).",
+    },
+    {
+      id: "faq-9",
+      question: "What initiatives is RPL undertaking towards sustainability?",
+      answer:
+        "Sustainability is an integral part of RPL's operations. Its initiatives include a Zero Liquid Discharge (ZLD) plant at Taloja, natural gas-based heating to reduce emissions, quarterly environmental monitoring and Life Cycle Assessment (LCA) for its products. RPL also undertakes CSR initiatives focused on education, healthcare and community development.",
+    },
+    {
+      id: "faq-10",
+      question:
+        "How can I connect with RPL for product enquiries or technical assistance?",
+      answer:
+        "You can connect with RPL through the website's Contact Us form or reach the team directly at +91 22 61987000 or info@resplast.com. RPL also has regional sales representatives and distributors to assist with product enquiries and customer requirements.",
+    },
+  ],
+};

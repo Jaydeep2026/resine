@@ -6,6 +6,7 @@ import PioneeringSection from "../../components/PioneeringSection/PioneeringSect
 import IndustrySection from "../../components/IndustrySection/IndustrySection";
 import TestimonialSection from "../../components/TestimonialSection/TestimonialSection";
 import NewsSection from "../../components/NewsSection/NewsSection";
+import FaqSection from "../../components/FaqSection/FaqSection";
 import ContactSection from "../../components/ContactSection/ContactSection";
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
       <IndustrySection />
       <TestimonialSection />
       <NewsSection />
+      <FaqSection />
       <ContactSection />
     </>
   );
