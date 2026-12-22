@@ -13,6 +13,8 @@ export default function LeaderQuote({ data }) {
             data-reveal="left"
           >
             <img
+              loading="lazy"
+              decoding="async"
               src={image}
               alt={name}
               onError={(event) => {

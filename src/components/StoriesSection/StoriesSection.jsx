@@ -40,6 +40,8 @@ export default function StoriesSection({ data }) {
         aria-hidden="true"
       >
         <img
+          loading="lazy"
+          decoding="async"
           src="/images/shape/shape-4.png"
           alt=""
         />

@@ -161,6 +161,8 @@ export default function NewsSection() {
     >
       <span className="nw__shape">
         <img
+          loading="lazy"
+          decoding="async"
           src="/images/shape/shape-4.png"
           alt=""
           aria-hidden="true"

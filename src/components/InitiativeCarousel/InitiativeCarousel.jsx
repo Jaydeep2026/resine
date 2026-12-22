@@ -25,6 +25,8 @@ function SlideLink({ link }) {
         />
       ) : (
         <img
+          loading="lazy"
+          decoding="async"
           src={link.icon}
           alt=""
           aria-hidden="true"
@@ -119,6 +121,8 @@ export default function InitiativeCarousel({ slides }) {
 
                 <div className="ic__right">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     className="ic__badge"
                     src={slide.badge.src}
                     alt={slide.badge.alt}

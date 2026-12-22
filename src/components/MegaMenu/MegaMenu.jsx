@@ -7,7 +7,7 @@ export default function MegaMenu({ open, data }) {
       <div className="mm__left">
         <h3 className="mm__title">{data.title}</h3>
         <p className="mm__text">{data.text}</p>
-        <img className="mm__img" src={data.image} alt="" />
+        <img loading="lazy" decoding="async" className="mm__img" src={data.image} alt="" />
       </div>
       <ul className="mm__links">
         {data.links.map((link, index) => (

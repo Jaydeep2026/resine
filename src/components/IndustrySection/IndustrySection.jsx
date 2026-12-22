@@ -76,6 +76,8 @@ export default function IndustrySection() {
     >
       <span className="in__shape">
         <img
+          loading="lazy"
+          decoding="async"
           src="/images/shape/shape-5.webp"
           alt=""
           aria-hidden="true"

@@ -36,6 +36,8 @@ export default function MilestonesSection({ data }) {
       <div className="container ms__inner">
         <span className="ms__shape">
           <img
+            loading="lazy"
+            decoding="async"
             src="/images/shape/shape-1.png"
             alt=""
             aria-hidden="true"

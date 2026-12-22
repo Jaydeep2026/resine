@@ -206,6 +206,8 @@ export default function ImpactSection({ data }) {
           data-delay="0.15"
         >
           <img
+            loading="lazy"
+            decoding="async"
             key={tab.id}
             className="im__img"
             src={tab.image}

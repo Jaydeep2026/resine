@@ -32,6 +32,9 @@ export default function HeroSlider() {
                 className="hero__img"
                 src={slide.img}
                 alt={slide.title}
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchPriority={index === 0 ? "high" : "auto"}
+                decoding="async"
               />
 
               <div className="hero__shade" />

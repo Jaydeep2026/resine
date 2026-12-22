@@ -23,6 +23,8 @@ export default function CertificationsSection({ data }) {
       <div className="container ce__inner">
         <span className="ce__shape">
           <img
+            loading="lazy"
+            decoding="async"
             src="/images/shape/shape.png"
             alt=""
             aria-hidden="true"
@@ -70,6 +72,8 @@ export default function CertificationsSection({ data }) {
                   onClick={() => setActive(index)}
                 >
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src="/images/Eye.svg"
                     alt=""
                   />

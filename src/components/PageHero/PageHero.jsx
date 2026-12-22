@@ -45,7 +45,13 @@ export default function PageHero({
 
         {image && (
           <div className="ph__media" data-reveal="up" data-delay="0.15">
-            <img src={image} alt="" />
+            <img
+              src={image}
+              alt=""
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
             <span className="ph__notch" aria-hidden="true" />
           </div>
         )}

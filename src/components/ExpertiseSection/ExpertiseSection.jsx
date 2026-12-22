@@ -81,6 +81,8 @@ export default function ExpertiseSection() {
                 }
               >
                 <img
+                  loading="lazy"
+                  decoding="async"
                   className="ex__dna"
                   src={dna}
                   alt=""
@@ -101,6 +103,8 @@ export default function ExpertiseSection() {
                       />
 
                       <img
+                        loading="lazy"
+                        decoding="async"
                         className="ex__bg"
                         src={card.img}
                         alt=""

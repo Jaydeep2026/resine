@@ -17,6 +17,8 @@ export default function PillarsSection({ data }) {
         aria-hidden="true"
       >
         <img
+          loading="lazy"
+          decoding="async"
           src="/images/shape/shape-1.png"
           alt=""
         />
@@ -42,6 +44,8 @@ export default function PillarsSection({ data }) {
               data-reveal="up"
             >
               <img
+                loading="lazy"
+                decoding="async"
                 className="pl__decor"
                 src={decor}
                 alt=""
@@ -49,7 +53,7 @@ export default function PillarsSection({ data }) {
               />
 
               <span className="pl__icon">
-                <img src={item.icon} alt="" />
+                <img loading="lazy" decoding="async" src={item.icon} alt="" />
               </span>
 
               <h3 className="pl__name">

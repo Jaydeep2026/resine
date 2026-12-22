@@ -507,6 +507,8 @@ const onSubmit = async (event) => {
 
           <span className="ct__shape">
             <img
+              loading="lazy"
+              decoding="async"
               src="/images/shape/shape.png"
               alt=""
               aria-hidden="true"

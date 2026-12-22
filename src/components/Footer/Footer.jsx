@@ -9,6 +9,8 @@ export default function Footer() {
       <div className="container ft__top">
         <Link to="/" className="ft__logo">
           <img
+            loading="lazy"
+            decoding="async"
             src={logo}
             alt="Resins & Plastics Ltd."
           />
@@ -108,6 +110,8 @@ export default function Footer() {
 
           {/* <span className="ft__credit">
             <img
+              loading="lazy"
+              decoding="async"
               className="ft__credit-icon"
               src="/images/SR.svg"
               alt=""

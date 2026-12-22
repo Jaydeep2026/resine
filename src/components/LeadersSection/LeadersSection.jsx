@@ -77,6 +77,8 @@ export default function LeadersSection({ data = leaders }) {
       <div className="container ld__grid">
         <span className="ld__shape" aria-hidden="true">
           <img
+            loading="lazy"
+            decoding="async"
             src="/images/shape/shape-3.webp"
             alt=""
           />
@@ -97,6 +99,8 @@ export default function LeadersSection({ data = leaders }) {
               }}
             >
               <img
+                loading="lazy"
+                decoding="async"
                 className="ld__icon"
                 src={feature.icon}
                 alt=""

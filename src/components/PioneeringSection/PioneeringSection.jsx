@@ -124,6 +124,8 @@ export default function PioneeringSection() {
     >
       <span className="pt__shape" aria-hidden="true">
         <img
+          loading="lazy"
+          decoding="async"
           src="/images/shape/shape-4.webp"
           alt=""
         />
@@ -150,6 +152,8 @@ export default function PioneeringSection() {
                 aria-hidden={index !== active}
               >
                 <img
+                  loading="lazy"
+                  decoding="async"
                   className="pt__img"
                   src={slide.img}
                   alt={slide.title}

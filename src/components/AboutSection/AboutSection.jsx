@@ -118,14 +118,14 @@ export default function AboutSection() {
         className="ab__shape ab__shape--right"
         aria-hidden="true"
       >
-        <img src="/images/shape/shape-1.png" alt="" />
+        <img loading="lazy" decoding="async" src="/images/shape/shape-1.png" alt="" />
       </span>
 
       <span
         className="ab__shape ab__shape--left"
         aria-hidden="true"
       >
-        <img src="/images/shape/shape.png" alt="" />
+        <img loading="lazy" decoding="async" src="/images/shape/shape.png" alt="" />
       </span>
 
       <div

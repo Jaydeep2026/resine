@@ -12,6 +12,8 @@ export default function ValuesSection({ data }) {
           aria-hidden="true"
         >
           <img
+            loading="lazy"
+            decoding="async"
             src="/images/shape/shape-1.png"
             alt=""
           />
@@ -34,6 +36,8 @@ export default function ValuesSection({ data }) {
               data-delay={(index % 3) * 0.1}
             >
               <img
+                loading="lazy"
+                decoding="async"
                 className="vs__mol"
                 src="/images/shape/shape-3.png"
                 alt=""
@@ -42,6 +46,8 @@ export default function ValuesSection({ data }) {
 
               <span className="vs__icon">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={item.icon}
                   alt=""
                   aria-hidden="true"

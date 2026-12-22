@@ -35,7 +35,7 @@ export default function CertifiedSection({ data }) {
             {items.map((item) => (
               <li className="cex__item" key={item.id}>
                 <div className="cex__badge">
-                  <img className="cex__wreath" src={wreath} alt="" aria-hidden="true" />
+                  <img loading="lazy" decoding="async" className="cex__wreath" src={wreath} alt="" aria-hidden="true" />
                   <h3 className="cex__name">{item.title}</h3>
                 </div>
                 <p className="cex__desc">{item.text}</p>
@@ -60,7 +60,7 @@ export default function CertifiedSection({ data }) {
 
       {/* neeche right ka molecule shape */}
       <span className="cex__shape" aria-hidden="true">
-        <img src="/images/shape/shape.png" alt="" />
+        <img loading="lazy" decoding="async" src="/images/shape/shape.png" alt="" />
       </span>
     </section>
   );

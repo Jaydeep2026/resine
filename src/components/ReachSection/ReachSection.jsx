@@ -166,6 +166,8 @@ export default function ReachSection({ data }) {
               className={`rc__map rc__map--${tab.id}`}
             >
               <img
+                loading="lazy"
+                decoding="async"
                 src={tab.map}
                 alt={`${tab.label} distribution map`}
               />
