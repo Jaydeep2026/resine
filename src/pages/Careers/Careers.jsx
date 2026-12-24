@@ -20,7 +20,7 @@ export default function Careers() {
       <LabSection data={benefits} />
       <PeopleStories data={stories} />
       <CareersGallery data={careersGallery} />
-      <ContactSection />
+      <ContactSection variant="career" />
     </>
   );
 }

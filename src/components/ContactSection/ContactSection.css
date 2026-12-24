@@ -517,3 +517,91 @@
     animation: none;
   }
 }
+.ct__career-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.ct__career-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.ct__career-content p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #3d3d3d;
+  overflow-wrap: break-word;
+}
+
+.ct__career-email {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.ct__career-label {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #1f1f1f;
+}
+
+.ct__career-email a {
+  font-size: 1rem;
+  color: var(--red);
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.ct__career-email a:hover {
+  color: #8f0015;
+}
+
+@media (max-width: 1024px) {
+  .ct__career-info {
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .ct__career-info {
+    gap: 1.25rem;
+  }
+
+  .ct__career-content {
+    gap: 0.875rem;
+  }
+
+  .ct__career-content p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .ct__career-label {
+    font-size: 1rem;
+  }
+
+  .ct__career-email {
+    gap: 0.625rem;
+  }
+
+  .ct__career-email a {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ct__career-email a {
+    transition: none;
+  }
+}

@@ -27,7 +27,7 @@ export const heroSlides = [
   { id: 1, title: "Resins", sub: "that power industries", text: "With a legacy of precision and scale, we deliver resin technologies that set benchmarks across industries.", img: "/images/banner-1.webp" },
   { id: 2, title: "Superior Resins", sub: "for better gloss", text: "Our resins are trusted for delivering premium gloss and protection, ensuring products look as good as they perform.", img: "/images/banner-2.webp" },
   { id: 3, title: "Durable Resins", sub: "for tough equipment", text: "Engineered for strength and reliability, our resins deliver consistent performance even in the most demanding applications.", img:  "/images/Frame-1707481609.webp" },
-  { id: 4, title: "Industrial Resins", sub: "that stand the test of time", text: "We create industrial resins that go beyond performance, offering unmatched durability and precision to help industries thrive over time.", img:  "/images/Frame-1707481612-1.png" },
+  { id: 4, title: "Industrial Resins", sub: "that stand the test of time", text: "We create industrial resins that go beyond performance, offering unmatched durability and precision to help industries thrive over time.", img:  "/images/industrialresin-tough.webp" },
   { id: 5, title: "Sustainability", sub: "at the core of our work", text: "Our commitment to sustainability ensures resin technologies that perform reliably while reducing environmental impact.", img: "/images/banner-5.webp" },
 ];
 
@@ -285,4 +285,16 @@ export const faq = {
         "You can connect with RPL through the website's Contact Us form or reach the team directly at +91 22 61987000 or info@resplast.com. RPL also has regional sales representatives and distributors to assist with product enquiries and customer requirements.",
     },
   ],
+};
+
+export const careerContact = {
+  title: "Join Our Team",
+  text: " Explore opportunities to grow with Resplast. Share your details and our team will get in touch with you regarding suitable career opportunities",
+   paragraphs: [
+    "We're always looking for talented, motivated individuals who are passionate about what they do. If you're interested in being part of the Resplast team, we'd love to hear from you.",
+    "Fill out the form with your details and we'll connect with you when a suitable opportunity arises.",
+  ],
+  emailLabel: "Prefer to email us directly?",
+  email: "careers@resplast.com",
+  button: "Submit Application",
 };

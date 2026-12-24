@@ -28,7 +28,7 @@ export const productsPage = {
           "Thermoplastic",
           "Thermosetting",
           "Two Pack Polyurethane based Systems",
-          "Acrylic Resins"
+         
         ]
       },
       {
@@ -37,7 +37,7 @@ export const productsPage = {
         "items": [
           "Reactive Polyamide",
           "Non Reactive Polyamide",
-          "Polyamide Resins"
+        
         ]
       },
       {
@@ -1074,7 +1074,7 @@ export const productsPage = {
         "id": "replakryl-928",
         "code": "Replakryl 928",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "High Performance coatings with excellent flexibility and low isocyanate requirement",
         "specs": [
           {
@@ -1110,7 +1110,7 @@ export const productsPage = {
         "id": "replakryl-932",
         "code": "Replakryl 932",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Vehicle refinishing in view of excellent durable and resistance properties primer/ surface and top coat application",
         "specs": [
           {
@@ -1128,7 +1128,7 @@ export const productsPage = {
         "id": "replakryl-933",
         "code": "Replakryl 933",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial OEM (applicable to metal and plastic substrate), wood finish segment",
         "specs": [
           {
@@ -1146,7 +1146,7 @@ export const productsPage = {
         "id": "replakryl-936",
         "code": "Replakryl 936",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial paints, metal coatings",
         "specs": [
           {
@@ -1164,7 +1164,7 @@ export const productsPage = {
         "id": "replakryl-938",
         "code": "Replakryl 938",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Vehicle refinishing in view of excellent durable and resistance properties primer/ surface and top coat application",
         "specs": [
           {
@@ -1182,7 +1182,7 @@ export const productsPage = {
         "id": "replakryl-939",
         "code": "Replakryl 939",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Suitable for coatings on plastics, wood, concrete finishes",
         "specs": [
           {
@@ -1200,7 +1200,7 @@ export const productsPage = {
         "id": "replakryl-940",
         "code": "Replakryl 940",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Interior Coatings on metal furniture, agriculture machinery, domestic appliances",
         "specs": [
           {
@@ -1218,7 +1218,7 @@ export const productsPage = {
         "id": "replakryl-941",
         "code": "Replakryl 941",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Interior Coatings on metal furniture, agriculture machinery, domestic appliances",
         "specs": [
           {
@@ -1236,7 +1236,7 @@ export const productsPage = {
         "id": "replakryl-945",
         "code": "Replakryl 945",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Metal furniture, Agricultural machineries & Domestic appliances",
         "specs": [
           {
@@ -1254,7 +1254,7 @@ export const productsPage = {
         "id": "replakryl-946",
         "code": "Replakryl 946",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial, Auto refinish, glass and wood coating",
         "specs": [
           {
@@ -1272,7 +1272,7 @@ export const productsPage = {
         "id": "replakryl-947",
         "code": "Replakryl 947",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial coating and Auto refinish",
         "specs": [
           {
@@ -1290,7 +1290,7 @@ export const productsPage = {
         "id": "replakryl-950",
         "code": "Replakryl 950",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial OEM, applicable to metal, wood and glass substrate",
         "specs": [
           {
@@ -1308,7 +1308,7 @@ export const productsPage = {
         "id": "replakryl-951",
         "code": "Replakryl 951",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Monocoat application, Auto refinishes",
         "specs": [
           {
@@ -1326,7 +1326,7 @@ export const productsPage = {
         "id": "replakryl-952",
         "code": "Replakryl 952",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial Coating, bus body, small decorative metal articles",
         "specs": [
           {
@@ -1344,7 +1344,7 @@ export const productsPage = {
         "id": "replakryl-953",
         "code": "Replakryl 953",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Metalic base coat and clear coat for OEM/GI",
         "specs": [
           {
@@ -1362,7 +1362,7 @@ export const productsPage = {
         "id": "replakryl-954",
         "code": "Replakryl 954",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "High quality refinishing coatings with excellent flow & gloss retention",
         "specs": [
           {
@@ -1380,7 +1380,7 @@ export const productsPage = {
         "id": "replakryl-955",
         "code": "Replakryl 955",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "High quality Auto refinishes",
         "specs": [
           {
@@ -1398,7 +1398,7 @@ export const productsPage = {
         "id": "replakryl-955-sf",
         "code": "Replakryl 955 SF",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Refinish and Industrial coatings",
         "specs": [
           {
@@ -1416,7 +1416,7 @@ export const productsPage = {
         "id": "replakryl-957",
         "code": "Replakryl 957",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Automotive C/C on metal and plastics",
         "specs": [
           {
@@ -1434,7 +1434,7 @@ export const productsPage = {
         "id": "replakryl-959",
         "code": "Replakryl 959",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Top/Base coat in Automotive & Gl coatings",
         "specs": [
           {
@@ -1452,7 +1452,7 @@ export const productsPage = {
         "id": "replakryl-961",
         "code": "Replakryl 961",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial Auto refinishes, Glass, OEM B/C & C/C",
         "specs": [
           {
@@ -1466,7 +1466,7 @@ export const productsPage = {
         "id": "replakryl-963",
         "code": "Replakryl 963",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial, Auto refinishes, glass and wood coatings",
         "specs": [
           {
@@ -1484,7 +1484,7 @@ export const productsPage = {
         "id": "replakryl-964",
         "code": "Replakryl 964",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Industrial paints, Metal coatings, Interior coatings on metal furniture",
         "specs": [
           {
@@ -1502,7 +1502,7 @@ export const productsPage = {
         "id": "replakryl-965",
         "code": "Replakryl 965",
         "brand": "Replakryl",
-        "chemistry": "Acrylic Resins",
+        "chemistry": "Two Pack Polyurethane based Systems",
         "applications": "Metal Coating, Industrial coating, Good Outdoor Durability",
         "specs": [
           {
@@ -2641,7 +2641,7 @@ export const productsPage = {
         "id": "replamide-315-70-in-xylene",
         "code": "Replamide 315 (70% in Xylene)",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Protective Surface Coatings and Adhesive",
         "specs": [
           {
@@ -2668,7 +2668,7 @@ export const productsPage = {
         "id": "replamide-317p-70-in-xylene",
         "code": "Replamide 317P (70% in Xylene)",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Protective Surface Coatings and Construction Chemicals",
         "specs": [
           {
@@ -2686,7 +2686,7 @@ export const productsPage = {
         "id": "replamide-324",
         "code": "Replamide 324",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Hardener for Bangle Industry",
         "specs": [
           {
@@ -2704,7 +2704,7 @@ export const productsPage = {
         "id": "replamide-325",
         "code": "Replamide 325",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Protective Surface Coatings, Flooring and Construction Chemicals & Adhesive",
         "specs": [
           {
@@ -2722,7 +2722,7 @@ export const productsPage = {
         "id": "replamide-326",
         "code": "Replamide 326",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Protective Surface Coatings, Adhesive and Construction Chemicals",
         "specs": [
           {
@@ -2740,7 +2740,7 @@ export const productsPage = {
         "id": "replamide-340",
         "code": "Replamide 340",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Solventless Surface coatings, Adhesives, Casting and Lamination, Epoxy Grout and flooring and floor coatings",
         "specs": [
           {
@@ -2758,7 +2758,7 @@ export const productsPage = {
         "id": "replamide-360",
         "code": "Replamide 360",
         "brand": "Replamide",
-        "chemistry": "Polyamide Resins",
+        "chemistry": "Reactive Polyamide",
         "applications": "Casting, Potting, Encapsulations & Construction chemical applications such as Epoxy grout, Concrete repair compound, Floorings",
         "specs": [
           {

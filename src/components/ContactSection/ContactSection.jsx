@@ -1,8 +1,10 @@
 import LazyImage from "../LazyImage/LazyImage";
 import { useEffect, useRef, useState } from "react";
 import Swal from "sweetalert2";
-import { contact } from "../../data/content";
+import { contact, careerContact } from "../../data/content";
+import CareerForm from "../CareerForm/CareerForm";
 import { validateContact } from "../../utils/contactValidation";
+import { cleanInput } from "../../utils/validationRules";
 import "./ContactSection.css";
 
 const empty = {
@@ -77,7 +79,14 @@ const PinIcon = () => (
   </svg>
 );
 
-export default function ContactSection() {
+export default function ContactSection({
+  variant = "contact",
+}) {
+  const isCareer = variant === "career";
+
+  const sectionData = isCareer
+    ? careerContact
+    : contact;
  
 const ref = useRef(null);
 const submitting = useRef(false);
@@ -105,12 +114,21 @@ const onChange = (event) => {
 
   setForm((previous) => ({
     ...previous,
-    [name]: value,
+    [name]: cleanInput(name, value),
   }));
+
+  setErrors((previous) => ({ ...previous, [name]: "" }));
+};
+
+const onBlur = (event) => {
+  const { name, value } = event.target;
+  if (!value) return;
+
+  const result = validateContact(form, contact.interests);
 
   setErrors((previous) => ({
     ...previous,
-    [name]: "",
+    [name]: result[name] || "",
   }));
 };
 
@@ -276,52 +294,80 @@ const onSubmit = async (event) => {
       <div className="container">
         <div className="ct__head">
           <h2 className="ct__title">
-            {contact.title}
-          </h2>
+              {sectionData.title}
+            </h2>
 
-          <p className="ct__text">
-            {contact.text}
-          </p>
+            {sectionData.text && (
+              <p className="ct__text">
+                {sectionData.text}
+              </p>
+            )}
         </div>
 
         <div className="ct__wrap">
           <div className="ct__card">
-            <ul className="ct__info">
-              <li className="ct__row">
-                <span className="ct__icon">
-                  <PhoneIcon />
-                </span>
-
-                <a
-                  href={`tel:${contact.phone.replace(/\s/g, "")}`}
-                >
-                  {contact.phone}
-                </a>
-              </li>
-
-              <li className="ct__row">
-                <span className="ct__icon">
-                  <MailIcon />
-                </span>
-
-                <a href={`mailto:${contact.email}`}>
-                  {contact.email}
-                </a>
-              </li>
-
-              <li className="ct__row ct__row--top">
-                <span className="ct__icon">
-                  <PinIcon />
-                </span>
-
-                <address>
-                  {contact.address.map((line) => (
-                    <span key={line}>{line}</span>
+            {isCareer ? (
+              <div className="ct__career-info">
+                <div className="ct__career-content">
+                  {careerContact.paragraphs.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
                   ))}
-                </address>
-              </li>
-            </ul>
-            
+                </div>
+
+                <div className="ct__career-email">
+                  <p className="ct__career-label">
+                    {careerContact.emailLabel}
+                  </p>
+
+                  <div className="ct__row">
+                    <span className="ct__icon">
+                      <MailIcon />
+                    </span>
+
+                    <a href={`mailto:${careerContact.email}`}>
+                      {careerContact.email}
+                    </a>
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <ul className="ct__info">
+                <li className="ct__row">
+                  <span className="ct__icon">
+                    <PhoneIcon />
+                  </span>
+
+                  <a href={`tel:${contact.phone.replace(/\s/g, "")}`}>
+                    {contact.phone}
+                  </a>
+                </li>
+
+                <li className="ct__row">
+                  <span className="ct__icon">
+                    <MailIcon />
+                  </span>
+
+                  <a href={`mailto:${contact.email}`}>
+                    {contact.email}
+                  </a>
+                </li>
+
+                <li className="ct__row ct__row--top">
+                  <span className="ct__icon">
+                    <PinIcon />
+                  </span>
+
+                  <address>
+                    {contact.address.map((line) => (
+                      <span key={line}>{line}</span>
+                    ))}
+                  </address>
+                </li>
+              </ul>
+            )}
+            {isCareer ? (
+              <CareerForm />
+            ) : (
             <form
               className="ct__form"
               onSubmit={onSubmit}
@@ -337,6 +383,7 @@ const onSubmit = async (event) => {
                   name="name"
                   value={form.name}
                   onChange={onChange}
+                  onBlur={onBlur}
                   placeholder="Full name*"
                   aria-label="Full name"
                   aria-invalid={Boolean(errors.name)}
@@ -362,6 +409,7 @@ const onSubmit = async (event) => {
                   name="email"
                   value={form.email}
                   onChange={onChange}
+                  onBlur={onBlur}
                   placeholder="Email ID*"
                   aria-label="Email ID"
                   aria-invalid={Boolean(errors.email)}
@@ -387,6 +435,7 @@ const onSubmit = async (event) => {
                   name="phone"
                   value={form.phone}
                   onChange={onChange}
+                  onBlur={onBlur}
                   placeholder="Phone number*"
                   aria-label="Phone number"
                   aria-invalid={Boolean(errors.phone)}
@@ -457,6 +506,7 @@ const onSubmit = async (event) => {
                   name="message"
                   value={form.message}
                   onChange={onChange}
+                  onBlur={onBlur}
                   placeholder="Message*"
                   aria-label="Message"
                   aria-invalid={Boolean(errors.message)}
@@ -502,7 +552,7 @@ const onSubmit = async (event) => {
                 </button>
               </div>
             </form>
-
+             )}
             <span className="ct__notch" />
           </div>
 
