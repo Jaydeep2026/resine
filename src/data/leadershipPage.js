@@ -32,9 +32,10 @@ export const leadershipPage = {
         label: "Management Team",
         people: [
           { name: "Rupen A. Choksi", role: "Managing Director", image: "/images/team-and-manager/manager.png" },
-          { name: "Sunita Satpalkar", role: "Chief Financial & Compliance Officer", image: "/images/team-and-manager/sunita.png" },
+          { name: "Sunita Satpalkar", role: "Chief Financial & Compliance Officer", image: "/images/team-and-manager/Satpalkar.png" },
+          { name: "Manish Bhardwaj", role: "Chief Operating Officer", image: "/images/team-and-manager/Manish.png" },
           { name: "Viky Kate", role: "General Manager - Sales", image: "/images/team-and-manager/viky.png" },
-          { name: "Dr Shivakumar Ega", role: "General Manager - R&D", image: "/images/team-and-manager/shivkumar.png" },
+          { name: "Dr Shivakumar Ega", role: "Associate Vice President-R&D", image: "/images/team-and-manager/shivkumar.png" },
         ],
       },
     ],

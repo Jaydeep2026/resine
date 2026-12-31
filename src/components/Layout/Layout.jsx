@@ -5,7 +5,6 @@ import Footer from "../Footer/Footer";
 import ScrollTopButton from "../ScrollTopButton/ScrollTopButton";
 import useScrollReveal from "../../hooks/useScrollReveal";
 import { initLenis, destroyLenis, getLenis } from "../../lib/lenis";
-import PageLoader from "../PageLoader/PageLoader";
 import "./Layout.css";
 
 export default function Layout() {
@@ -26,7 +25,6 @@ export default function Layout() {
 
   return (
     <>
-      {/* <PageLoader /> */}
       <Header />
       <main>
         <Outlet />

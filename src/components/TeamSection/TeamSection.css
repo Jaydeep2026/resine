@@ -128,9 +128,9 @@
 }
 
 .tm__role {
-  max-width: 15.5rem;
+  max-width: 17.5rem;
   margin-top: 0.15rem;
-  font-size: 1.05rem;
+  font-size: 1rem;
   line-height: 1.35;
   color: #7a7a7a;
   overflow-wrap: break-word;
